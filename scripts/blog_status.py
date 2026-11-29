@@ -15,6 +15,7 @@ Drafts and scheduled posts are not visible to the API and are not listed.
 """
 
 import csv
+import re
 import datetime as dt
 import os
 import sys
@@ -34,7 +35,7 @@ DEFAULT_BLOGS = [
 ]
 TARGET = 'mathlogicgames.com'
 OUT = DATA / 'blogs'
-COLS = ['checked', 'blog', 'blog_name', 'title', 'url', 'published', 'links_to_us', 'link_targets', 'rels']
+COLS = ['checked', 'blog', 'blog_name', 'title', 'url', 'published', 'links_to_us', 'link_targets', 'rels', 'placeholders']
 
 
 class Links(HTMLParser):
@@ -88,6 +89,7 @@ def main():
                 'title': p.get('title', ''), 'url': p.get('url', ''), 'published': (p.get('published') or '')[:10],
                 'links_to_us': follow_state(parser.links), 'link_targets': len(parser.links),
                 'rels': ';'.join(sorted({r or '(none)' for _, r in parser.links})),
+                'placeholders': ';'.join(sorted(set(re.findall(r'LINK_BAI_\w+', p.get('content') or '')))),
             })
     rows.sort(key=lambda r: (r['blog'], r['published'], r['title']))
     OUT.mkdir(parents=True, exist_ok=True)
@@ -95,8 +97,8 @@ def main():
         w = csv.DictWriter(f, COLS, lineterminator='\n')
         w.writeheader()
         w.writerows(rows)
-    md = [f'# Blog posts, checked {today}', '', '| Blog | Title | Published | Links to us | URL |', '|---|---|---|---|---|']
-    md += [f"| {r['blog_name']} | {r['title']} | {r['published']} | {r['links_to_us']} ({r['link_targets']}) | {r['url']} |" for r in rows]
+    md = [f'# Blog posts, checked {today}', '', '| Blog | Title | Published | Links to us | Left to fix | URL |', '|---|---|---|---|---|---|']
+    md += [f"| {r['blog_name']} | {r['title']} | {r['published']} | {r['links_to_us']} ({r['link_targets']}) | {r['placeholders'] or '-'} | {r['url']} |" for r in rows]
     if notes:
         md += ['', '## Notes', ''] + [f'- {n}' for n in notes]
     text = '\n'.join(md) + '\n'
