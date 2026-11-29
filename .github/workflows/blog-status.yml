@@ -1,0 +1,51 @@
+name: Blog status (Blogger API)
+
+on:
+  schedule:
+    - cron: '41 1 * * 1' # Mondays, 01:41 UTC
+  workflow_dispatch:
+    inputs:
+      blogs:
+        description: 'Comma-separated blog URLs (blank = the default list in the script)'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-status
+  cancel-in-progress: false
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: List posts
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          BLOGS: ${{ inputs.blogs }}
+        run: python scripts/blog_status.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit changes
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Blog status, run $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
