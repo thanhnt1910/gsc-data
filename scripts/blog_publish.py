@@ -143,6 +143,8 @@ def main():
         if SPACING and published:
             print(f'Waiting {SPACING} minutes before the next post...', flush=True)
             time.sleep(SPACING * 60)
+            # Access tokens last an hour: get a fresh one after every wait.
+            session.headers['Authorization'] = f'Bearer {token()}'
         body = {'kind': 'blogger#post', 'title': p['title'], 'content': html, 'labels': p.get('labels', [])}
         res = api(session, 'POST', f'{API}/blogs/{blog_ids[blog]}/posts/?isDraft=false', json=body)
         print(f'{p["id"]}: published {res.get("url")}', flush=True)

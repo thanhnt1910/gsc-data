@@ -84,6 +84,8 @@ def main():
         if done:
             print(f'Waiting {SPACING} minutes before the next post...', flush=True)
             time.sleep(SPACING * 60)
+            # Access tokens last an hour: get a fresh one after every wait.
+            session.headers['Authorization'] = f'Bearer {token()}'
         if fixes:
             for k, v in fixes.items():
                 content = content.replace(k, v)
