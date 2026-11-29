@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Publish the scheduled Blogspot posts in data/blogs/queue.json.
+
+Run daily by .github/workflows/blog-publish.yml. A post is published when
+its `date` (Vietnam time) has come and no live post on its blog has the
+same title. Before publishing it:
+
+  - replaces each <!-- HÌNH: file.png --> with an <img> served from
+    IMAGE_BASE (the Blogger API cannot upload images), after checking that
+    the image is live;
+  - replaces each LINK_BAI_x_y with the URL of post x.y, found among the
+    blog's live posts by that post's title. If post x.y is not live yet,
+    the post waits for a later run.
+
+Authenticates as the blog owner with an OAuth refresh token
+(BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN). With
+DRY_RUN=true nothing is published: it prints what it would do.
+Only published posts are logged, so a day with nothing to publish changes no file.
+Appends to data/blogs/publish-log.csv.
+"""
+
+import csv
+import datetime as dt
+import json
+import os
+import re
+import sys
+from pathlib import Path
+from urllib.parse import quote
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+QUEUE = ROOT / 'data' / 'blogs' / 'queue.json'
+LOG = ROOT / 'data' / 'blogs' / 'publish-log.csv'
+API = 'https://www.googleapis.com/blogger/v3'
+IMAGE_BASE = 'https://mathlogicgames.com/blog-assets/'
+VN = dt.timezone(dt.timedelta(hours=7))
+
+
+def token() -> str:
+    need = ['BLOGGER_CLIENT_ID', 'BLOGGER_CLIENT_SECRET', 'BLOGGER_REFRESH_TOKEN']
+    missing = [n for n in need if not os.environ.get(n, '').strip()]
+    if len(missing) == len(need):
+        print('Blogger publishing is not set up yet (no BLOGGER_* secrets). Nothing to do.')
+        sys.exit(0)
+    if missing:
+        sys.exit('Missing secrets: ' + ', '.join(missing) + ' (add them in the repo Settings > Secrets > Actions).')
+    r = requests.post('https://oauth2.googleapis.com/token', timeout=30, data={
+        'client_id': os.environ['BLOGGER_CLIENT_ID'].strip(),
+        'client_secret': os.environ['BLOGGER_CLIENT_SECRET'].strip(),
+        'refresh_token': os.environ['BLOGGER_REFRESH_TOKEN'].strip(),
+        'grant_type': 'refresh_token',
+    })
+    if r.status_code != 200:
+        sys.exit(f'Could not get an access token (HTTP {r.status_code}): {r.text[:300]}\n'
+                 'If it says invalid_grant, the refresh token expired or was revoked: create a new one.')
+    return r.json()['access_token']
+
+
+def api(session, method, url, **kw):
+    r = session.request(method, url, timeout=60, **kw)
+    if r.status_code >= 400:
+        raise RuntimeError(f'{method} {url.split("?")[0]}: HTTP {r.status_code} {r.text[:400]}')
+    return r.json() if r.content else {}
+
+
+def live_posts(session, blog_id):
+    out, tok = [], None
+    while True:
+        url = f'{API}/blogs/{blog_id}/posts?maxResults=100&fetchBodies=false&status=live'
+        page = api(session, 'GET', url + (f'&pageToken={tok}' if tok else ''))
+        out += page.get('items', [])
+        tok = page.get('nextPageToken')
+        if not tok:
+            return out
+
+
+def norm(t):
+    return ' '.join(t.lower().split())
+
+
+def main():
+    dry = os.environ.get('DRY_RUN', '').lower() in ('1', 'true', 'yes')
+    q = json.loads(QUEUE.read_text(encoding='utf-8'))
+    posts, alts = q['posts'], q['images']
+    titles = {p['id']: p['title'] for p in posts}
+    today = dt.datetime.now(VN).date().isoformat()
+    due = [p for p in posts if p['date'] <= today]
+    print(f'Today (Vietnam): {today}. Due posts: {len(due)} of {len(posts)}.')
+    if not due:
+        return
+
+    session = requests.Session()
+    session.headers['Authorization'] = f'Bearer {token()}'
+    blog_ids, lives, log = {}, {}, []
+    done_today = set()  # at most one post per blog per run, so a late start never floods a blog
+    for p in due:
+        blog = p['blog']
+        if blog in done_today:
+            print(f'{p["id"]}: waiting, one post per blog per day')
+            continue
+        if blog not in blog_ids:
+            info = api(session, 'GET', f'{API}/blogs/byurl?url={quote(blog, safe="")}')
+            blog_ids[blog] = info['id']
+            lives[blog] = live_posts(session, info['id'])
+        by_title = {norm(x['title']): x['url'] for x in lives[blog]}
+        if norm(p['title']) in by_title:
+            print(f'{p["id"]}: already live at {by_title[norm(p["title"])]}')
+            continue
+
+        html, problem = p['content'], None
+        for ph in sorted(set(re.findall(r'LINK_BAI_(\d+)_(\d+)', html))):
+            ref = f'{ph[0]}.{ph[1]}'
+            url = by_title.get(norm(titles.get(ref, '')))
+            if not url:
+                problem = f'post {ref} is not live yet (needed for LINK_BAI_{ph[0]}_{ph[1]})'
+                break
+            html = html.replace(f'LINK_BAI_{ph[0]}_{ph[1]}', url)
+        for img in re.findall(r'<!-- HÌNH: ([^ ]+) -->', html):
+            src = IMAGE_BASE + img
+            if requests.head(src, timeout=30, allow_redirects=True).status_code != 200:
+                problem = problem or f'image not live yet: {src}'
+                break
+            tag = (f'<div class="separator" style="text-align:center"><img src="{src}" '
+                   f'alt="{alts.get(img, "").replace(chr(34), "&quot;")}" style="max-width:100%;height:auto" /></div>')
+            html = html.replace(f'<!-- HÌNH: {img} -->', tag)
+        if problem:
+            print(f'{p["id"]}: waiting, {problem}')
+            continue
+        if dry:
+            print(f'{p["id"]}: would publish "{p["title"]}" on {blog} ({len(html)} chars)')
+            done_today.add(blog)
+            continue
+        body = {'kind': 'blogger#post', 'title': p['title'], 'content': html, 'labels': p.get('labels', [])}
+        res = api(session, 'POST', f'{API}/blogs/{blog_ids[blog]}/posts/?isDraft=false', json=body)
+        print(f'{p["id"]}: published {res.get("url")}')
+        lives[blog].append({'title': p['title'], 'url': res.get('url')})
+        log.append([today, p['id'], blog, p['title'], 'published', res.get('url', '')])
+        done_today.add(blog)
+
+    if log and not dry:
+        new = not LOG.exists()
+        with open(LOG, 'a', newline='', encoding='utf-8') as f:
+            w = csv.writer(f, lineterminator='\n')
+            if new:
+                w.writerow(['date', 'post', 'blog', 'title', 'result', 'detail'])
+            w.writerows(log)
+
+
+if __name__ == '__main__':
+    main()
