@@ -32,6 +32,9 @@ DEFAULT_BLOGS = [
     'https://fiveminutepuzzlebreak.blogspot.com/',
     'https://homeschoolmathgamescorner.blogspot.com/',
     'https://numbermergepuzzles.blogspot.com/',
+    'https://timestablescorner.blogspot.com/',
+    'https://mathfactspractices.blogspot.com/',
+    'https://primarymathsgames.blogspot.com/',
 ]
 TARGET = 'mathlogicgames.com'
 OUT = DATA / 'blogs'
