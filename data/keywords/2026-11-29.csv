@@ -1,10 +1,26 @@
 keyword,verdict,google_level,bing_level,trends_vs_anchor,trends_rising_ratio,bing_weekly_broad,bing_weekly_exact,source,autocomplete_related,autocomplete_game_intent,autocomplete_top
-2048,high,high,high,0.3249,0.9,27832,9077,input,10,2,2048 | 2048 cupcakes | 2048 game | 2048 nowhere to run | 2048 taylor swift
-cookie clicker,high,high,high,0.3455,0.7,33528,27794,input,10,0,cookie clicker 2 | cookie clicker cheats | cookie clicker achievements | cookie clicker wiki | cookie clicker ascension guide
-2048 game,medium,medium,high,0.0198,1.0,12927,12585,input,10,1,2048 game | 2048 game online | 2048 game strategy | 2048 game offline | 2048 game 8x8
-christmas games,medium + rising,high,medium,0.189,4.48,781,247,input,10,2,christmas games | christmas games for adults | christmas games for family | christmas games for kids | christmas games ideas for adults
-clicker games,medium,high,medium,0.0892,0.69,1789,1530,input,10,2,clicker games | clicker games - scratch | clicker games az | clicker games online | clicker games steam
-cookie clicker unblocked,medium,medium,medium,0.0203,0.58,778,709,input,1,0,cookie clicker unblocked cheat name
-christmas cookie clicker,none,low,none,0.0001,,0,0,input,4,0,christmas cookie clicker | christmas cookie clicker stl | christmas cookie clicker achievements | christmas cookie clicker mobile | xmas cookie clicker
-cookie clicker christmas,none,low,none,0.0001,,0,0,input,10,0,cookie clicker christmas | cookie clicker christmas upgrades | cookie clicker christmas season | cookie clicker christmas biscuits | cookie clicker christmas reindeer cookies
-xmas cookie clicker,none,none,low,0.0,,26,26,input,1,0,xmas cookie clicker | christmas cookie clicker | christmas cookie clicker achievements | christmas cookie clicker mobile | cookie clicker xmas event
+math games,high,high,high,2.0491,0.78,237701,6249,input,10,3,math games | math games for kids | math games online | math games free | math games for grade 3
+sudoku,high,high,high,0.9867,1.04,184287,74797,input,10,3,sudoku | sudoku nyt | sudoku puzzles | sudoku online | sudoku solver
+kenken,medium,medium,medium,0.0217,1.06,3211,1622,input,10,5,kenken | kenken puzzle | kenken usa today | kenken meaning | kenken nyt
+killer sudoku,medium,medium,medium,0.0182,1.13,2626,1562,input,10,2,killer sudoku | killer sudoku combinations | killer sudoku calculator | killer sudoku online | killer sudoku cheat sheet
+multiplication games,medium,medium,medium,0.042,1.21,2091,1715,input,10,5,multiplication games | multiplication games free | multiplication games for kids | multiplication games for 3rd grade | multiplication games for 4th grade
+nerdle,medium,high,medium,0.0526,1.22,2454,1374,input,10,1,nerdle | nerdle game | nerdle today | nerdle answer today | nerdle answer
+nonogram,medium,medium,medium,0.0111,0.96,560,336,input,10,4,nonograms | nonogram puzzle | nonogram online | nonogram solver | nonograms katana
+times tables games,medium + rising,medium,medium,0.0217,1.72,1304,1147,input,10,4,times tables games | times tables games free | times tables games for kids | times tables games online | times tables games for kids free
+24 game,low (conflict),high,low,0.1014,0.8,76,51,input,10,2,24 game | 24 game solver | 24 game online | 24 game cards | 24 game playoff
+calcudoku,low,low,low,0.0001,,69,60,input,10,3,calcudoku | calcudoku puzzle | calcudoku rules | calcudoku printable | calcudoku book
+cross math,low,low,low,0.0076,0.81,48,31,input,10,7,cross math | cross math puzzle | cross math game | cross math free online | cross math online
+fraction games,low,medium,low,0.0103,0.52,14,14,input,10,3,fraction games | fraction games for kids | fraction games for 4th grade | fraction games online | fraction games online free
+kakuro,low + rising,low,medium,0.0021,3.61,1278,460,input,10,3,kakuro | kakuro online | kakuro definition | kakuro cheat sheet | kakuro puzzles
+make 24 game,low + rising,low,low,0.001,19.07,3,3,input,7,2,make 24 game | make 24 game online | make 24 game solver | make 24 game pdf | make 24 game online free
+math bingo,low + rising,low,low,0.0004,2.88,39,34,input,10,5,math bingo | math bingo printable | math bingo game | math bingo printable pdf | math bingo cards
+math crossword,low + rising,low,low,0.0034,1.49,80,16,input,10,6,math crossword | math crossword puzzles | math crossword puzzles printable | math crossword puzzles pdf | math crossword number puzzle with answers
+math maze,low + rising,low,low,0.0005,2.71,8,8,input,10,4,math mazes | math maze worksheets | math maze printable | math mazes free printable | math maze game
+math puzzles,low,low,low,0.0064,1.21,94,67,input,10,0,math puzzles | math puzzles for adults | math puzzles for kids | math puzzles for middle school | math puzzles brain teasers
+math riddles,low + rising,low,low,0.0007,13.21,53,47,input,10,0,math riddles | math riddles for kids | math riddles for adults | math riddles with answers | math riddles for middle school
+math sudoku,low + rising,low,low,0.0007,2.78,18,18,input,10,3,math sudoku | math sudoku game | math sudoku for kids | math sudoku printable | math sudoku puzzles
+mental math,low,medium,low,0.0233,0.85,114,45,input,10,2,mental math | mental math practice | mental math games | mental math trainer | mental math tricks
+number match game,low + rising,low,low,0.0014,1.4,15,10,input,10,5,number match game | number match game online | number match game strategy | number match game online free | number match game download free
+number puzzle,low,medium,low,0.025,0.96,57,14,input,10,2,number puzzle | number puzzle game | number puzzles for kids | number puzzles for adults | number puzzle crossword clue
+sum sudoku,low,low,low,0.0001,0.48,75,40,input,10,2,sum sudoku | sum sudoku combinations | sum sudoku online | sum sudoku puzzles | sum sudoku tips
+equation puzzle,none + rising,low,none,0.0002,1.3,0,0,input,10,0,equation puzzles | equation puzzle balance | equation puzzle worksheet | equation puzzles with solutions | equation puzzle kotor 2
