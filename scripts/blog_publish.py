@@ -14,7 +14,8 @@ same title. Before publishing it:
 
 Authenticates as the blog owner with an OAuth refresh token
 (BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN). With
-DRY_RUN=true nothing is published: it prints what it would do.
+SPACING_MINUTES=N publishes every due post in one run, N minutes apart
+(instead of one post per blog per run). With DRY_RUN=true nothing is published: it prints what it would do.
 Only published posts are logged, so a day with nothing to publish changes no file.
 Appends to data/blogs/publish-log.csv.
 """
@@ -25,6 +26,7 @@ import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 from urllib.parse import quote
 
@@ -36,6 +38,7 @@ LOG = ROOT / 'data' / 'blogs' / 'publish-log.csv'
 API = 'https://www.googleapis.com/blogger/v3'
 IMAGE_BASE = 'https://mathlogicgames.com/blog-assets/'
 VN = dt.timezone(dt.timedelta(hours=7))
+SPACING = int(os.environ.get('SPACING_MINUTES') or 0)
 
 
 def token() -> str:
@@ -99,9 +102,10 @@ def main():
     session.headers['Authorization'] = f'Bearer {token()}'
     blog_ids, lives, log = {}, {}, []
     done_today = set()  # at most one post per blog per run, so a late start never floods a blog
+    published = 0
     for p in due:
         blog = p['blog']
-        if blog in done_today:
+        if blog in done_today and not SPACING:
             print(f'{p["id"]}: waiting, one post per blog per day')
             continue
         if blog not in blog_ids:
@@ -136,12 +140,16 @@ def main():
             print(f'{p["id"]}: would publish "{p["title"]}" on {blog} ({len(html)} chars)')
             done_today.add(blog)
             continue
+        if SPACING and published:
+            print(f'Waiting {SPACING} minutes before the next post...', flush=True)
+            time.sleep(SPACING * 60)
         body = {'kind': 'blogger#post', 'title': p['title'], 'content': html, 'labels': p.get('labels', [])}
         res = api(session, 'POST', f'{API}/blogs/{blog_ids[blog]}/posts/?isDraft=false', json=body)
-        print(f'{p["id"]}: published {res.get("url")}')
+        print(f'{p["id"]}: published {res.get("url")}', flush=True)
         lives[blog].append({'title': p['title'], 'url': res.get('url')})
         log.append([today, p['id'], blog, p['title'], 'published', res.get('url', '')])
         done_today.add(blog)
+        published += 1
 
     if log and not dry:
         new = not LOG.exists()

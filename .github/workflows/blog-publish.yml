@@ -9,6 +9,9 @@ on:
         description: 'Only show what would be published'
         type: boolean
         default: true
+      spacing_minutes:
+        description: 'Publish all due posts in this run, this many minutes apart (0 = one post per blog per run)'
+        default: '0'
 
 permissions:
   contents: write
@@ -20,7 +23,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v5
 
@@ -38,6 +41,7 @@ jobs:
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
+          SPACING_MINUTES: ${{ inputs.spacing_minutes }}
         run: |
           set -o pipefail
           python scripts/blog_publish.py | tee -a "$GITHUB_STEP_SUMMARY"
