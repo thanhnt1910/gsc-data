@@ -1,0 +1,48 @@
+name: Blog index status (Search Console)
+
+on:
+  schedule:
+    - cron: '41 3 * * 1,4' # Mondays and Thursdays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check index status of the blog posts
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: |
+          set -o pipefail
+          python scripts/blog_index.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit changes
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Blog index status, run $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 8 + 3)); done
+          exit 1
