@@ -34,12 +34,13 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE = ROOT / 'data' / 'blogs' / 'queue.json'
-LOG = ROOT / 'data' / 'blogs' / 'publish-log.csv'
+LOG = ROOT / 'data' / 'blogs' / ('publish-log-%s.csv' % os.environ['TOPIC'].strip() if os.environ.get('TOPIC', '').strip() else 'publish-log.csv')
 API = 'https://www.googleapis.com/blogger/v3'
 IMAGE_BASE = 'https://mathlogicgames.com/blog-assets/'
 VN = dt.timezone(dt.timedelta(hours=7))
 SPACING = int(os.environ.get('SPACING_MINUTES') or 0)
 MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN') or 10)  # 0 = no cap
+TOPIC = (os.environ.get('TOPIC') or '').strip()  # only posts of this topic (a keyword); empty = all
 
 
 def token() -> str:
@@ -88,6 +89,9 @@ def main():
     dry = os.environ.get('DRY_RUN', '').lower() in ('1', 'true', 'yes')
     q = json.loads(QUEUE.read_text(encoding='utf-8'))
     posts, alts = q['posts'], q['images']
+    if TOPIC:
+        posts = [p for p in posts if p.get('topic', '2048') == TOPIC]
+        print(f'Topic {TOPIC}: {len(posts)} posts in the queue.')
     titles = {p['id']: p['title'] for p in posts}
     today = dt.datetime.now(VN).date().isoformat()
     if dry and not any(p['date'] <= today for p in posts):

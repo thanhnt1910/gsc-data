@@ -2,48 +2,76 @@ name: Blog publish (scheduled posts)
 
 on:
   schedule:
-    - cron: '17 2 * * *' # 09:17 Vietnam time: up to 10 posts, 30 minutes apart
-    - cron: '17 8 * * *' # 15:17 Vietnam time: the next 10
+    - cron: '17 2 * * *' # 09:17 Vietnam time: up to 10 posts per topic, 30 minutes apart
+    - cron: '17 8 * * *' # 15:17 Vietnam time: the next 10 per topic
   workflow_dispatch:
     inputs:
       dry_run:
         description: 'Only show what would be published'
         type: boolean
         default: true
+      only_topic:
+        description: 'Run one topic only: 2048, mg (multiplication games) or tt (times tables games). Empty = all'
+        default: ''
       spacing_minutes:
         description: 'Minutes between two posts (0 = at most one post per blog per run)'
         default: '30'
       max_per_run:
-        description: 'Most posts to publish in this run (0 = no cap)'
+        description: 'Most posts to publish per topic in this run (0 = no cap)'
         default: '10'
 
 permissions:
   contents: write
 
-concurrency:
-  group: blog-publish
-  cancel-in-progress: false
-
 jobs:
   publish:
+    # One job per topic (keyword). Topics run side by side; each topic is serialized with itself.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { topic: '2048', delay: 0 }
+          - { topic: 'mg', delay: 10 }
+          - { topic: 'tt', delay: 20 }
+    concurrency:
+      group: blog-publish-${{ matrix.topic }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 340
     steps:
+      - name: Skip topics that were not asked for
+        id: gate
+        run: |
+          if [ -z "${{ inputs.only_topic }}" ] || [ "${{ inputs.only_topic }}" = "${{ matrix.topic }}" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v5
+        if: steps.gate.outputs.run == 'true'
 
       - uses: actions/setup-python@v6
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: '3.12'
           cache: pip
 
       - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
         run: pip install -r requirements.txt
 
+      - name: Stagger the topics by a few minutes
+        if: steps.gate.outputs.run == 'true' && inputs.dry_run != true
+        run: sleep $(( ${{ matrix.delay }} * 60 ))
+
       - name: Publish due posts
+        if: steps.gate.outputs.run == 'true'
         env:
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          TOPIC: ${{ matrix.topic }}
           DRY_RUN: ${{ inputs.dry_run }}
           SPACING_MINUTES: ${{ inputs.spacing_minutes || '30' }}
           MAX_PER_RUN: ${{ inputs.max_per_run || '10' }}
@@ -52,6 +80,7 @@ jobs:
           python scripts/blog_publish.py | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Commit changes
+        if: steps.gate.outputs.run == 'true'
         run: |
           git add data
           if git diff --cached --quiet; then
@@ -60,6 +89,6 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Blog publish, run $(date -u +%F)"
-          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          git commit -m "Blog publish ${{ matrix.topic }}, run $(date -u +%F)"
+          for i in $(seq 1 10); do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 10 + 3)); done
           exit 1
