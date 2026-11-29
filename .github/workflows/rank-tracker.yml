@@ -1,0 +1,61 @@
+name: Rank tracker (2048 pages)
+
+on:
+  schedule:
+    - cron: '23 2 */2 * *' # every 2 days, 02:23 UTC (09:23 Vietnam time)
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: 'Comma-separated page URLs (blank = the 2048 pages in the script)'
+        default: ''
+      keywords:
+        description: 'Comma-separated keywords to always report (blank = default list)'
+        default: ''
+      name:
+        description: 'Output folder under data/rank'
+        default: '2048'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rank-tracker
+  cancel-in-progress: false
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check positions
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+          BING_API_KEY: ${{ secrets.BING_API_KEY }}
+          RANK_PAGES: ${{ inputs.pages }}
+          RANK_KEYWORDS: ${{ inputs.keywords }}
+          RANK_NAME: ${{ inputs.name }}
+        run: python scripts/rank_tracker.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit changes
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Rank tracker, run $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
