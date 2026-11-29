@@ -1,0 +1,42 @@
+name: Blog publish now (scheduled lot 1 posts)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only show what would be published'
+        type: boolean
+        default: true
+      spacing_minutes:
+        description: 'Minutes between two posts'
+        default: '30'
+
+concurrency:
+  group: blog-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Publish scheduled posts now
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          SPACING_MINUTES: ${{ inputs.spacing_minutes }}
+        run: |
+          set -o pipefail
+          python scripts/blog_publish_scheduled.py | tee -a "$GITHUB_STEP_SUMMARY"
