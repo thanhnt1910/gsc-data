@@ -2,8 +2,7 @@ name: Blog publish (scheduled posts)
 
 on:
   schedule:
-    - cron: '17 2 * * *' # 09:17 Vietnam time: up to 10 posts per topic, 30 minutes apart
-    - cron: '17 8 * * *' # 15:17 Vietnam time: the next 10 per topic
+    - cron: '17 2 * * *' # 09:17 Vietnam time: up to 5 posts per topic, 30 minutes apart
   workflow_dispatch:
     inputs:
       dry_run:
@@ -18,7 +17,7 @@ on:
         default: '30'
       max_per_run:
         description: 'Most posts to publish per topic in this run (0 = no cap)'
-        default: '10'
+        default: '5'
 
 permissions:
   contents: write
@@ -37,7 +36,7 @@ jobs:
       group: blog-publish-${{ matrix.topic }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 240
     steps:
       - name: Skip topics that were not asked for
         id: gate
@@ -74,7 +73,7 @@ jobs:
           TOPIC: ${{ matrix.topic }}
           DRY_RUN: ${{ inputs.dry_run }}
           SPACING_MINUTES: ${{ inputs.spacing_minutes || '30' }}
-          MAX_PER_RUN: ${{ inputs.max_per_run || '10' }}
+          MAX_PER_RUN: ${{ inputs.max_per_run || '5' }}
         run: |
           set -o pipefail
           python scripts/blog_publish.py | tee -a "$GITHUB_STEP_SUMMARY"

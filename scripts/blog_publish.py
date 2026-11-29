@@ -39,7 +39,7 @@ API = 'https://www.googleapis.com/blogger/v3'
 IMAGE_BASE = 'https://mathlogicgames.com/blog-assets/'
 VN = dt.timezone(dt.timedelta(hours=7))
 SPACING = int(os.environ.get('SPACING_MINUTES') or 0)
-MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN') or 10)  # 0 = no cap
+MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN') or 5)  # 0 = no cap
 TOPIC = (os.environ.get('TOPIC') or '').strip()  # only posts of this topic (a keyword); empty = all
 
 
