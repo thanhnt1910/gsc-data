@@ -2,7 +2,8 @@ name: Blog publish (scheduled posts)
 
 on:
   schedule:
-    - cron: '17 2 * * *' # daily, 02:17 UTC (09:17 Vietnam time)
+    - cron: '17 2 * * *' # 09:17 Vietnam time: up to 10 posts, 30 minutes apart
+    - cron: '17 8 * * *' # 15:17 Vietnam time: the next 10
   workflow_dispatch:
     inputs:
       dry_run:
@@ -10,8 +11,11 @@ on:
         type: boolean
         default: true
       spacing_minutes:
-        description: 'Publish all due posts in this run, this many minutes apart (0 = one post per blog per run)'
-        default: '0'
+        description: 'Minutes between two posts (0 = at most one post per blog per run)'
+        default: '30'
+      max_per_run:
+        description: 'Most posts to publish in this run (0 = no cap)'
+        default: '10'
 
 permissions:
   contents: write
@@ -23,7 +27,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v5
 
@@ -41,7 +45,8 @@ jobs:
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
-          SPACING_MINUTES: ${{ inputs.spacing_minutes }}
+          SPACING_MINUTES: ${{ inputs.spacing_minutes || '30' }}
+          MAX_PER_RUN: ${{ inputs.max_per_run || '10' }}
         run: |
           set -o pipefail
           python scripts/blog_publish.py | tee -a "$GITHUB_STEP_SUMMARY"

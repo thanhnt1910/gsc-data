@@ -39,6 +39,7 @@ API = 'https://www.googleapis.com/blogger/v3'
 IMAGE_BASE = 'https://mathlogicgames.com/blog-assets/'
 VN = dt.timezone(dt.timedelta(hours=7))
 SPACING = int(os.environ.get('SPACING_MINUTES') or 0)
+MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN') or 10)  # 0 = no cap
 
 
 def token() -> str:
@@ -93,7 +94,7 @@ def main():
         # Preview the first scheduled day, so a dry run before it still tests access.
         today = min(p['date'] for p in posts)
         print(f'Dry run: previewing the first scheduled day, {today}.')
-    due = [p for p in posts if p['date'] <= today]
+    due = sorted((p for p in posts if p['date'] <= today), key=lambda p: p['date'])  # stable: oldest day first
     print(f'Today (Vietnam): {today}. Due posts: {len(due)} of {len(posts)}.')
     if not due:
         return
@@ -108,10 +109,21 @@ def main():
         if blog in done_today and not SPACING:
             print(f'{p["id"]}: waiting, one post per blog per day')
             continue
+        if MAX_PER_RUN and published >= MAX_PER_RUN:
+            print(f'{p["id"]}: waiting for the next run (cap of {MAX_PER_RUN} posts per run reached)')
+            continue
         if blog not in blog_ids:
-            info = api(session, 'GET', f'{API}/blogs/byurl?url={quote(blog, safe="")}')
-            blog_ids[blog] = info['id']
-            lives[blog] = live_posts(session, info['id'])
+            try:
+                info = api(session, 'GET', f'{API}/blogs/byurl?url={quote(blog, safe="")}')
+                blog_ids[blog] = info['id']
+                lives[blog] = live_posts(session, info['id'])
+            except RuntimeError as e:
+                blog_ids[blog] = None
+                print(f'{p["id"]}: waiting, blog not reachable ({blog}): {str(e)[:160]}')
+                continue
+        if blog_ids[blog] is None:
+            print(f'{p["id"]}: waiting, blog not reachable ({blog})')
+            continue
         by_title = {norm(x['title']): x['url'] for x in lives[blog]}
         if norm(p['title']) in by_title:
             print(f'{p["id"]}: already live at {by_title[norm(p["title"])]}')
