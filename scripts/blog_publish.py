@@ -86,6 +86,10 @@ def main():
     posts, alts = q['posts'], q['images']
     titles = {p['id']: p['title'] for p in posts}
     today = dt.datetime.now(VN).date().isoformat()
+    if dry and not any(p['date'] <= today for p in posts):
+        # Preview the first scheduled day, so a dry run before it still tests access.
+        today = min(p['date'] for p in posts)
+        print(f'Dry run: previewing the first scheduled day, {today}.')
     due = [p for p in posts if p['date'] <= today]
     print(f'Today (Vietnam): {today}. Due posts: {len(due)} of {len(posts)}.')
     if not due:
