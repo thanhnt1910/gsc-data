@@ -3,6 +3,7 @@ name: Blog publish (scheduled posts)
 on:
   schedule:
     - cron: '17 2 * * *' # 09:17 Vietnam time: up to 5 posts per topic, 30 minutes apart
+    - cron: '47 4 * * *' # backup, 11:47 Vietnam time: GitHub sometimes skips a scheduled run; posts already live are skipped, so a second run never duplicates
   workflow_dispatch:
     inputs:
       dry_run:
