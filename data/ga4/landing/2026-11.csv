@@ -635,9 +635,7 @@ date,landingPage,sessions,engagedSessions,activeUsers
 2026-11-28,/games/skate-hooligans,1,0,1
 2026-11-28,/games/the-end-of-the-tunnel,1,0,1
 2026-11-29,/,8,4,4
-2026-11-29,,1,0,0
-2026-11-29,/2048-games,1,0,1
-2026-11-29,/games/2048-number-merge,1,0,1
+2026-11-29,(not set),1,0,1
 2026-11-29,/games/ball-sort-puzzle,1,0,1
 2026-11-29,/games/chroma-tower,1,0,1
 2026-11-29,/games/coin-merge,1,0,1
@@ -648,7 +646,6 @@ date,landingPage,sessions,engagedSessions,activeUsers
 2026-11-29,/games/gt-micro-racers,1,0,1
 2026-11-29,/games/last-stand-zombie-defense,1,0,1
 2026-11-29,/games/mathpup-gold,1,0,1
-2026-11-29,/games/minesweeper-infinite,1,0,1
 2026-11-29,/games/noob-math-challenge,1,0,1
 2026-11-29,/games/scrap-car-merge,1,0,1
 2026-11-29,/games/short-backgammon,1,0,1
@@ -656,5 +653,4 @@ date,landingPage,sessions,engagedSessions,activeUsers
 2026-11-29,/games/the-three-tiles-in-the-halloween-world,1,1,1
 2026-11-29,/games/threads,1,0,1
 2026-11-29,/privacy,1,0,1
-2026-11-29,/search,1,0,1
 2026-11-29,/v6k2mq9t/uxvp0w7o/syit0z3y/https://mathlogicgames.com/games/gang-war-strike-shooter,1,0,1

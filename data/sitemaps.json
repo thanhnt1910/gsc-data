@@ -14,5 +14,22 @@
     "lastSubmitted": "2026-11-29T07:57:54.373Z",
     "path": "https://mathlogicgames.com/sitemap-index.xml",
     "warnings": "0"
+  },
+  {
+    "contents": [
+      {
+        "indexed": "0",
+        "submitted": "355",
+        "type": "web"
+      }
+    ],
+    "errors": "0",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "lastDownloaded": "2026-11-19T17:45:37.698Z",
+    "parent": "https://mathlogicgames.com/sitemap-index.xml",
+    "path": "https://mathlogicgames.com/sitemap-0.xml",
+    "type": "sitemap",
+    "warnings": "0"
   }
 ]
