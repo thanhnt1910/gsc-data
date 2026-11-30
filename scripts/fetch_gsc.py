@@ -173,6 +173,17 @@ def month_chunks(start: dt.date, end: dt.date):
 def save_sitemaps(session, site: str) -> None:
     data = call(session, 'GET', f'{API}/sites/{quote(site, safe="")}/sitemaps')
     sitemaps = sorted(data.get('sitemap', []), key=lambda s: s.get('path', ''))
+    # For a sitemap index, also record its child sitemaps: Search Console counts
+    # URLs per child, and the index row alone can show an old number.
+    for sm in list(sitemaps):
+        if sm.get('isSitemapsIndex'):
+            try:
+                kids = call(session, 'GET', f'{API}/sites/{quote(site, safe="")}/sitemaps?sitemapIndex={quote(sm["path"], safe="")}')
+                for kid in kids.get('sitemap', []):
+                    kid['parent'] = sm['path']
+                    sitemaps.append(kid)
+            except ApiError as e:
+                sm['childrenError'] = str(e)[:200]
     DATA.mkdir(parents=True, exist_ok=True)
     (DATA / 'sitemaps.json').write_text(json.dumps(sitemaps, indent=2, sort_keys=True) + '\n', encoding='utf-8')
 
