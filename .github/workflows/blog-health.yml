@@ -1,0 +1,57 @@
+name: Blog health (are the blogs still alive?)
+
+on:
+  schedule:
+    - cron: '23 3 * * *' # every day, 03:23 UTC (10:23 Vietnam)
+  workflow_dispatch:
+    inputs:
+      blogs:
+        description: 'Comma-separated blog URLs (blank = the default list in blog_status.py)'
+        default: ''
+      skip_web:
+        description: 'true = only use the Blogger API (skip fetching public pages)'
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-health
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check the blogs
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          BLOGS: ${{ inputs.blogs }}
+          SKIP_WEB: ${{ inputs.skip_web }}
+        run: |
+          set -o pipefail
+          python scripts/blog_health.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit changes
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Blog health, run $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
