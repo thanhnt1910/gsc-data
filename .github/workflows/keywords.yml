@@ -46,7 +46,6 @@ jobs:
           EXPAND: ${{ inputs.expand }}
           RISING: ${{ inputs.rising }}
           ANCHOR: ${{ inputs.anchor || 'minesweeper' }}
-          BING_API_KEY: ${{ secrets.BING_API_KEY }}
         run: python scripts/keyword_demand.py
 
       - name: Commit results

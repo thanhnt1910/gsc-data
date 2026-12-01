@@ -319,6 +319,9 @@ def bing_level(n) -> str | None:
 
 
 def verdict(g: str | None, b: str | None) -> str:
+    # SEO here is Google-only: without a Bing key the verdict is the Google (Trends) grade alone.
+    if b is None and g is not None and not os.environ.get('BING_API_KEY', '').strip():
+        return g
     if g is None or b is None:
         have = f'google {g}' if g else f'bing {b}' if b else 'no data'
         return f'incomplete ({have})'
