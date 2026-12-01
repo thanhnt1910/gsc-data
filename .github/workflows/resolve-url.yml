@@ -1,0 +1,22 @@
+name: Resolve a short URL (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'URL to follow'
+        default: 'https://qr.ae/pFQecJ'
+
+permissions:
+  contents: read
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Follow redirects
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          curl -s -L -o /dev/null -A "Mozilla/5.0" -w "status=%{http_code} final=%{url_effective}\n" "$URL" | tee -a "$GITHUB_STEP_SUMMARY"
