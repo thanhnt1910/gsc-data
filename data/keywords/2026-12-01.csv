@@ -1,34 +1,32 @@
 keyword,verdict,google_level,bing_level,trends_vs_anchor,trends_rising_ratio,bing_weekly_broad,bing_weekly_exact,source,autocomplete_related,autocomplete_game_intent,autocomplete_top
-2048,high,high,,0.3312,0.93,,,input,10,1,2048 | 2048 bit rsa | 2048 cupcakes | 2048 rsa | 2048-bit rsa encryption
-freecell,high,high,,0.1908,1.03,,,input,10,5,freecell | freecell solitaire | freecell 247 | freecell green felt | freecell io
-mancala,high + rising,high,,0.0544,1.52,,,input,10,4,mancala | mancala rules | mancala game | mancala board | mancala instructions
-minesweeper,high,high,,1.0,0.76,,,input,10,3,minesweeper | minesweeper google | minesweeper online | minesweeper plus | minesweeper game
-minesweeper google,high,high,,0.1295,0.68,,,input,10,2,minesweeper google | minesweeper google doodle | minesweeper google game | minesweeper google how to play | minesweeper google baseball
-multiplication table,high,high,,0.064,0.83,,,input,10,1,multiplication table | multiplication table printable | multiplication table 1-12 | multiplication table 1-12 printable pdf | multiplication table worksheets
-times tables,high + rising,high,,0.1176,1.35,,,input,10,2,times tables.com | times tables chart | times tables games | times tables worksheets | times tables rock stars
-typing games,high,high,,0.1322,0.82,,,input,10,3,typing games | typing games for kids | typing games free | typing games for adults | typing games for beginners
-2048 game,medium,medium,,0.0209,0.93,,,input,10,1,2048 game | 2048 game online | 2048 game strategy | 2048 game offline | 2048 game 8x8
-cryptogram,medium,medium,,0.0115,1.27,,,input,10,2,cryptograms | cryptogram puzzles | cryptograms online | cryptogram game | cryptogram letters and numbers answers
-how to play minesweeper,medium,medium,,0.0173,0.65,,,input,10,1,how to play minesweeper | how to play minesweeper on google games | how to play minesweeper google doodle | how to play minesweeper for beginners | how to play minesweeper for idiots
-minesweeper online,medium,medium,,0.011,0.57,,,input,10,3,minesweeper online | minesweeper online free | minesweeper online multiplayer | minesweeper online mobile | minesweeper online ranks
-multiplication facts,medium,medium,,0.0198,0.76,,,input,10,1,multiplication facts | multiplication facts worksheets | multiplication facts practice | multiplication facts games | multiplication facts 0-12 printable pdf
-multiplication games,medium,medium,,0.0432,1.16,,,input,10,5,multiplication games | multiplication games for kids | multiplication games for 3rd grade | multiplication games for 4th grade | multiplication games for 3rd grade free
-play minesweeper,medium,medium,,0.0247,0.65,,,input,7,4,play minesweeper | play minesweeper online | play minesweeper online free | play minesweeper free | play minesweeper google
-times tables games,medium + rising,medium,,0.0217,1.56,,,input,10,4,times tables games | times tables games free | times tables games for kids | times tables games online | times tables games 3x3 speed escape
-2048 online,low + rising,low,,0.0005,4.56,,,input,7,6,2048 online | 2048 online game | 2048 online free | 2048 online game free | 2048 online game 8x8
-2048 strategy,low,low,,0.0001,,,,input,9,1,2048 strategy | 2048 strategy reddit | 2048 strategy guide | 2048 strategy tips | 2048 strategy to get 8192
-9 times table,low,low,,0.0036,1.02,,,input,10,0,9 times table | 9 times table trick | 9 times table chart | 9 times table song | 9 times table worksheet
-free multiplication games,low + rising,low,,0.0011,1.75,,,input,10,4,free multiplication games | free multiplication games for kids | free multiplication games for 3rd grade | free multiplication games for 4th graders | free multiplication games online
-how does minesweeper work,low + rising,low,,0.0002,3.71,,,input,9,1,how does minesweeper work | how does minesweeper work on google | how does minesweeper work the game | how does minesweeper work arc raiders | how does minesweeper work numbers
-how to play minesweeper google,low,low,,0.0023,0.85,,,input,7,1,how to play minesweeper google | how to play minesweeper google doodle | how to play minesweeper google game | how to play minesweeper google on mobile | how to play minesweeper google on ipad
-is minesweeper luck,low,low,,0.0001,,,,input,9,1,is minesweeper luck | is minesweeper luck or skill | is minesweeper luck based | is minesweeper luck sometimes | is minesweeper luck game
-kakuro,low + rising,low,,0.0014,3.35,,,input,10,4,kakuro | kakuro puzzle | kakuro online | kakuro definition | kakuro cheat sheet
-minesweeper strategy,low,low,,0.0002,,,,input,7,0,minesweeper strategy | minesweeper strategy patterns | minesweeper strategies and tips | minesweeper strategy guide | minesweeper strategy reddit
-multiplication games for kids,low + rising,low,,0.0003,1.51,,,input,10,4,multiplication games for kids | multiplication games for kids free | multiplication games for kids online free | multiplication games for kids app | multiplication games for kids online
-nonogram,low + rising,low,,0.006,1.44,,,input,10,4,nonograms | nonogram puzzle | nonogram online | nonogram solver | nonograms katana
-play 2048,low + rising,low,,0.0004,7.67,,,input,8,4,play 2048 | play 2048 online | play 2048 game | play 2048 online free | play 2048 cupcakes
-times table games,low + rising,low,,0.0049,2.08,,,input,10,5,times table games | times table games for kids | times table games online | times table games free | times table games for kids free
-times tables game,low + rising,low,,0.0006,11.06,,,input,10,4,times tables games | times tables game free | times tables games for kids | times tables games online | times tables games 3x3 speed escape
-2048 game unblocked,none,none,,0.0,,,,input,2,0,2048 game unblocked | 2048 snake game unblocked | ball run 2048 game unblocked
-how to win 2048,none,none,,0.0,,,,input,10,2,how to win 2048 | how to win 2048 every time | how to win 2048 cupcakes | how to win 2048 game | how to win 2048 easy
-what do the numbers mean in minesweeper,none,none,,0.0,,,,input,3,1,what do the numbers mean in minesweeper | what do the numbers mean in minesweeper google | what do the numbers mean in minesweeper game | what do the flags mean in minesweeper | what did the numbers mean in minesweeper
+brain games,high,high,,0.0927,0.87,,,input,10,2,brain games | brain games for adults | brain games show | brain games for kids | brain games online
+checkers,high,high,,0.4375,1.04,,,input,10,2,checkers | checkers near me | checkers online | checkers menu | checkers san francisco
+chess online,high + rising,high,,0.1298,1.33,,,input,10,3,chess online | chess online free | chess online 2 player | chess online for kids | chess online game
+connect 4,high,high,,0.1817,0.96,,,input,10,3,connect 4 | connect 4 online | connect 4 game | connect 4 solver | connect 4 strategy
+math games,high,high,,2.0442,0.76,,,input,10,3,math games | math games for kids | math games online | math games free | math games for grade 3
+simulator games,high,high,,0.1097,1.26,,,input,10,2,simulator games | simulator games ps5 | simulator games on xbox | simulator games pc | simulator games on steam
+tic tac toe,high,high,,0.1484,0.95,,,input,10,5,tic tac toe | tic tac toe game | tic tac toe 2 player | tic tac toe online | tic tac toe 2 player online
+word search,high,high,,0.4116,0.96,,,input,10,3,word search | word search puzzles | word search printable | word search generator | word search maker
+coloring games,medium,medium,,0.0226,1.23,,,input,10,5,coloring games | coloring games for kids | coloring games for free | coloring games online | coloring games color & paint
+cooking games,medium,medium,,0.0376,0.97,,,input,10,3,cooking games | cooking games online | cooking games switch | cooking games online free | cooking games nintendo switch
+dress up games,medium,medium,,0.0338,0.94,,,input,10,4,dress up games | dress up games for girls | dress up games online | dress up games for adults | dress up games for girls free
+flag quiz,medium,medium,,0.0259,1.16,,,input,10,1,flag quiz | flag quiz game | flag quizzes | flag quiz hard | flag quiz sporcle
+geography quiz,medium,medium,,0.0237,1.08,,,input,10,2,geography quiz | geography quizzes | geography quiz game | geography quiz with answers | geography quizzes jetpunk
+hill climb racing,medium,medium,,0.0169,1.01,,,input,10,2,hill climb racing | hill climb racing 2 | hill climb racing 3 | hill climb racing 1 | hill climb racing online
+idle games,medium,medium,,0.0259,0.96,,,input,10,3,idle games | idle games online | idle games on steam | idle games reddit | idle games browser
+kids math games,medium,medium,,0.0397,0.88,,,input,10,4,kids math games | kids math games free | kids math games online | kids math games free online | kids math games app
+maze games,medium + rising,medium,,0.0207,1.41,,,input,10,5,maze games | maze games online free | maze games for kids | maze games online | maze games for adults
+memory games,medium,medium,,0.0499,1.03,,,input,10,5,memory games | memory games for adults | memory games for kids | memory games for seniors | memory games for kids online
+spot the difference,medium,medium,,0.0251,1.0,,,input,10,3,spot the difference | spot the difference games | spot the difference meme | spot the difference pictures | spot the difference for kids
+stickman hook,medium,medium,,0.027,0.77,,,input,10,4,stickman hook | stickman hook game | stickman hook 2 | stickman hook poki | stickman hook online game
+tower defense games,medium,medium,,0.0125,0.81,,,input,10,2,tower defense games | tower defense games online | tower defense games steam | tower defense games ps5 | tower defense games on switch
+tycoon games,medium,medium,,0.021,1.17,,,input,10,3,tycoon games | tycoon games online | tycoon games steam | tycoon games on switch | tycoon games ps5
+dominoes online,low + rising,low,,0.0028,1.67,,,input,5,3,dominoes online game | dominoes online | domino's online ordering | dominoes online game free | dominoes online specials
+dots and boxes,low + rising,low,,0.0013,2.95,,,input,10,5,dots and boxes | dots and boxes game | dots and boxes strategy | dots and boxes printable | dots and boxes online
+draughts,low + rising,low,,0.0006,11.27,,,input,10,1,draughts | draughtsman | draughtsmanship | draughts meaning | draughtsman meaning
+hexa sort,low + rising,low,,0.0001,1.76,,,input,10,6,hexa sort | hexa sort game | hexa sort promo codes 2026 | hexa sort game online | hexa sort game online free
+idle tycoon,low + rising,low,,0.0013,1.81,,,input,10,7,idle tycoon games | idle tycoon | idle tycoon games online | idle tycoon games no ads | idle tycoon miner
+match 3 games,low + rising,low,,0.0018,2.1,,,input,10,6,match 3 games | match 3 games free | match 3 games free online | match 3 games for adults | match 3 games free download for android
+merge games,low,low,,0.0095,0.92,,,input,10,4,merge games | merge games online | merge games ai | merge games free | merge games with no ads
+screw puzzle,low + rising,low,,0.0002,4.5,,,input,10,6,screw puzzle game | screw puzzle | screw puzzle nuts and bolts | screw puzzle game download free | screw puzzle game online
+sort puzzle,low + rising,low,,0.0022,2.35,,,input,10,5,sort puzzle | sort puzzle cash | sort puzzle game | sort puzzle solver | sort puzzle game online
