@@ -1,0 +1,32 @@
+name: Inspect sitemap field (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: 'property-hint=sitemap-url pairs, comma separated'
+        default: 'mathlogicgames.com=https://mathlogicgames.com/sitemap-0.xml,tnchub.com=https://tnchub.com/sitemap-index.xml'
+      sample:
+        description: 'URLs to inspect per site'
+        default: '60'
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Inspect
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          SITES: ${{ inputs.sites }}
+          SAMPLE: ${{ inputs.sample }}
+        run: python scripts/inspect_sitemap_field.py | tee -a "$GITHUB_STEP_SUMMARY"
