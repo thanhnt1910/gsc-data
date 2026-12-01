@@ -35,19 +35,19 @@ Không có truy vấn nào.
 | puzzle 2048 math | 4.0 | = | 4 | 0 |
 | 2048 math | 6.0 | = | 3 | 0 |
 | 2048game math | 4.0 | = | 2 | 0 |
+| 2048 merge blocks math game | 7.0 | = | 1 | 0 |
+| 2048 math game free | 10.0 | = | 1 | 0 |
+| math 2048 game free | 6.0 | = | 1 | 0 |
 | 2048 games | 9.0 | = | 1 | 0 |
 | math 2048 | 10.0 | = | 1 | 0 |
-| 2048 math game free | 10.0 | = | 1 | 0 |
-| 2048 merge blocks math game | 7.0 | = | 1 | 0 |
-| math 2048 game free | 6.0 | = | 1 | 0 |
 
 ### /blog/the-history-of-2048-why-its-still-popular/ (4 lượt hiển thị)
 
 | Truy vấn | Vị trí | Đổi | Hiển thị | Click |
 |---|---|---|---|---|
-| when did 2048 | 7.0 | mới | 1 | 0 |
-| when did 2048 come out | 8.0 | mới | 1 | 0 |
 | why 2048 | 9.0 | mới | 1 | 0 |
+| when did 2048 come out | 8.0 | mới | 1 | 0 |
 | who created 2048 game | 6.0 | mới | 1 | 0 |
+| when did 2048 | 7.0 | mới | 1 | 0 |
 
 Không có lượt hiển thị: /games/2048-number-merge/, /games/2048/, /blog/how-to-win-2048/
