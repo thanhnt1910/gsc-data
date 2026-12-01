@@ -1,13 +1,12 @@
 keyword,verdict,google_level,bing_level,trends_vs_anchor,trends_rising_ratio,bing_weekly_broad,bing_weekly_exact,source,autocomplete_related,autocomplete_game_intent,autocomplete_top
-chess game,high + rising,high,,0.1705,1.63,,,input,10,3,chess game | chess game 6 | chess game online | chess game review | chess game analyzer
-chess puzzles,medium + rising,medium,,0.0139,2.57,,,input,10,2,chess puzzles | chess puzzles free | chess puzzles for beginners | chess puzzles for kids | chess puzzles online
-how to play chess,medium + rising,medium,,0.0352,1.87,,,input,10,0,how to play chess | how to play chess for beginners | how to play chess for kids | how to play chess for dummies | how to play chess for beginners pdf
-play chess online,medium + rising,medium,,0.0205,1.36,,,input,10,5,play chess online | play chess online free | play chess online with friends | play chess online against computer | play chess online free with friends
-shogi,medium + rising,medium,,0.0136,1.52,,,input,10,3,shogi | shogi game | shogi board | shogi vs chess | shogi pieces
-chess variants,low,low,,0.0003,,,,input,10,4,chess variants | chess variants online | chess variants on mobile | chess variants vs bots | chess variants play
-chinese chess online,low,low,,0.0002,,,,input,10,5,chinese chess online | chinese chess online 2 player | chinese chess online free | chinese chess online 2 player with friends | chinese chess online against computer
-hexagonal chess,low,low,,0.0001,,,,input,10,2,hexagonal chess | hexagonal chess board | hexagonal chess online | hexagonal chess rules | hexagonal chess set
-xiangqi,low,low,,0.0005,,,,input,10,2,xiangqi | xiangqi meaning | xiangqi online | xiangqi pronunciation | xiangqi game
-makruk,none,none,,0.0,,,,input,9,2,makruk | makruk chess | makruk thai | makruk game | makruk online
-shogi online,none,none,,0.0,,,,input,10,5,shogi online | shogi online vs ai | shogi online free | shogi online game | shogi online 2 player
-xiangqi online,none,none,,0.0,,,,input,10,3,xiangqi online | xiangqi online free | xiangqi online with friends | xiangqi online 2 player | xiangqi online play
+crossword puzzle,high,high,,0.2265,0.97,,,input,10,3,crossword puzzles | crossword puzzles free | crossword puzzles online | crossword puzzle maker | crossword puzzles online free
+daily crossword,high,high,,0.1018,1.1,,,input,10,6,daily crossword | daily crossword puzzle | daily crossword free | daily crossword washington post | daily crossword puzzle answers today
+number crossword,medium,medium,,0.0259,1.11,,,input,10,2,number crossword | number crossword puzzle | number crossword clue 6 letters | number crossword clue 6 letters starts with o | number crossword clue
+crossword puzzle online,low + rising,low,,0.001,4.92,,,input,10,3,crossword puzzle online | crossword puzzle online free | crossword puzzle online free game | crossword puzzle online journal | crossword puzzle online easy
+math crossword,low + rising,low,,0.0025,1.72,,,input,10,5,math crossword | math crossword puzzles | math crossword puzzles printable | math crossword puzzles pdf | math crossword number puzzle with answers
+math crossword puzzle,low,low,,0.0001,1.06,,,input,10,3,math crossword puzzles | math crossword puzzles printable | math crossword puzzles pdf | math crossword puzzles for adults | math crossword puzzles online
+math tic tac toe,low + rising,low,,0.0004,2.55,,,input,10,5,math tic tac toe | math tic tac toe worksheets | math tic tac toe method | math tic tac toe online | math tic tac toe 2 player
+tic tac toe online,low + rising,low,,0.0009,2.24,,,input,10,5,tic tac toe online | tic tac toe online 2 player | tic tac toe online game | tic tac toe online free | tic tac toe online multiplayer
+ultimate tic tac toe,low + rising,low,,0.0002,4.14,,,input,10,5,ultimate tic tac toe | ultimate tic tac toe rules | ultimate tic tac toe online | ultimate tic tac toe strategy | ultimate tic tac toe how to play
+cross math puzzle,none,none,,0.0,,,,input,10,2,cross math puzzle | cross math puzzles printable pdf | cross math puzzle books | cross math puzzle with answer | cross math puzzle online
+tic tac toe multiplayer,none,none,,0.0,,,,input,10,4,tic tac toe multiplayer | tic tac toe multiplayer online | tic tac toe multiplayer offline | tic tac toe multiplayer game | tic tac toe multiplayer with friends
