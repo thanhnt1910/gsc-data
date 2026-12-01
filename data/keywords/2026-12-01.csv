@@ -1,32 +1,13 @@
 keyword,verdict,google_level,bing_level,trends_vs_anchor,trends_rising_ratio,bing_weekly_broad,bing_weekly_exact,source,autocomplete_related,autocomplete_game_intent,autocomplete_top
-brain games,high,high,,0.0927,0.87,,,input,10,2,brain games | brain games for adults | brain games show | brain games for kids | brain games online
-checkers,high,high,,0.4375,1.04,,,input,10,2,checkers | checkers near me | checkers online | checkers menu | checkers san francisco
-chess online,high + rising,high,,0.1298,1.33,,,input,10,3,chess online | chess online free | chess online 2 player | chess online for kids | chess online game
-connect 4,high,high,,0.1817,0.96,,,input,10,3,connect 4 | connect 4 online | connect 4 game | connect 4 solver | connect 4 strategy
-math games,high,high,,2.0442,0.76,,,input,10,3,math games | math games for kids | math games online | math games free | math games for grade 3
-simulator games,high,high,,0.1097,1.26,,,input,10,2,simulator games | simulator games ps5 | simulator games on xbox | simulator games pc | simulator games on steam
-tic tac toe,high,high,,0.1484,0.95,,,input,10,5,tic tac toe | tic tac toe game | tic tac toe 2 player | tic tac toe online | tic tac toe 2 player online
-word search,high,high,,0.4116,0.96,,,input,10,3,word search | word search puzzles | word search printable | word search generator | word search maker
-coloring games,medium,medium,,0.0226,1.23,,,input,10,5,coloring games | coloring games for kids | coloring games for free | coloring games online | coloring games color & paint
-cooking games,medium,medium,,0.0376,0.97,,,input,10,3,cooking games | cooking games online | cooking games switch | cooking games online free | cooking games nintendo switch
-dress up games,medium,medium,,0.0338,0.94,,,input,10,4,dress up games | dress up games for girls | dress up games online | dress up games for adults | dress up games for girls free
-flag quiz,medium,medium,,0.0259,1.16,,,input,10,1,flag quiz | flag quiz game | flag quizzes | flag quiz hard | flag quiz sporcle
-geography quiz,medium,medium,,0.0237,1.08,,,input,10,2,geography quiz | geography quizzes | geography quiz game | geography quiz with answers | geography quizzes jetpunk
-hill climb racing,medium,medium,,0.0169,1.01,,,input,10,2,hill climb racing | hill climb racing 2 | hill climb racing 3 | hill climb racing 1 | hill climb racing online
-idle games,medium,medium,,0.0259,0.96,,,input,10,3,idle games | idle games online | idle games on steam | idle games reddit | idle games browser
-kids math games,medium,medium,,0.0397,0.88,,,input,10,4,kids math games | kids math games free | kids math games online | kids math games free online | kids math games app
-maze games,medium + rising,medium,,0.0207,1.41,,,input,10,5,maze games | maze games online free | maze games for kids | maze games online | maze games for adults
-memory games,medium,medium,,0.0499,1.03,,,input,10,5,memory games | memory games for adults | memory games for kids | memory games for seniors | memory games for kids online
-spot the difference,medium,medium,,0.0251,1.0,,,input,10,3,spot the difference | spot the difference games | spot the difference meme | spot the difference pictures | spot the difference for kids
-stickman hook,medium,medium,,0.027,0.77,,,input,10,4,stickman hook | stickman hook game | stickman hook 2 | stickman hook poki | stickman hook online game
-tower defense games,medium,medium,,0.0125,0.81,,,input,10,2,tower defense games | tower defense games online | tower defense games steam | tower defense games ps5 | tower defense games on switch
-tycoon games,medium,medium,,0.021,1.17,,,input,10,3,tycoon games | tycoon games online | tycoon games steam | tycoon games on switch | tycoon games ps5
-dominoes online,low + rising,low,,0.0028,1.67,,,input,5,3,dominoes online game | dominoes online | domino's online ordering | dominoes online game free | dominoes online specials
-dots and boxes,low + rising,low,,0.0013,2.95,,,input,10,5,dots and boxes | dots and boxes game | dots and boxes strategy | dots and boxes printable | dots and boxes online
-draughts,low + rising,low,,0.0006,11.27,,,input,10,1,draughts | draughtsman | draughtsmanship | draughts meaning | draughtsman meaning
-hexa sort,low + rising,low,,0.0001,1.76,,,input,10,6,hexa sort | hexa sort game | hexa sort promo codes 2026 | hexa sort game online | hexa sort game online free
-idle tycoon,low + rising,low,,0.0013,1.81,,,input,10,7,idle tycoon games | idle tycoon | idle tycoon games online | idle tycoon games no ads | idle tycoon miner
-match 3 games,low + rising,low,,0.0018,2.1,,,input,10,6,match 3 games | match 3 games free | match 3 games free online | match 3 games for adults | match 3 games free download for android
-merge games,low,low,,0.0095,0.92,,,input,10,4,merge games | merge games online | merge games ai | merge games free | merge games with no ads
-screw puzzle,low + rising,low,,0.0002,4.5,,,input,10,6,screw puzzle game | screw puzzle | screw puzzle nuts and bolts | screw puzzle game download free | screw puzzle game online
-sort puzzle,low + rising,low,,0.0022,2.35,,,input,10,5,sort puzzle | sort puzzle cash | sort puzzle game | sort puzzle solver | sort puzzle game online
+chess game,high + rising,high,,0.1705,1.63,,,input,10,3,chess game | chess game 6 | chess game online | chess game review | chess game analyzer
+chess puzzles,medium + rising,medium,,0.0139,2.57,,,input,10,2,chess puzzles | chess puzzles free | chess puzzles for beginners | chess puzzles for kids | chess puzzles online
+how to play chess,medium + rising,medium,,0.0352,1.87,,,input,10,0,how to play chess | how to play chess for beginners | how to play chess for kids | how to play chess for dummies | how to play chess for beginners pdf
+play chess online,medium + rising,medium,,0.0205,1.36,,,input,10,5,play chess online | play chess online free | play chess online with friends | play chess online against computer | play chess online free with friends
+shogi,medium + rising,medium,,0.0136,1.52,,,input,10,3,shogi | shogi game | shogi board | shogi vs chess | shogi pieces
+chess variants,low,low,,0.0003,,,,input,10,4,chess variants | chess variants online | chess variants on mobile | chess variants vs bots | chess variants play
+chinese chess online,low,low,,0.0002,,,,input,10,5,chinese chess online | chinese chess online 2 player | chinese chess online free | chinese chess online 2 player with friends | chinese chess online against computer
+hexagonal chess,low,low,,0.0001,,,,input,10,2,hexagonal chess | hexagonal chess board | hexagonal chess online | hexagonal chess rules | hexagonal chess set
+xiangqi,low,low,,0.0005,,,,input,10,2,xiangqi | xiangqi meaning | xiangqi online | xiangqi pronunciation | xiangqi game
+makruk,none,none,,0.0,,,,input,9,2,makruk | makruk chess | makruk thai | makruk game | makruk online
+shogi online,none,none,,0.0,,,,input,10,5,shogi online | shogi online vs ai | shogi online free | shogi online game | shogi online 2 player
+xiangqi online,none,none,,0.0,,,,input,10,3,xiangqi online | xiangqi online free | xiangqi online with friends | xiangqi online 2 player | xiangqi online play
