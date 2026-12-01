@@ -1,0 +1,28 @@
+name: Bluesky feed (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      actor:
+        description: 'Bluesky handle'
+        default: 'mathlogic.bsky.social'
+
+permissions:
+  contents: read
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Latest posts
+        env:
+          ACTOR: ${{ inputs.actor }}
+        run: |
+          curl -s "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=$ACTOR&limit=10" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)
+          for it in d.get('feed',[]):
+              p=it['post']
+              print(p['uri'].rsplit('/',1)[-1], p['record']['createdAt'], 'images' if p.get('embed') else 'no-embed', '|', p['record']['text'].replace(chr(10),' '))
+          " | tee -a "$GITHUB_STEP_SUMMARY"
