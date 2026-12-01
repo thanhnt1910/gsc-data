@@ -1,4 +1,4 @@
-name: Rank tracker (2048 pages)
+name: Rank tracker (2048 and Minesweeper pages)
 
 on:
   schedule:
@@ -6,14 +6,14 @@ on:
   workflow_dispatch:
     inputs:
       pages:
-        description: 'Comma-separated page URLs (blank = the 2048 pages in the script)'
+        description: 'Comma-separated page URLs (blank = the pages of the group in the script)'
         default: ''
       keywords:
         description: 'Comma-separated keywords to always report (blank = default list)'
         default: ''
       name:
-        description: 'Output folder under data/rank'
-        default: '2048'
+        description: 'Group / output folder under data/rank (2048 or minesweeper); blank = all groups'
+        default: ''
 
 permissions:
   contents: write

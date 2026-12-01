@@ -19,7 +19,8 @@ number the GSC web UI shows. A tracked keyword with no impressions has no
 position: it means the page was not shown for it, not that it ranks 100+.
 
 Configuration (environment, all optional):
-  RANK_NAME      folder name under data/rank (default: 2048)
+  RANK_NAME      folder name under data/rank; a name in GROUPS uses that group's pages and
+                 keywords, empty runs every group (default: empty)
   RANK_PAGES     comma-separated URLs (default: PAGES below)
   RANK_KEYWORDS  comma-separated keywords to always report (default: KEYWORDS)
 """
@@ -51,6 +52,25 @@ KEYWORDS = [
     '2048 number merge', 'number merge', '2048 merge', '2048 puzzle', 'merge numbers game',
     'who made 2048', 'when did 2048 come out', 'how to win 2048', '2048 strategy',
 ]
+MINESWEEPER_PAGES = [
+    f'{SITE}/games/minesweeper/',
+    f'{SITE}/games/minesweeper-infinite/',
+    f'{SITE}/games/explainable-minesweeper/',
+    f'{SITE}/games/minesweeper-duel/',
+    f'{SITE}/minesweeper-games/',
+    f'{SITE}/blog/how-to-play-minesweeper/',
+    f'{SITE}/blog/is-minesweeper-luck-or-skill/',
+]
+MINESWEEPER_KEYWORDS = [
+    'minesweeper', 'minesweeper online', 'play minesweeper', 'minesweeper game', 'minesweeper free',
+    'free minesweeper', 'how to play minesweeper', 'is minesweeper luck', 'is minesweeper luck based',
+    'does minesweeper require luck', 'is minesweeper a game of luck', 'minesweeper strategy',
+]
+# Groups tracked when RANK_NAME is empty: folder name -> (pages, keywords).
+GROUPS = {
+    '2048': (PAGES, KEYWORDS),
+    'minesweeper': (MINESWEEPER_PAGES, MINESWEEPER_KEYWORDS),
+}
 BING_API = 'https://ssl.bing.com/webmaster/api.svc/json'
 BING_SITE = 'https://mathlogicgames.com/'
 HISTORY_COLS = ['run', 'engine', 'page', 'query', 'clicks', 'impressions', 'position']
@@ -213,9 +233,16 @@ def report(name, run, rows, prev_run, prev_rows, pages, keywords, engines_ok):
 
 
 def main():
-    name = os.environ.get('RANK_NAME', '').strip() or '2048'
-    pages = env_list('RANK_PAGES', PAGES)
-    keywords = env_list('RANK_KEYWORDS', KEYWORDS)
+    name = os.environ.get('RANK_NAME', '').strip()
+    if name:
+        pages_default, keywords_default = GROUPS.get(name, (PAGES, KEYWORDS))
+        track(name, env_list('RANK_PAGES', pages_default), env_list('RANK_KEYWORDS', keywords_default))
+    else:
+        for group, (pages, keywords) in GROUPS.items():
+            track(group, pages, keywords)
+
+
+def track(name, pages, keywords):
     out = DATA / 'rank' / name
     out.mkdir(parents=True, exist_ok=True)
     run = dt.date.today().isoformat()
