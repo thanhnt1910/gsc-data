@@ -1,0 +1,36 @@
+name: Keyword position in Search Console (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      property:
+        description: 'Property hint, e.g. tnchub.com'
+        default: 'tnchub.com'
+      phrase:
+        description: 'Queries containing this text'
+        default: 'block blast'
+      days:
+        description: 'Days back'
+        default: '90'
+
+permissions:
+  contents: read
+
+jobs:
+  position:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Query
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          PROP: ${{ inputs.property }}
+          PHRASE: ${{ inputs.phrase }}
+          DAYS: ${{ inputs.days }}
+        run: python scripts/keyword_position.py | tee -a "$GITHUB_STEP_SUMMARY"
