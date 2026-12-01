@@ -1,0 +1,2 @@
+sc-domain:tnchub.com	siteRestrictedUser
+sc-domain:mathlogicgames.com	siteRestrictedUser
