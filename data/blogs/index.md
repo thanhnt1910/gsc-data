@@ -1,4 +1,4 @@
-# Blog index status, checked 2026-11-30
+# Blog index status, checked 2026-12-01
 
 | Blog | Post | Google says | Last crawl |
 |---|---|---|---|
