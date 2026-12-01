@@ -1,7 +1,34 @@
 keyword,verdict,google_level,bing_level,trends_vs_anchor,trends_rising_ratio,bing_weekly_broad,bing_weekly_exact,source,autocomplete_related,autocomplete_game_intent,autocomplete_top
-2048 game,medium,medium,high,0.0207,0.99,12769,12430,input,10,1,2048 game | 2048 game online | 2048 game strategy | 2048 game offline | 2048 game cupcake
-multiplication games,medium,medium,medium,0.0426,1.11,2069,1695,input,10,5,multiplication games | multiplication games free | multiplication games for kids | multiplication games for 3rd grade | multiplication games for 4th grade
-2048 online,low + rising,low,low,0.0006,2.73,43,16,input,7,6,2048 online | 2048 online game | 2048 online free | 2048 online game free | 2048 online game 8x8
-times tables game,low + rising,low,low,0.0007,4.8,183,26,input,10,4,times tables games | times tables game free | times tables games for kids | times tables games online | times tables games 3x3 speed escape
-2048 number puzzle,none,none,none,0.0,,0,0,input,5,3,2048 number puzzle game | 2048 number puzzle | 2048 number puzzle game free online | 2048 number puzzle game apk | 2048 puzzle number merge
-timed multiplication game,none,none,none,0.0,,0,0,input,2,1,timed multiplication games | timed multiplication games online | multiplication timed games free | timed math games | timed math games online
+2048,high,high,,0.3312,0.93,,,input,10,1,2048 | 2048 bit rsa | 2048 cupcakes | 2048 rsa | 2048-bit rsa encryption
+freecell,high,high,,0.1908,1.03,,,input,10,5,freecell | freecell solitaire | freecell 247 | freecell green felt | freecell io
+mancala,high + rising,high,,0.0544,1.52,,,input,10,4,mancala | mancala rules | mancala game | mancala board | mancala instructions
+minesweeper,high,high,,1.0,0.76,,,input,10,3,minesweeper | minesweeper google | minesweeper online | minesweeper plus | minesweeper game
+minesweeper google,high,high,,0.1295,0.68,,,input,10,2,minesweeper google | minesweeper google doodle | minesweeper google game | minesweeper google how to play | minesweeper google baseball
+multiplication table,high,high,,0.064,0.83,,,input,10,1,multiplication table | multiplication table printable | multiplication table 1-12 | multiplication table 1-12 printable pdf | multiplication table worksheets
+times tables,high + rising,high,,0.1176,1.35,,,input,10,2,times tables.com | times tables chart | times tables games | times tables worksheets | times tables rock stars
+typing games,high,high,,0.1322,0.82,,,input,10,3,typing games | typing games for kids | typing games free | typing games for adults | typing games for beginners
+2048 game,medium,medium,,0.0209,0.93,,,input,10,1,2048 game | 2048 game online | 2048 game strategy | 2048 game offline | 2048 game 8x8
+cryptogram,medium,medium,,0.0115,1.27,,,input,10,2,cryptograms | cryptogram puzzles | cryptograms online | cryptogram game | cryptogram letters and numbers answers
+how to play minesweeper,medium,medium,,0.0173,0.65,,,input,10,1,how to play minesweeper | how to play minesweeper on google games | how to play minesweeper google doodle | how to play minesweeper for beginners | how to play minesweeper for idiots
+minesweeper online,medium,medium,,0.011,0.57,,,input,10,3,minesweeper online | minesweeper online free | minesweeper online multiplayer | minesweeper online mobile | minesweeper online ranks
+multiplication facts,medium,medium,,0.0198,0.76,,,input,10,1,multiplication facts | multiplication facts worksheets | multiplication facts practice | multiplication facts games | multiplication facts 0-12 printable pdf
+multiplication games,medium,medium,,0.0432,1.16,,,input,10,5,multiplication games | multiplication games for kids | multiplication games for 3rd grade | multiplication games for 4th grade | multiplication games for 3rd grade free
+play minesweeper,medium,medium,,0.0247,0.65,,,input,7,4,play minesweeper | play minesweeper online | play minesweeper online free | play minesweeper free | play minesweeper google
+times tables games,medium + rising,medium,,0.0217,1.56,,,input,10,4,times tables games | times tables games free | times tables games for kids | times tables games online | times tables games 3x3 speed escape
+2048 online,low + rising,low,,0.0005,4.56,,,input,7,6,2048 online | 2048 online game | 2048 online free | 2048 online game free | 2048 online game 8x8
+2048 strategy,low,low,,0.0001,,,,input,9,1,2048 strategy | 2048 strategy reddit | 2048 strategy guide | 2048 strategy tips | 2048 strategy to get 8192
+9 times table,low,low,,0.0036,1.02,,,input,10,0,9 times table | 9 times table trick | 9 times table chart | 9 times table song | 9 times table worksheet
+free multiplication games,low + rising,low,,0.0011,1.75,,,input,10,4,free multiplication games | free multiplication games for kids | free multiplication games for 3rd grade | free multiplication games for 4th graders | free multiplication games online
+how does minesweeper work,low + rising,low,,0.0002,3.71,,,input,9,1,how does minesweeper work | how does minesweeper work on google | how does minesweeper work the game | how does minesweeper work arc raiders | how does minesweeper work numbers
+how to play minesweeper google,low,low,,0.0023,0.85,,,input,7,1,how to play minesweeper google | how to play minesweeper google doodle | how to play minesweeper google game | how to play minesweeper google on mobile | how to play minesweeper google on ipad
+is minesweeper luck,low,low,,0.0001,,,,input,9,1,is minesweeper luck | is minesweeper luck or skill | is minesweeper luck based | is minesweeper luck sometimes | is minesweeper luck game
+kakuro,low + rising,low,,0.0014,3.35,,,input,10,4,kakuro | kakuro puzzle | kakuro online | kakuro definition | kakuro cheat sheet
+minesweeper strategy,low,low,,0.0002,,,,input,7,0,minesweeper strategy | minesweeper strategy patterns | minesweeper strategies and tips | minesweeper strategy guide | minesweeper strategy reddit
+multiplication games for kids,low + rising,low,,0.0003,1.51,,,input,10,4,multiplication games for kids | multiplication games for kids free | multiplication games for kids online free | multiplication games for kids app | multiplication games for kids online
+nonogram,low + rising,low,,0.006,1.44,,,input,10,4,nonograms | nonogram puzzle | nonogram online | nonogram solver | nonograms katana
+play 2048,low + rising,low,,0.0004,7.67,,,input,8,4,play 2048 | play 2048 online | play 2048 game | play 2048 online free | play 2048 cupcakes
+times table games,low + rising,low,,0.0049,2.08,,,input,10,5,times table games | times table games for kids | times table games online | times table games free | times table games for kids free
+times tables game,low + rising,low,,0.0006,11.06,,,input,10,4,times tables games | times tables game free | times tables games for kids | times tables games online | times tables games 3x3 speed escape
+2048 game unblocked,none,none,,0.0,,,,input,2,0,2048 game unblocked | 2048 snake game unblocked | ball run 2048 game unblocked
+how to win 2048,none,none,,0.0,,,,input,10,2,how to win 2048 | how to win 2048 every time | how to win 2048 cupcakes | how to win 2048 game | how to win 2048 easy
+what do the numbers mean in minesweeper,none,none,,0.0,,,,input,3,1,what do the numbers mean in minesweeper | what do the numbers mean in minesweeper google | what do the numbers mean in minesweeper game | what do the flags mean in minesweeper | what did the numbers mean in minesweeper
