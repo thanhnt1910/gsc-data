@@ -1,10 +1,10 @@
-name: Resolve a short URL (read-only)
+name: Resolve short URLs (read-only)
 
 on:
   workflow_dispatch:
     inputs:
       url:
-        description: 'URL to follow'
+        description: 'URLs to follow, comma separated'
         default: 'https://qr.ae/pFQecJ'
 
 permissions:
@@ -13,10 +13,15 @@ permissions:
 jobs:
   resolve:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
       - name: Follow redirects
         env:
-          URL: ${{ inputs.url }}
+          URLS: ${{ inputs.url }}
         run: |
-          curl -s -L -o /dev/null -A "Mozilla/5.0" -w "status=%{http_code} final=%{url_effective}\n" "$URL" | tee -a "$GITHUB_STEP_SUMMARY"
+          for u in $(echo "$URLS" | tr ',' ' '); do
+            curl -s -L -A "Mozilla/5.0" -o /tmp/page.html -w "status=%{http_code} src=$u final=%{url_effective}\n" "$u" | tee -a "$GITHUB_STEP_SUMMARY"
+            grep -o '<title[^>]*>[^<]*' /tmp/page.html | head -1 | sed 's/^/   title: /' | tee -a "$GITHUB_STEP_SUMMARY"
+            grep -o 'property="og:title" content="[^"]*' /tmp/page.html | head -1 | sed 's/^/   og: /' | tee -a "$GITHUB_STEP_SUMMARY"
+            grep -o 'property="og:url" content="[^"]*' /tmp/page.html | head -1 | sed 's/^/   ogurl: /' | tee -a "$GITHUB_STEP_SUMMARY"
+          done
