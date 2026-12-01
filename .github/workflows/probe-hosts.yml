@@ -1,0 +1,28 @@
+name: Probe host variants (www, http)
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Comma-separated URLs to probe'
+        default: 'https://www.mathlogicgames.com/,https://www.mathlogicgames.com/games/2048-number-merge/,https://www.mathlogicgames.com/games/candy-farm/,http://www.mathlogicgames.com/,https://mathlogicgames.com/'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Probe
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          URLS: ${{ inputs.urls }}
+        run: python scripts/probe_hosts.py | tee -a "$GITHUB_STEP_SUMMARY"
