@@ -7,7 +7,7 @@ Nguyên tắc: một tài khoản MathLogic cho mỗi nền tảng. Chỉ nói n
 
 - Link từ Pinterest, Bluesky, Quora, Flipboard, Wakelet gần như luôn là **nofollow**. Chúng mang lượt truy cập và tín hiệu thương hiệu, không tăng DR đáng kể. Nguồn dofollow là các blog Blogspot.
 - Không hứa thứ hạng. Mọi số liệu thứ hạng lấy từ Search Console (Google). Không dùng số Bing.
-- Mỗi lần đăng, gắn mã theo dõi: thay `bluesky` bằng `pinterest`, `quora`, `flipboard`, `wakelet` trong `?utm_source=bluesky&utm_medium=social`. Nền tảng mới: `mastodon`, `x`.
+- Mỗi lần đăng, gắn mã theo dõi: thay `bluesky` bằng `pinterest`, `quora`, `flipboard`, `wakelet` trong `?utm_source=bluesky&utm_medium=social`. Nền tảng mới: `x`.
 - Đăng xong, gửi mình link bài để ghi vào MathLogic Link Tracker (tab Nhật ký đăng).
 - Giới hạn: Pinterest 1 pin mỗi ngày, Bluesky 1 bài mỗi ngày, Quora tối đa 2 câu trả lời mỗi ngày, Flipboard chỉ flip bài đã lên.
 
@@ -20,7 +20,6 @@ Nguyên tắc: một tài khoản MathLogic cho mỗi nền tảng. Chỉ nói n
 | Quora | Math Logic | `We build free browser math and logic games and write short guides for players, parents and teachers.` | https://mathlogicgames.com/?utm_source=quora&utm_medium=social |
 | Flipboard | MathLogic | `Guides, strategy and free games for 2048, Minesweeper, times tables and logic puzzles.` | https://mathlogicgames.com/?utm_source=flipboard&utm_medium=social |
 | Wakelet | MathLogic | `Collections of free math and logic games and how to use them.` | https://mathlogicgames.com/?utm_source=wakelet&utm_medium=social |
-| Mastodon | mathlogic (chọn máy chủ mastodon.social nếu chưa có ưu tiên khác) | `Free math and logic games in the browser: 2048, Minesweeper, times tables. Tips and short guides. #MathGames #LogicPuzzles #TimesTables` | https://mathlogicgames.com/?utm_source=mastodon&utm_medium=social |
 | X | MathLogic (nếu trùng tên, thêm Games hoặc HQ) | `Free math and logic games in the browser: 2048, Minesweeper, times tables. Tips and short guides.` | https://mathlogicgames.com/?utm_source=x&utm_medium=social |
 
 ## 3. Bảng ảnh pin (đã làm sẵn, 1000×1500)
@@ -142,18 +141,17 @@ Minesweeper or 2048? Two free number puzzles: one asks you to reason about hidde
 Songs and chants help some children learn the times tables, flashcards help others. A calm free game for checking one table at a time: https://mathlogicgames.com/games/multiplication-table/?utm_source=bluesky&utm_medium=social #timestables
 ```
 
-## 6b. Mastodon, X: cách đăng
+## 6b. X: cách đăng
 
-**Nguyên tắc:** dùng lại nội dung đã có, đăng mỗi nền tảng một giờ khác nhau (đừng đăng hai nơi cùng một phút). Đổi `utm_source` trong link theo từng nền tảng.
+**Nguyên tắc:** dùng lại nội dung đã có. Đổi `utm_source` trong link thành `x`.
 
 | Nền tảng | Đăng gì | Cách làm | Tần suất |
 |---|---|---|---|
-| Mastodon | Bài Bluesky của ngày (mục 6), kèm ảnh | Giữ hashtag, viết hoa từng từ (`#TimesTables`). Thêm mô tả ảnh (alt text) một câu. `utm_source=mastodon` | 1 bài mỗi ngày |
 | X | Bài Bluesky của ngày, kèm ảnh | Mọi bài Bluesky trong file này đều vừa 280 ký tự (link tính 23 ký tự). `utm_source=x` | 1 bài mỗi ngày |
 
-Cách chọn nội dung theo ngày: ngày nào có bài Bluesky nào (mục 6) thì dùng đúng bài đó cho Mastodon và X.
+Cách chọn nội dung theo ngày: ngày nào có bài Bluesky nào (mục 6) thì dùng đúng bài đó cho X.
 
-Không dùng Threads, Lemon8 và không tạo Instagram (quyết định ngày 2/12).
+Không dùng Threads, Lemon8, Mastodon và không tạo Instagram (quyết định ngày 2/12).
 
 ## 7. Quora: 3 câu trả lời (tìm câu hỏi có sẵn, link đúng một lần ở cuối)
 
