@@ -202,7 +202,7 @@ Thêm mục bằng tab **Web page**: dán link, thêm ghi chú ngắn.
 |---|---|---|---|
 | Free puzzle games | https://tnchub.com/category/puzzle/ | `More free puzzle games to play in the browser.` | Đã thêm |
 | Block Blaster | https://tnchub.com/games/block-blaster/ | `A free browser block puzzle on an 8x8 grid. Blocks cannot be rotated.` | Đã thêm |
-| B1 How to Play | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html | `The rules and a few habits for clearing more lines.` | Làm tiếp |
+| B1 How to Play | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html | `The rules and a few habits for clearing more lines.` | Đã thêm |
 | B6 đến B5 | Link sau khi lên | Dùng ghi chú ở mục 9 (Wakelet) | Thêm 1–2 mục mỗi ngày |
 
 ## 9c. Lemmy (chờ duyệt)
