@@ -11,7 +11,7 @@ Từ khoá chốt: block blast, block blast online, block blast free. Tên game 
 - Cần **tài khoản riêng cho TNCHub** trên từng nền tảng, không dùng chung với MathLogic. Việc tạo tài khoản chỉ bạn làm được.
 - Chỉ dùng luật có trong trang game: lưới 8×8, kéo khối từ khay, không xoay được, xoá hàng hoặc cột đầy, hết lượt khi không khối nào còn đặt được, chơi miễn phí trên trình duyệt, không cần tài khoản.
 - Không nói "đã chơi thử nhiều" hay viết số liệu về game mà trang không có.
-- Mã theo dõi: thay `bluesky` bằng `pinterest`, `quora`, `flipboard`, `wakelet` trong `?utm_source=bluesky&utm_medium=social`. Nền tảng mới: `lemon8`, `mastodon`, `threads`, `x`.
+- Mã theo dõi: thay `bluesky` bằng `pinterest`, `quora`, `flipboard`, `wakelet` trong `?utm_source=bluesky&utm_medium=social`. Nền tảng mới: `lemon8`, `mastodon`, `x`.
 - Đăng xong, gửi mình link để ghi vào TNCHub Link Tracker (tab Nhật ký đăng).
 
 ## 2. Hồ sơ tài khoản (làm một lần)
@@ -25,7 +25,6 @@ Từ khoá chốt: block blast, block blast online, block blast free. Tên game 
 | Wakelet | TNCHub | `Collections of free browser puzzle games.` | https://tnchub.com/?utm_source=wakelet&utm_medium=social |
 | Lemon8 | TNCHub | `Free browser games and short guides: block puzzles, logic and more.` | https://tnchub.com/?utm_source=lemon8&utm_medium=social |
 | Mastodon | tnchub (chọn máy chủ mastodon.social nếu chưa có ưu tiên khác) | `Free browser games and short guides: block puzzles, logic and more. #BlockPuzzle #PuzzleGames #BrowserGames` | https://tnchub.com/?utm_source=mastodon&utm_medium=social |
-| Threads | Dùng tài khoản Instagram TNCHub (Threads cần Instagram) | `Free browser games and short guides: block puzzles, logic and more.` | https://tnchub.com/?utm_source=threads&utm_medium=social |
 | X | TNCHub (nếu trùng tên, thêm Games hoặc HQ) | `Free browser games and short guides: block puzzles, logic and more.` | https://tnchub.com/?utm_source=x&utm_medium=social |
 
 ## 3. Ảnh pin đã làm sẵn (1000×1500)
@@ -108,20 +107,19 @@ Questions to ask while a child plays a block puzzle: which line is nearly full? 
 
 Ảnh blog nằm ở https://tnchub.com/blog-assets/ (tải về từ đó hoặc dùng bản bạn đã nhận).
 
-## 6b. Lemon8, Mastodon, Threads, X: cách đăng
+## 6b. Lemon8, Mastodon, X: cách đăng
 
 **Nguyên tắc:** dùng lại nội dung đã có, đăng mỗi nền tảng một giờ khác nhau (đừng đăng cả bốn nơi cùng một phút). Đổi `utm_source` trong link theo từng nền tảng.
 
 | Nền tảng | Đăng gì | Cách làm | Tần suất |
 |---|---|---|---|
 | Mastodon | Bài Bluesky của ngày (mục 6), kèm ảnh | Giữ hashtag, viết hoa từng từ (`#BlockPuzzle`). Thêm mô tả ảnh (alt text) một câu. `utm_source=mastodon` | 1 bài mỗi ngày |
-| Threads | Bài Bluesky của ngày, kèm ảnh | Có thể bỏ hashtag hoặc giữ một thẻ. `utm_source=threads` | 1 bài mỗi ngày |
 | X | Bài Bluesky của ngày, kèm ảnh | Mọi bài Bluesky trong file này đều vừa 280 ký tự (link tính 23 ký tự). `utm_source=x` | 1 bài mỗi ngày |
 | Lemon8 | Ảnh pin của ngày (mục 3 và 5) + tiêu đề + mô tả pin | Link bấm được trong bài thường bị hạn chế trên Lemon8: để link trang chủ ở hồ sơ và kiểm tra trong ứng dụng. Không dán link utm vào chú thích nếu không bấm được. | 1 bài mỗi ngày hoặc cách ngày |
 
-Cách chọn nội dung theo ngày: ngày nào có bài Bluesky nào (mục 6) thì dùng đúng bài đó cho Mastodon, Threads, X. Với Lemon8 dùng ảnh pin cùng ngày trong bảng mục 4.
+Cách chọn nội dung theo ngày: ngày nào có bài Bluesky nào (mục 6) thì dùng đúng bài đó cho Mastodon và X. Với Lemon8 dùng ảnh pin cùng ngày trong bảng mục 4.
 
-Lưu ý: Threads cần tài khoản Instagram. Nếu chưa muốn tạo Instagram thì bỏ Threads, làm ba nơi còn lại.
+Không dùng Threads và không tạo Instagram (quyết định ngày 2/12).
 
 ## 7. Quora: 2 câu trả lời (tìm câu hỏi có sẵn, link một lần ở cuối)
 
