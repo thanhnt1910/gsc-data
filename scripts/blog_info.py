@@ -21,3 +21,9 @@ for u in [x.strip() for x in os.environ.get('BLOG_URLS', '').split(',') if x.str
 print('| blog | language | posts |\n|---|---|---|')
 for i in infos:
     print(f'| {i.get("url")} ({i.get("name")}) | {i.get("locale", {}).get("language")} | {i.get("posts", {}).get("totalItems")} |')
+
+if os.environ.get('LIST_POSTS', '').lower() in ('1', 'true', 'yes'):
+    for i in infos:
+        print(f'\nLive posts of {i.get("url")}:')
+        for x in bp.live_posts(s, i['id']):
+            print(f'- {x["published"][:10]} | {x["title"]} | {x["url"]}')

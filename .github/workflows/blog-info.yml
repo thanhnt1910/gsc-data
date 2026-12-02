@@ -6,6 +6,9 @@ on:
       blog_id:
         description: 'Numeric Blogger blog id (the number in the dashboard link), optional'
         default: ''
+      list_posts:
+        description: 'true = also list the live posts of each blog'
+        default: 'false'
       blog_urls:
         description: 'Comma-separated blog addresses, optional'
         default: ''
@@ -31,4 +34,5 @@ jobs:
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
           BLOG_ID: ${{ inputs.blog_id }}
           BLOG_URLS: ${{ inputs.blog_urls }}
+          LIST_POSTS: ${{ inputs.list_posts }}
         run: cd scripts && python blog_info.py | tee -a "$GITHUB_STEP_SUMMARY"
