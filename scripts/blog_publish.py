@@ -18,6 +18,11 @@ SPACING_MINUTES=N publishes every due post in one run, N minutes apart
 (instead of one post per blog per run). With DRY_RUN=true nothing is published: it prints what it would do.
 Only published posts are logged, so a day with nothing to publish changes no file.
 Appends to data/blogs/publish-log.csv.
+
+Per-post gates in queue.json:
+  approved: false   the post is never published until it is set to true (a missing key counts as approved)
+  not_before: 'YYYY-MM-DDTHH:MM' (Vietnam time)   not published before that moment; with WAIT_MAX_MINUTES=N a run
+                    sleeps until it (when it is at most N minutes away) instead of skipping the post
 """
 
 import csv
@@ -46,6 +51,7 @@ def image_base(post):
 VN = dt.timezone(dt.timedelta(hours=7))
 SPACING = int(os.environ.get('SPACING_MINUTES') or 0)
 MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN') or 5)  # 0 = no cap
+WAIT_MAX = int(os.environ.get('WAIT_MAX_MINUTES') or 0)  # sleep up to this long for a post's not_before
 TOPIC = (os.environ.get('TOPIC') or '').strip()  # only posts of this topic (a keyword); empty = all
 
 
@@ -104,7 +110,8 @@ def main():
         # Preview the first scheduled day, so a dry run before it still tests access.
         today = min(p['date'] for p in posts)
         print(f'Dry run: previewing the first scheduled day, {today}.')
-    due = sorted((p for p in posts if p['date'] <= today), key=lambda p: p['date'])  # stable: oldest day first
+    due = sorted((p for p in posts if p['date'] <= today and p.get('approved', True) is not False),
+                 key=lambda p: (p['date'], p.get('not_before', '')))  # oldest day first, then by time
     print(f'Today (Vietnam): {today}. Due posts: {len(due)} of {len(posts)}.')
     if not due:
         return
@@ -116,7 +123,22 @@ def main():
     published = 0
     for p in due:
         blog = p['blog']
-        if blog in done_today and not SPACING:
+        nb = p.get('not_before')
+        if nb:
+            at = dt.datetime.fromisoformat(nb).replace(tzinfo=VN)
+            now = dt.datetime.now(VN)
+            if at > now:
+                secs = (at - now).total_seconds()
+                if dry:
+                    print(f'{p["id"]}: would wait until {nb} (Vietnam time)')
+                elif WAIT_MAX and secs <= WAIT_MAX * 60:
+                    print(f'{p["id"]}: waiting until {nb} (Vietnam time), {int(secs // 60)} minutes', flush=True)
+                    time.sleep(secs)
+                    session.headers['Authorization'] = f'Bearer {token()}'
+                else:
+                    print(f'{p["id"]}: not before {nb} (Vietnam time)')
+                    continue
+        if blog in done_today and not SPACING and not nb:
             print(f'{p["id"]}: waiting, one post per blog per day')
             continue
         if MAX_PER_RUN and published >= MAX_PER_RUN:

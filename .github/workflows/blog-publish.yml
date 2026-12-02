@@ -16,6 +16,12 @@ on:
       spacing_minutes:
         description: 'Minutes between two posts (0 = at most one post per blog per run)'
         default: '30'
+      max_wait_minutes:
+        description: 'Sleep up to this many minutes for a post that has a not_before time (0 = skip such posts until due)'
+        default: '0'
+      stagger:
+        description: 'false = skip the start delay of the topic (manual runs that should begin at once)'
+        default: 'true'
       max_per_run:
         description: 'Most posts to publish per topic in this run (0 = no cap)'
         default: '5'
@@ -39,7 +45,7 @@ jobs:
       group: blog-publish-${{ matrix.topic }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 330
     steps:
       - name: Skip topics that were not asked for
         id: gate
@@ -64,7 +70,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Stagger the topics by a few minutes
-        if: steps.gate.outputs.run == 'true' && inputs.dry_run != true
+        if: steps.gate.outputs.run == 'true' && inputs.dry_run != true && inputs.stagger != 'false'
         run: sleep $(( ${{ matrix.delay }} * 60 ))
 
       - name: Publish due posts
@@ -77,6 +83,7 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           SPACING_MINUTES: ${{ inputs.spacing_minutes || '30' }}
           MAX_PER_RUN: ${{ inputs.max_per_run || '5' }}
+          WAIT_MAX_MINUTES: ${{ inputs.max_wait_minutes || '0' }}
         run: |
           set -o pipefail
           python scripts/blog_publish.py | tee -a "$GITHUB_STEP_SUMMARY"
