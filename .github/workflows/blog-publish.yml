@@ -11,7 +11,7 @@ on:
         type: boolean
         default: true
       only_topic:
-        description: 'Run one topic only: 2048, mg (multiplication games), tt (times tables games) or minesweeper. Empty = all'
+        description: 'Run one topic only: 2048, mg (multiplication games), tt (times tables games), minesweeper or blockblast. Empty = all'
         default: ''
       spacing_minutes:
         description: 'Minutes between two posts (0 = at most one post per blog per run)'
@@ -34,6 +34,7 @@ jobs:
           - { topic: 'mg', delay: 10 }
           - { topic: 'tt', delay: 20 }
           - { topic: 'minesweeper', delay: 30 }
+          - { topic: 'blockblast', delay: 40 }
     concurrency:
       group: blog-publish-${{ matrix.topic }}
       cancel-in-progress: false

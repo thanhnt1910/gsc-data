@@ -37,6 +37,12 @@ QUEUE = ROOT / 'data' / 'blogs' / 'queue.json'
 LOG = ROOT / 'data' / 'blogs' / ('publish-log-%s.csv' % os.environ['TOPIC'].strip() if os.environ.get('TOPIC', '').strip() else 'publish-log.csv')
 API = 'https://www.googleapis.com/blogger/v3'
 IMAGE_BASE = 'https://mathlogicgames.com/blog-assets/'
+# Posts of these topics use images hosted on their own site (the repo of that site holds public/blog-assets/).
+IMAGE_BASES = {'blockblast': 'https://tnchub.com/blog-assets/'}
+
+
+def image_base(post):
+    return IMAGE_BASES.get(post.get('topic', ''), IMAGE_BASE)
 VN = dt.timezone(dt.timedelta(hours=7))
 SPACING = int(os.environ.get('SPACING_MINUTES') or 0)
 MAX_PER_RUN = int(os.environ.get('MAX_PER_RUN') or 5)  # 0 = no cap
@@ -142,7 +148,7 @@ def main():
                 break
             html = html.replace(f'LINK_BAI_{ph[0]}_{ph[1]}', url)
         for img in re.findall(r'<!-- HÌNH: ([^ ]+) -->', html):
-            src = IMAGE_BASE + img
+            src = image_base(p) + img
             if requests.head(src, timeout=30, allow_redirects=True).status_code != 200:
                 problem = problem or f'image not live yet: {src}'
                 break

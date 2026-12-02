@@ -17,7 +17,7 @@ LOG = bp.ROOT / 'data' / 'blogs' / 'update-log.csv'
 def render(p, alts):
     html = p['content']
     for img in re.findall(r'<!-- HÌNH: ([^ ]+) -->', html):
-        src = bp.IMAGE_BASE + img
+        src = bp.image_base(p) + img
         if requests.head(src, timeout=30, allow_redirects=True).status_code != 200:
             raise RuntimeError(f'image not live: {src}')
         tag = (f'<div class="separator" style="text-align:center"><img src="{src}" '
