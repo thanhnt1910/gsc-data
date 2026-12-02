@@ -181,17 +181,76 @@ What it does not teach is much beyond that. It will not replace practice with ad
 I work on MathLogic, where a free 2048 board is here if you want to try it with a child: https://mathlogicgames.com/games/2048-number-merge/?utm_source=quora&utm_medium=social
 ```
 
-## 8. Flipboard và Wakelet
+## 8. Flipboard: chi tiết
 
-**Flipboard.** Tạp chí: `2048 and Number Puzzles`, `Times Tables and Math Facts` (đã có), `Minesweeper and Logic Puzzles` (tạo). Flip từng bài Blogspot sau khi lên, kèm nhận xét một câu bằng tiếng Anh, ví dụ:
-- `Short and practical: a plan for learning the 3 times table through its patterns.`
-- `Useful comparison for parents choosing between screen and card games.`
-- `A clear walk-through of why an almost-full 2048 board is not the end.`
-Thỉnh thoảng flip 1 bài hay của người khác về trò chơi logic để tạp chí không chỉ có link của bạn.
+**Cách làm mỗi lần flip:** mở Flipboard, bấm dấu `+` (Flip), dán link bài Blogspot sau khi bài lên, chọn tạp chí, dán nhận xét một câu bên dưới, bấm Flip. Mỗi ngày flip 2 bài của ngày đó. Link Blogspot lấy từ bảng MathLogic Link Tracker (cột Link bài) hoặc từ blog.
 
-**Wakelet.** Bộ sưu tập `Free Math Games by Skill` (đã có): thêm mỗi lần 1 bài mới. Bộ sưu tập `Minesweeper: Learn, Practise and Teach`: mục game, hub, hướng dẫn, luck-or-skill, và 2 bài Minesweeper trên Blogspot (S1, S2 sau khi đăng).
+**Ba tạp chí (tạo một lần):**
 
-## 9. Cần tránh
+| Tạp chí | Mô tả (dán nguyên văn) | Chủ đề (topic) |
+|---|---|---|
+| 2048 and Number Puzzles | `Strategy, guides and free boards for 2048 and other number puzzles.` | Games, Puzzles |
+| Times Tables and Math Facts | `Games, tricks and practice ideas for the times tables and multiplication facts.` | Education, Math |
+| Minesweeper and Logic Puzzles | `Guides, strategy and free boards for Minesweeper and other logic puzzles.` | Games, Puzzles |
+
+**Bài cần flip và nhận xét (dán nguyên văn):**
+
+| Ngày | Mã | Tiêu đề bài | Tạp chí | Nhận xét |
+|---|---|---|---|---|
+| 3/12 | T1 | Times Tables Games and Practice Ideas for Every Table | Times Tables and Math Facts | `A tidy overview of which tricks and games suit each times table.` |
+| 3/12 | N2 | Emergency Moves in 2048: When the Board Is Almost Full | 2048 and Number Puzzles | `What to do when a 2048 board is nearly full: a calm checklist.` |
+| 4/12 | G6 | Online Multiplication Games vs Board Games: Which Is Better? | Times Tables and Math Facts | `A balanced look at online games and card games for multiplication practice.` |
+| 4/12 | N4 | How the Board Size Changes 2048: 3×3, 4×4 and 5×5 | 2048 and Number Puzzles | `How a 3x3, 4x4 or 5x5 board changes the way 2048 plays.` |
+| 5/12 | T2 | The 3 Times Table: Tricks, Patterns and Practice | Times Tables and Math Facts | `Patterns and tricks that make the 3 times table easier to learn.` |
+| 5/12 | S1 | How to Play Minesweeper in Five Minutes: A Beginner Walkthrough | Minesweeper and Logic Puzzles | `A beginner walkthrough of Minesweeper that fits in five minutes.` |
+| 6/12 | G7 | Multiplication Bingo, War and Dice: Four Easy Games | Times Tables and Math Facts | `Four easy multiplication games using cards and dice.` |
+| 6/12 | N10 | 2048 Opening Moves: How to Play the First 30 Moves | 2048 and Number Puzzles | `What to aim for in your first 30 moves of 2048.` |
+| 7/12 | T3 | The 4 Times Table: Double, Double and Other Easy Tricks | Times Tables and Math Facts | `Doubling twice: an easy trick for the 4 times table.` |
+| 7/12 | G8 | How to Turn Any Multiplication Game Into a Learning Tool | Times Tables and Math Facts | `Ways to make a multiplication game real practice: before, during and after.` |
+| 8/12 | N6 | 2048 Score Goals by Skill Level: From First Game to 4096 | 2048 and Number Puzzles | `A rough guide to 2048 score goals for each level of player.` |
+| 8/12 | S2 | Minesweeper Strategy: Four Wall Patterns and a Safe Way to Guess | Minesweeper and Logic Puzzles | `Four wall patterns that solve most of a Minesweeper board, and how to guess safely.` |
+| 9/12 | T4 | The 6 Times Table: Build It From the 5s | Times Tables and Math Facts | `Build the 6 times table from the 5s, one more group at a time.` |
+| 9/12 | N8 | 10 Math Questions to Ask While Playing 2048 | 2048 and Number Puzzles | `Ten maths questions to ask a child while they play 2048.` |
+| 10/12 | G9 | Multiplication Games for Two Players: Race and Team Ideas | Times Tables and Math Facts | `Race and team ideas for multiplication games with two players.` |
+| 10/12 | S5 | Is Minesweeper Luck or Skill? What 28,500 Simulated Games Show | Minesweeper and Logic Puzzles | `How much of Minesweeper is luck? Results from simulated games with a logic-only solver.` |
+| 11/12 | T7 | Times Tables Songs, Chants and Rhymes: Do They Work? | Times Tables and Math Facts | `Songs, chants and rhymes for the times tables: when they help and when cards work better.` |
+| 11/12 | S4 | Minesweeper for Kids: A Free Logic and Number Sense Game for Children | Minesweeper and Logic Puzzles | `A free logic and number sense game for kids, and how to introduce Minesweeper.` |
+| 12/12 | G10 | Multiplication Games That Teach Division Too | Times Tables and Math Facts | `Multiplication games that also teach division through fact families.` |
+| 12/12 | S3 | Minesweeper vs 2048: Which Number Puzzle Should You Play? | Minesweeper and Logic Puzzles | `Two free number puzzles compared: Minesweeper and 2048.` |
+
+Cũng flip trang trên web khi cần: `https://mathlogicgames.com/blog/how-to-play-minesweeper/` và `https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/` (vào tạp chí Minesweeper and Logic Puzzles, nếu chưa flip).
+
+**Flip bài của người khác:** mỗi tuần 1–2 bài hay về trò chơi logic hoặc dạy bảng cửu chương từ nguồn uy tín (trường học, nhà giáo dục, trang đánh giá game). Nhận xét ví dụ: `Clear explanation, worth a read.` Mục đích là để tạp chí không chỉ toàn link của bạn.
+
+## 9. Wakelet: chi tiết
+
+Gói miễn phí giới hạn 3 bộ sưu tập, bạn còn 2 lượt. Dùng cho hai bộ dưới đây. Bài 2048 thêm vào bộ `Free Math Games by Skill` (đã có).
+
+**Bộ A: Times Tables Practice: Games and Guides** (tạo mới)
+Mô tả: `Free browser games, tricks and practice plans for the times tables and multiplication facts.`
+
+| Thứ tự | Mục | Link | Ghi chú ngắn (dán nguyên văn) | Thêm vào |
+|---|---|---|---|---|
+| 1 | Multiplication games | https://mathlogicgames.com/multiplication-games/ | `Free multiplication and times tables games to play in the browser.` | 5/12 |
+| 2 | Multiplication Table | https://mathlogicgames.com/games/multiplication-table/ | `Fill in a whole table at your own pace, with no time limit.` | 5/12 |
+| 3 | Multiplication Simulator | https://mathlogicgames.com/games/multiplication-simulator/ | `A game for practising the times tables with some speed.` | 5/12 |
+| 4 | T1, T2, T3, T4 | Link Blogspot sau khi lên | Dùng nhận xét ở bảng Flipboard | khi lên |
+| 5 | G6, G7, G8, G9, G10, T7 | Link Blogspot sau khi lên | Dùng nhận xét ở bảng Flipboard | khi lên |
+
+**Bộ B: Minesweeper: Learn, Practise and Teach** (tạo mới)
+Mô tả: `A free Minesweeper board, beginner guides, strategy and ideas for teaching the game.`
+
+| Thứ tự | Mục | Link | Ghi chú ngắn | Thêm vào |
+|---|---|---|---|---|
+| 1 | Free game | https://mathlogicgames.com/games/minesweeper/ | `Play Minesweeper free in your browser.` | 5/12 |
+| 2 | More boards | https://mathlogicgames.com/minesweeper-games/ | `Other free Minesweeper boards.` | 5/12 |
+| 3 | Beginner guide | https://mathlogicgames.com/blog/how-to-play-minesweeper/ | `The rules and four wall patterns, explained.` | 5/12 |
+| 4 | Luck or skill | https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/ | `How much of Minesweeper is luck, from simulated games.` | 5/12 |
+| 5 | S1, S2, S3, S4, S5 | Link Blogspot sau khi lên | Dùng nhận xét ở bảng Flipboard | khi lên |
+
+**Bộ có sẵn: Free Math Games by Skill:** thêm bài N2, N4, N6, N8, N10 khi lên (ghi chú lấy từ bảng Flipboard), tối đa 1–2 mục mỗi ngày.
+
+## 10. Cần tránh
 - Không gọi số liệu mô phỏng là "đã kiểm chứng": đó là kết quả của một chương trình giải đơn giản, chương trình mạnh hơn hoặc người chơi giỏi có thể thắng nhiều hơn.
 - Không đăng cùng một câu ở nhiều nền tảng cùng lúc.
 - Không bình luận khen bài của chính mình bằng tài khoản khác.

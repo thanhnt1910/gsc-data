@@ -7,11 +7,11 @@ Từ khoá chốt: block blast, block blast online, block blast free. Tên game 
 
 ## 1. Đọc trước
 
-- Link từ Pinterest, Bluesky, Quora, Flipboard, Wakelet, Reddit gần như luôn là **nofollow**: mang lượt truy cập, không tăng DR đáng kể. Nguồn dofollow là blog Block Puzzle Notes.
+- Link từ Pinterest, Bluesky, Quora, Flipboard, Wakelet gần như luôn là **nofollow**: mang lượt truy cập, không tăng DR đáng kể. Nguồn dofollow là blog Block Puzzle Notes.
 - Cần **tài khoản riêng cho TNCHub** trên từng nền tảng, không dùng chung với MathLogic. Việc tạo tài khoản chỉ bạn làm được.
 - Chỉ dùng luật có trong trang game: lưới 8×8, kéo khối từ khay, không xoay được, xoá hàng hoặc cột đầy, hết lượt khi không khối nào còn đặt được, chơi miễn phí trên trình duyệt, không cần tài khoản.
 - Không nói "đã chơi thử nhiều" hay viết số liệu về game mà trang không có.
-- Mã theo dõi: thay `bluesky` bằng `pinterest`, `quora`, `flipboard`, `wakelet`, `reddit` trong `?utm_source=bluesky&utm_medium=social`.
+- Mã theo dõi: thay `bluesky` bằng `pinterest`, `quora`, `flipboard`, `wakelet` trong `?utm_source=bluesky&utm_medium=social`.
 - Đăng xong, gửi mình link để ghi vào TNCHub Link Tracker (tab Nhật ký đăng).
 
 ## 2. Hồ sơ tài khoản (làm một lần)
@@ -132,13 +132,51 @@ A few habits help on an 8x8 grid:
 I help run TNCHub, where a free no-rotation version is here if you want to practise: https://tnchub.com/games/block-blaster/?utm_source=quora&utm_medium=social
 ```
 
-## 8. Flipboard, Wakelet, Reddit
+## 8. Flipboard: chi tiết
 
-- **Flipboard:** tạp chí `Block Puzzle Tips`. Flip từng bài Block Puzzle Notes sau khi lên, kèm một câu nhận xét tiếng Anh, ví dụ `A plain-language guide to how an 8x8 block puzzle works.` Thêm 1–2 bài hay của người khác về trò chơi logic.
-- **Wakelet:** bộ sưu tập `Block Puzzles: Learn and Play`: trang game, trang puzzle category và 7 bài blog (thêm dần mỗi ngày 1–2 mục).
-- **Reddit:** chỉ khi tài khoản đã có lịch sử bình luận ở subreddit đó. Đọc luật trước. Không đăng cùng link ở nhiều nơi và nói rõ bạn làm cho TNCHub. Nếu chưa có lịch sử, bỏ qua.
+**Cách làm mỗi lần flip:** mở Flipboard, bấm dấu `+` (Flip), dán link bài Block Puzzle Notes sau khi bài lên, chọn tạp chí `Block Puzzle Tips`, dán nhận xét bên dưới, bấm Flip. Mỗi ngày flip bài của ngày đó.
 
-## 9. Cần tránh
+**Tạp chí (tạo một lần):**
+- Tên: `Block Puzzle Tips`
+- Mô tả: `Guides and free browser games for block puzzles and logic games.`
+- Chủ đề (topic): Games, Puzzles
+
+**Bài cần flip và nhận xét (dán nguyên văn):**
+
+| Ngày | Mã | Tiêu đề bài | Link | Nhận xét |
+|---|---|---|---|---|
+| 2/12 | B1 | Block Blaster Game: How to Play and Clear More Lines | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html | `A plain-language guide to how an 8x8 block puzzle works.` |
+| 3/12 | B6 | Block Blast Online: Where to Play a Free Block Puzzle in Your Browser | Link sau khi lên | `What people usually want from a block puzzle online, and a free one to try.` |
+| 4/12 | B3 | Seven Habits That Keep an 8×8 Block Puzzle Going Longer | Link sau khi lên | `Seven habits that keep a small-grid block puzzle going longer.` |
+| 5/12 | B7 | Block Blast Free: How to Play a Free Block Puzzle Without Downloads | Link sau khi lên | `What to check before picking a free puzzle: browser or app, ads and sign-up.` |
+| 6/12 | B2 | Why a Block Puzzle With No Rotation Is Harder, and Better | Link sau khi lên | `Why taking away the rotate button turns a block puzzle into a planning game.` |
+| 7/12 | B4 | How to Pick a Free Browser Puzzle for a Five-Minute Break | Link sau khi lên | `A short scorecard for picking a free browser puzzle for a five-minute break.` |
+| 8/12 | B5 | What an 8×8 Block Puzzle Teaches Kids: Questions to Ask While They Play | Link sau khi lên | `Questions to ask children while they play a block puzzle.` |
+
+Link bài sau khi lên lấy từ file theo dõi TNCHub (tab Blog, cột Link bài) hoặc từ blog.
+
+**Flip bài của người khác:** mỗi tuần 1–2 bài hay về puzzle hoặc trò chơi logic từ nguồn uy tín. Nhận xét ví dụ: `Clear and practical, worth a read.` Nhờ vậy tạp chí không chỉ toàn link của bạn.
+
+## 9. Wakelet: chi tiết
+
+**Bộ sưu tập:** `Block Puzzles: Learn and Play`
+Mô tả: `A free browser block puzzle, a guide to the puzzle category and short guides on how to play and plan on an 8x8 grid.`
+
+| Thứ tự | Mục | Link | Ghi chú ngắn (dán nguyên văn) | Thêm vào |
+|---|---|---|---|---|
+| 1 | Block Blaster | https://tnchub.com/games/block-blaster/ | `A free browser block puzzle on an 8x8 grid. Blocks cannot be rotated.` | 5/12 |
+| 2 | Free puzzle games | https://tnchub.com/category/puzzle/ | `More free puzzle games to play in the browser.` | 5/12 |
+| 3 | B1 How to Play | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html | `The rules and a few habits for clearing more lines.` | 5/12 |
+| 4 | B6 Block Blast Online | Link sau khi lên | `What to look for in a block puzzle you can play online.` | 5/12 |
+| 5 | B3 Seven Habits | Link sau khi lên | `Seven habits for a longer game on a small grid.` | 5/12 |
+| 6 | B7 Block Blast Free | Link sau khi lên | `What to check before picking a free puzzle.` | 6/12 |
+| 7 | B2 No Rotation | Link sau khi lên | `Why a puzzle with no rotate button is a planning game.` | 6/12 |
+| 8 | B4 Browser Puzzle | Link sau khi lên | `A five-minute scorecard for free browser puzzles.` | 7/12 |
+| 9 | B5 Kids | Link sau khi lên | `Questions to ask children while they play.` | 8/12 |
+
+Thêm 1–2 mục mỗi ngày, đừng thêm hết một lần. Ảnh bìa của bộ sưu tập: dùng `pin-block-blaster-rules.png`.
+
+## 10. Cần tránh
 - Không nói game là bản chính thức của một app khác, và không so sánh với app khác trong nội dung đăng.
 - Không tự khen bằng tài khoản phụ.
 - Không đăng cùng một câu ở nhiều nền tảng cùng lúc.
