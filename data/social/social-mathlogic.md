@@ -20,6 +20,7 @@ Nguyên tắc: một tài khoản MathLogic cho mỗi nền tảng. Chỉ nói n
 | Quora | Math Logic | `We build free browser math and logic games and write short guides for players, parents and teachers.` | https://mathlogicgames.com/?utm_source=quora&utm_medium=social |
 | Flipboard | MathLogic | `Guides, strategy and free games for 2048, Minesweeper, times tables and logic puzzles.` | https://mathlogicgames.com/?utm_source=flipboard&utm_medium=social |
 | Wakelet | MathLogic | `Collections of free math and logic games and how to use them.` | https://mathlogicgames.com/?utm_source=wakelet&utm_medium=social |
+| Pearltrees | mathlogic (tài khoản riêng của MathLogic) | `Free browser math and logic games with short guides for players, parents and teachers.` | https://mathlogicgames.com/?utm_source=pearltrees&utm_medium=social |
 | X | MathLogic (nếu trùng tên, thêm Games hoặc HQ) | `Free math and logic games in the browser: 2048, Minesweeper, times tables. Tips and short guides.` | https://mathlogicgames.com/?utm_source=x&utm_medium=social |
 
 ## 3. Bảng ảnh pin (đã làm sẵn, 1000×1500)
@@ -262,6 +263,46 @@ Mô tả: `A free Minesweeper board, beginner guides, strategy and ideas for tea
 | 5 | S1, S2, S3, S4, S5 | Link Blogspot sau khi lên | Dùng nhận xét ở bảng Flipboard | khi lên |
 
 **Bộ có sẵn: Free Math Games by Skill:** thêm bài N2, N4, N6, N8, N10 khi lên (ghi chú lấy từ bảng Flipboard), tối đa 1–2 mục mỗi ngày.
+
+## 9b. Pearltrees: chi tiết
+
+Tạo tài khoản Pearltrees riêng cho MathLogic (không dùng chung với TNCHub). Hộp "Collection": không tích "Make private (premium)" để bộ sưu tập công khai. Thêm mục bằng tab **Web page** (dán link, thêm ghi chú).
+
+**Bộ chính:** `Math and Logic Games: Play and Learn`
+Mô tả: `Free browser math and logic games (times tables, 2048, Minesweeper) with short guides for players, parents and teachers.`
+
+Trong bộ chính tạo 3 bộ con (tab **Collection**), mỗi bộ có mô tả ngắn:
+
+**Bộ con 1: `Times Tables and Multiplication`** (mô tả: `Free games, tricks and practice ideas for the times tables.`)
+
+| Mục | Link | Ghi chú | Thêm vào |
+|---|---|---|---|
+| Multiplication games | https://mathlogicgames.com/multiplication-games/ | `Free multiplication and times tables games to play in the browser.` | Ngày tạo |
+| Multiplication Table | https://mathlogicgames.com/games/multiplication-table/ | `Fill in a whole table at your own pace, with no time limit.` | Ngày tạo |
+| Multiplication Simulator | https://mathlogicgames.com/games/multiplication-simulator/ | `A game for practising the times tables with some speed.` | Ngày tạo |
+| Learn tables in the right order | https://mathlogicgames.com/blog/times-tables-games-learn-in-the-right-order/ | `Which tables to learn first, and which games help.` | Ngày tạo |
+| T1, T2, T3, T4, T7, G6, G7, G8, G9, G10 | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Khi bài lên |
+
+**Bộ con 2: `2048 and Number Puzzles`** (mô tả: `Free 2048 boards, strategy and guides.`)
+
+| Mục | Link | Ghi chú | Thêm vào |
+|---|---|---|---|
+| 2048 Number Merge | https://mathlogicgames.com/games/2048-number-merge/ | `The classic 4x4 sliding number puzzle, free in the browser.` | Ngày tạo |
+| More 2048 games | https://mathlogicgames.com/2048-games/ | `Other free 2048 versions to try.` | Ngày tạo |
+| How to win 2048 | https://mathlogicgames.com/blog/how-to-win-2048/ | `A plain guide to the corner strategy.` | Ngày tạo |
+| N2, N4, N6, N8, N10 | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Khi bài lên |
+
+**Bộ con 3: `Minesweeper and Logic Puzzles`** (mô tả: `A free Minesweeper board, beginner guides and strategy.`)
+
+| Mục | Link | Ghi chú | Thêm vào |
+|---|---|---|---|
+| Minesweeper | https://mathlogicgames.com/games/minesweeper/ | `Play Minesweeper free in your browser.` | Ngày tạo |
+| More boards | https://mathlogicgames.com/minesweeper-games/ | `Other free Minesweeper boards.` | Ngày tạo |
+| Beginner guide | https://mathlogicgames.com/blog/how-to-play-minesweeper/ | `The rules and four wall patterns, explained.` | Ngày tạo |
+| Luck or skill | https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/ | `How much of Minesweeper is luck, from simulated games.` | Ngày tạo |
+| S1, S2, S3, S4, S5 | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Khi bài lên |
+
+Làm trong ngày tạo: bộ chính, 3 bộ con và 4 + 3 + 4 mục đầu. Các bài Blogspot thêm dần 1–2 mục mỗi ngày theo lịch bài lên. Tạo xong gửi mình link bộ chính để ghi vào file theo dõi.
 
 ## 10. Cần tránh
 - Không gọi số liệu mô phỏng là "đã kiểm chứng": đó là kết quả của một chương trình giải đơn giản, chương trình mạnh hơn hoặc người chơi giỏi có thể thắng nhiều hơn.
