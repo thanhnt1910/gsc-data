@@ -1,0 +1,51 @@
+name: Blog update (edit live posts)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Comma-separated queue ids to update on Blogger (titles must match live posts)'
+        required: true
+      dry_run:
+        description: 'Only show what would change'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Update posts
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -o pipefail
+          python scripts/blog_update.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit log
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "No new data."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Blog update, run $(date -u +%F)"
+          for i in $(seq 1 10); do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 10 + 3)); done
+          exit 1
