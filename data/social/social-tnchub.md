@@ -23,6 +23,7 @@ Từ khoá chốt: block blast, block blast online, block blast free. Tên game 
 | Quora | TNCHub | `We run TNCHub, a site of free browser games, and write short guides about block puzzles.` | https://tnchub.com/?utm_source=quora&utm_medium=social |
 | Flipboard | TNCHub | `Guides and free browser games for block puzzles and logic games.` | https://tnchub.com/?utm_source=flipboard&utm_medium=social |
 | Wakelet | TNCHub | `Collections of free browser puzzle games.` | https://tnchub.com/?utm_source=wakelet&utm_medium=social |
+| Pearltrees | tnchub | Bộ sưu tập công khai (đã tạo 2/12) | https://www.pearltrees.com/tnchub |
 | X | TNCHub (nếu trùng tên, thêm Games hoặc HQ) | `Free browser games and short guides: block puzzles, logic and more.` | https://tnchub.com/?utm_source=x&utm_medium=social |
 
 ## 3. Ảnh pin đã làm sẵn (1000×1500)
@@ -188,6 +189,21 @@ Mô tả: `A free browser block puzzle, a guide to the puzzle category and short
 | 9 | B5 Kids | Link sau khi lên | `Questions to ask children while they play.` | 8/12 |
 
 Thêm 1–2 mục mỗi ngày, đừng thêm hết một lần. Ảnh bìa của bộ sưu tập: dùng `pin-block-blaster-rules.png`.
+
+## 9b. Pearltrees: chi tiết
+
+Bộ sưu tập **Block Puzzles: Learn and Play** đã tạo ngày 2/12: https://www.pearltrees.com/tnchub/block-puzzles-learn-and-play/id111175766
+Mô tả: `A free browser block puzzle, a guide to the puzzle category and short guides on how to play and plan on an 8x8 grid.`
+Không tích "Make private (premium)": bộ sưu tập phải công khai.
+
+Thêm mục bằng tab **Web page**: dán link, thêm ghi chú ngắn.
+
+| Mục | Link | Ghi chú | Trạng thái |
+|---|---|---|---|
+| Free puzzle games | https://tnchub.com/category/puzzle/ | `More free puzzle games to play in the browser.` | Đã thêm |
+| Block Blaster | https://tnchub.com/games/block-blaster/ | `A free browser block puzzle on an 8x8 grid. Blocks cannot be rotated.` | Đã thêm |
+| B1 How to Play | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html | `The rules and a few habits for clearing more lines.` | Làm tiếp |
+| B6 đến B5 | Link sau khi lên | Dùng ghi chú ở mục 9 (Wakelet) | Thêm 1–2 mục mỗi ngày |
 
 ## 10. Cần tránh
 - Không nói game là bản chính thức của một app khác, và không so sánh với app khác trong nội dung đăng.
