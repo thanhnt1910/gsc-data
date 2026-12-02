@@ -207,7 +207,18 @@ Thêm mục bằng tab **Web page**: dán link, thêm ghi chú ngắn.
 
 ## 9c. Lemmy (chờ duyệt)
 
-Đơn đăng ký trên lemmy.world đã gửi ngày 2/12. Tài khoản chỉ dùng được sau khi được chấp nhận (kết quả gửi qua email).
+Đã đăng ký trên lemmy.world ngày 2/12 (theo lời bạn, chưa có tên tài khoản).
+
+**Cộng đồng tìm được trên Lemmy** (số liệu ngày 2/12, tìm bằng API công khai):
+
+| Cộng đồng | Người theo dõi | Hoạt động mỗi tháng | Nhận xét |
+|---|---|---|---|
+| !webgames@lemmy.zip | 164 | 121 | Hợp nhất với game chạy trên trình duyệt. Đọc luật tự giới thiệu trước. |
+| !puzzlegames@lemm.ee | 72 | 1 | Gần như không hoạt động. |
+| !tetris@lemmy.world | 54 | 4 | Về Tetris, ít người. |
+| !puzzles@lemmy.ml | 198 | 7 | Ít hoạt động. |
+
+Các cộng đồng puzzle khác trên Lemmy rất nhỏ hoặc gần như không hoạt động, nên Lemmy chủ yếu hữu ích qua `!webgames@lemmy.zip`. Không tìm thấy cộng đồng cho 'block puzzle' hoặc 'browser games'.
 
 Khi được chấp nhận:
 1. Đừng đăng link ngay. Tìm vài cộng đồng về puzzle hoặc trò chơi logic (dùng ô tìm kiếm cộng đồng trên lemmy.world), đọc luật từng nơi.
