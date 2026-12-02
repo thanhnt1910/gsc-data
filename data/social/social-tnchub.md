@@ -205,6 +205,16 @@ Thêm mục bằng tab **Web page**: dán link, thêm ghi chú ngắn.
 | B1 How to Play | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html | `The rules and a few habits for clearing more lines.` | Làm tiếp |
 | B6 đến B5 | Link sau khi lên | Dùng ghi chú ở mục 9 (Wakelet) | Thêm 1–2 mục mỗi ngày |
 
+## 9c. Lemmy (chờ duyệt)
+
+Đơn đăng ký trên lemmy.world đã gửi ngày 2/12. Tài khoản chỉ dùng được sau khi được chấp nhận (kết quả gửi qua email).
+
+Khi được chấp nhận:
+1. Đừng đăng link ngay. Tìm vài cộng đồng về puzzle hoặc trò chơi logic (dùng ô tìm kiếm cộng đồng trên lemmy.world), đọc luật từng nơi.
+2. Bình luận chân thật vài lần ở các bài của người khác trước.
+3. Chỉ đăng link TNCHub ở cộng đồng cho phép tự giới thiệu, nói rõ bạn làm cho TNCHub, mỗi cộng đồng một bài.
+4. Gửi mình tên cộng đồng đã chọn, mình soạn nội dung bài và ghi vào file theo dõi.
+
 ## 10. Cần tránh
 - Không nói game là bản chính thức của một app khác, và không so sánh với app khác trong nội dung đăng.
 - Không tự khen bằng tài khoản phụ.
