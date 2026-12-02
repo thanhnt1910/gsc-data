@@ -66,10 +66,31 @@ MINESWEEPER_KEYWORDS = [
     'free minesweeper', 'how to play minesweeper', 'is minesweeper luck', 'is minesweeper luck based',
     'does minesweeper require luck', 'is minesweeper a game of luck', 'minesweeper strategy',
 ]
+MULTIPLICATION_PAGES = [
+    f'{SITE}/multiplication-games/',
+    f'{SITE}/games/multiplication-table/',
+    f'{SITE}/games/multiplication-simulator/',
+]
+MULTIPLICATION_KEYWORDS = [
+    'multiplication games', 'multiplication games online', 'free multiplication games', 'multiplication game',
+    'multiplication games for kids', 'multiplication table game', 'multiplication practice game',
+]
+TIMES_TABLES_PAGES = [
+    f'{SITE}/multiplication-games/',
+    f'{SITE}/games/multiplication-table/',
+    f'{SITE}/games/multiplication-simulator/',
+    f'{SITE}/blog/times-tables-games-learn-in-the-right-order/',
+]
+TIMES_TABLES_KEYWORDS = [
+    'times tables games', 'times table games', 'times tables game', 'times tables practice',
+    'learn times tables', 'times tables online', 'times tables game online',
+]
 # Groups tracked when RANK_NAME is empty: folder name -> (pages, keywords).
 GROUPS = {
     '2048': (PAGES, KEYWORDS),
     'minesweeper': (MINESWEEPER_PAGES, MINESWEEPER_KEYWORDS),
+    'multiplication': (MULTIPLICATION_PAGES, MULTIPLICATION_KEYWORDS),
+    'times-tables': (TIMES_TABLES_PAGES, TIMES_TABLES_KEYWORDS),
 }
 BING_API = 'https://ssl.bing.com/webmaster/api.svc/json'
 BING_SITE = 'https://mathlogicgames.com/'
