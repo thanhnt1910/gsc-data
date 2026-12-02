@@ -1,0 +1,38 @@
+name: Lemmy community search (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: 'Search words, comma separated'
+        default: 'puzzle,puzzles,browser games'
+      instance:
+        description: 'Lemmy instance'
+        default: 'lemmy.world'
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Search communities
+        env:
+          QUERY: ${{ inputs.query }}
+          INSTANCE: ${{ inputs.instance }}
+        run: |
+          IFS=',' read -ra QS <<< "$QUERY"
+          for q in "${QS[@]}"; do
+            q=$(echo "$q" | sed 's/^ *//;s/ *$//')
+            echo "## $q" | tee -a "$GITHUB_STEP_SUMMARY"
+            curl -s -G "https://$INSTANCE/api/v3/search" --data-urlencode "q=$q" --data-urlencode "type_=Communities" --data-urlencode "sort=TopAll" --data-urlencode "limit=12" \
+              | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)
+          for c in d.get('communities',[]):
+              cc=c['community']; n=c['counts']
+              print('- !%s@%s | subs %s | active/month %s | posts %s | %s' % (cc['name'], cc['actor_id'].split('/')[2], n['subscribers'], n.get('users_active_month'), n['posts'], (cc.get('title') or '')))
+          " | tee -a "$GITHUB_STEP_SUMMARY"
+          done
