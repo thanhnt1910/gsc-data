@@ -1,12 +1,23 @@
 #!/usr/bin/env python3
-"""Print name, public URL and description of a Blogger blog from its numeric id (read-only). Env: BLOG_ID."""
+"""Print name, public URL, language and description of Blogger blogs (read-only).
+
+Env: BLOG_ID (numeric id) and/or BLOG_URLS (comma-separated blog addresses).
+"""
 import os
+from urllib.parse import quote
 import requests
 import blog_publish as bp
 
 s = requests.Session()
 s.headers['Authorization'] = f'Bearer {bp.token()}'
-info = bp.api(s, 'GET', f'{bp.API}/blogs/{os.environ["BLOG_ID"].strip()}')
-for k in ('id', 'name', 'url', 'description', 'locale'):
-    print(f'{k}: {info.get(k)}')
-print('posts:', info.get('posts', {}).get('totalItems'))
+infos = []
+if os.environ.get('BLOG_ID', '').strip():
+    infos.append(bp.api(s, 'GET', f'{bp.API}/blogs/{os.environ["BLOG_ID"].strip()}'))
+for u in [x.strip() for x in os.environ.get('BLOG_URLS', '').split(',') if x.strip()]:
+    try:
+        infos.append(bp.api(s, 'GET', f'{bp.API}/blogs/byurl?url={quote(u, safe="")}'))
+    except RuntimeError as e:
+        print(f'{u}: not reachable ({str(e)[:120]})')
+print('| blog | language | posts |\n|---|---|---|')
+for i in infos:
+    print(f'| {i.get("url")} ({i.get("name")}) | {i.get("locale", {}).get("language")} | {i.get("posts", {}).get("totalItems")} |')

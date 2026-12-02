@@ -4,8 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       blog_id:
-        description: 'Numeric Blogger blog id (the number in the dashboard link)'
-        required: true
+        description: 'Numeric Blogger blog id (the number in the dashboard link), optional'
+        default: ''
+      blog_urls:
+        description: 'Comma-separated blog addresses, optional'
+        default: ''
 
 permissions:
   contents: read
@@ -27,4 +30,5 @@ jobs:
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
           BLOG_ID: ${{ inputs.blog_id }}
+          BLOG_URLS: ${{ inputs.blog_urls }}
         run: cd scripts && python blog_info.py | tee -a "$GITHUB_STEP_SUMMARY"
