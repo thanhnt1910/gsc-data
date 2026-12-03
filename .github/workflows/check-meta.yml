@@ -6,6 +6,9 @@ on:
       urls:
         description: 'Comma-separated page URLs to fetch (default: all 9 blogs)'
         default: ''
+      show_body:
+        description: 'Also print headers and the start of each body (sitemap debugging)'
+        default: 'false'
 
 permissions:
   contents: read
@@ -32,4 +35,23 @@ jobs:
               echo "== $u | UA=$(echo "$ua" | cut -c1-40)... | $(echo "$out" | tail -1)"
               if [ -n "$meta" ]; then echo "   TAG FOUND: $meta"; else echo "   TAG NOT FOUND"; fi
             done
+          done
+
+      - name: Show headers and the start of the body (sitemap debugging)
+        if: ${{ inputs.show_body == 'true' || inputs.show_body == true }}
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          IFS=',' read -ra LIST <<< "$URLS"
+          for u in "${LIST[@]}"; do
+            u=$(echo "$u" | xargs)
+            echo "##### $u"
+            echo "--- normal browser UA, following redirects (headers)"
+            curl -sIL -m 30 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36" "$u" | grep -i -E "^(HTTP|location|content-type|content-length|x-robots-tag|cache-control)" 
+            echo "--- Googlebot UA (headers)"
+            curl -sIL -m 30 -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "$u" | grep -i -E "^(HTTP|location|content-type|content-length|x-robots-tag)"
+            echo "--- body start (browser UA)"
+            curl -sL -m 30 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36" "$u" | head -c 700; echo
+            echo "--- count of <loc> entries"
+            curl -sL -m 30 "$u" | grep -o "<loc>" | wc -l
           done
