@@ -1,0 +1,34 @@
+name: Check verification meta tag (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Comma-separated page URLs to fetch (default: all 9 blogs)'
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch pages and look for google-site-verification
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          if [ -z "$URLS" ]; then
+            URLS="https://2048strategynotes.blogspot.com/,https://powersoftwoclub.blogspot.com/,https://fiveminutepuzzlebreak.blogspot.com/,https://homeschoolmathgamescorner.blogspot.com/,https://numbermergepuzzles.blogspot.com/,https://timestablescorner.blogspot.com/,https://mathfactspractices.blogspot.com/,https://primarymathsgames.blogspot.com/,https://blockpuzzlenotes.blogspot.com/"
+          fi
+          IFS=',' read -ra LIST <<< "$URLS"
+          for u in "${LIST[@]}"; do
+            u=$(echo "$u" | xargs)
+            for ua in "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"; do
+              out=$(curl -sL -m 30 -A "$ua" -w '\n__HTTP=%{http_code} FINAL=%{url_effective}' "$u")
+              meta=$(echo "$out" | grep -o -i "<meta[^>]*google-site-verification[^>]*>" | head -3)
+              echo "== $u | UA=$(echo "$ua" | cut -c1-40)... | $(echo "$out" | tail -1)"
+              if [ -n "$meta" ]; then echo "   TAG FOUND: $meta"; else echo "   TAG NOT FOUND"; fi
+            done
+          done
