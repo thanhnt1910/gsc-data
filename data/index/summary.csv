@@ -145,3 +145,15 @@ date,type,coverageState,count
 2026-11-30,other,Crawled - currently not indexed,14
 2026-11-30,other,Submitted and indexed,1
 2026-11-30,other,URL is unknown to Google,2
+2026-12-03,blog,Crawled - currently not indexed,18
+2026-12-03,blog,Submitted and indexed,5
+2026-12-03,blog,URL is unknown to Google,3
+2026-12-03,category,Crawled - currently not indexed,6
+2026-12-03,game,Crawled - currently not indexed,173
+2026-12-03,game,Excluded by ‘noindex’ tag,6
+2026-12-03,game,Submitted and indexed,21
+2026-12-03,game,URL is unknown to Google,6
+2026-12-03,home,Submitted and indexed,1
+2026-12-03,other,Crawled - currently not indexed,12
+2026-12-03,other,Submitted and indexed,1
+2026-12-03,other,URL is unknown to Google,2
