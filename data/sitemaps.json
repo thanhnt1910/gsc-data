@@ -10,8 +10,8 @@
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": true,
-    "lastDownloaded": "2026-12-01T03:32:41.842Z",
-    "lastSubmitted": "2026-12-01T03:32:40.529Z",
+    "lastDownloaded": "2026-12-03T04:11:32.843Z",
+    "lastSubmitted": "2026-12-03T04:11:31.215Z",
     "path": "https://mathlogicgames.com/sitemap-index.xml",
     "warnings": "0"
   },
@@ -70,23 +70,6 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "37",
-        "type": "web"
-      }
-    ],
-    "errors": "0",
-    "isPending": false,
-    "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:46.059Z",
-    "parent": "https://mathlogicgames.com/sitemap-index.xml",
-    "path": "https://mathlogicgames.com/sitemaps/games-action.xml",
-    "type": "sitemap",
-    "warnings": "0"
-  },
-  {
-    "contents": [
-      {
-        "indexed": "0",
         "submitted": "54",
         "type": "web"
       }
@@ -114,23 +97,6 @@
     "lastDownloaded": "2026-12-01T03:47:48.060Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/games-casual.xml",
-    "type": "sitemap",
-    "warnings": "0"
-  },
-  {
-    "contents": [
-      {
-        "indexed": "0",
-        "submitted": "29",
-        "type": "web"
-      }
-    ],
-    "errors": "0",
-    "isPending": false,
-    "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:49.874Z",
-    "parent": "https://mathlogicgames.com/sitemap-index.xml",
-    "path": "https://mathlogicgames.com/sitemaps/games-dress-up-fashion.xml",
     "type": "sitemap",
     "warnings": "0"
   },
@@ -172,23 +138,6 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "27",
-        "type": "web"
-      }
-    ],
-    "errors": "0",
-    "isPending": false,
-    "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:52.517Z",
-    "parent": "https://mathlogicgames.com/sitemap-index.xml",
-    "path": "https://mathlogicgames.com/sitemaps/games-platformer.xml",
-    "type": "sitemap",
-    "warnings": "0"
-  },
-  {
-    "contents": [
-      {
-        "indexed": "0",
         "submitted": "247",
         "type": "web"
       }
@@ -199,40 +148,6 @@
     "lastDownloaded": "2026-12-01T03:47:53.433Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/games-puzzles.xml",
-    "type": "sitemap",
-    "warnings": "0"
-  },
-  {
-    "contents": [
-      {
-        "indexed": "0",
-        "submitted": "41",
-        "type": "web"
-      }
-    ],
-    "errors": "0",
-    "isPending": false,
-    "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:54.257Z",
-    "parent": "https://mathlogicgames.com/sitemap-index.xml",
-    "path": "https://mathlogicgames.com/sitemaps/games-reflex-creativity.xml",
-    "type": "sitemap",
-    "warnings": "0"
-  },
-  {
-    "contents": [
-      {
-        "indexed": "0",
-        "submitted": "34",
-        "type": "web"
-      }
-    ],
-    "errors": "0",
-    "isPending": false,
-    "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:55.009Z",
-    "parent": "https://mathlogicgames.com/sitemap-index.xml",
-    "path": "https://mathlogicgames.com/sitemaps/games-simulation.xml",
     "type": "sitemap",
     "warnings": "0"
   },
