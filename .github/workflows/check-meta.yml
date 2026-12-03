@@ -25,7 +25,8 @@ jobs:
           IFS=',' read -ra LIST <<< "$URLS"
           for u in "${LIST[@]}"; do
             u=$(echo "$u" | xargs)
-            for ua in "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"; do
+            for ua in "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"; do
+              sleep 3
               out=$(curl -sL -m 30 -A "$ua" -w '\n__HTTP=%{http_code} FINAL=%{url_effective}' "$u")
               meta=$(echo "$out" | grep -o -i "<meta[^>]*google-site-verification[^>]*>" | head -3)
               echo "== $u | UA=$(echo "$ua" | cut -c1-40)... | $(echo "$out" | tail -1)"
