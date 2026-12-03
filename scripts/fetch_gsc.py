@@ -82,7 +82,15 @@ def call(session, method: str, url: str, body=None) -> dict:
     Raises ApiError on any other 4xx; main() turns that into a clean exit.
     """
     for attempt in range(6):
-        resp = session.request(method, url, json=body, timeout=120)
+        try:
+            resp = session.request(method, url, json=body, timeout=120)
+        except (ConnectionError, TimeoutError, OSError) as e:
+            # requests' ConnectionError/Timeout derive from OSError; a dropped
+            # connection should be retried like a server error, not kill a run.
+            wait = 2 ** attempt * 5
+            print(f'  connection problem ({type(e).__name__}), retrying in {wait}s')
+            time.sleep(wait)
+            continue
         if resp.status_code == 429 or resp.status_code >= 500:
             wait = 2 ** attempt * 5
             print(f'  HTTP {resp.status_code}, retrying in {wait}s')
@@ -91,7 +99,7 @@ def call(session, method: str, url: str, body=None) -> dict:
         if resp.status_code >= 400:
             raise ApiError(resp.status_code, url, resp.text)
         return resp.json() if resp.content else {}
-    raise ApiError(resp.status_code, url, 'giving up after repeated rate-limit/server errors')
+    raise ApiError(getattr(locals().get('resp'), 'status_code', 0), url, 'giving up after repeated rate-limit/server/connection errors')
 
 
 def pick_site(session) -> str:
