@@ -1,4 +1,4 @@
-# Blog posts, checked 2026-12-02
+# Blog posts, checked 2026-12-03
 
 | Blog | Title | Published | Links to us | Left to fix | URL |
 |---|---|---|---|---|---|
@@ -7,6 +7,9 @@
 | 2048 Strategy Notes | How to Get Past 1024 in 2048 | 2026-11-29 | dofollow (1) | - | https://2048strategynotes.blogspot.com/2026/11/how-to-get-past-1024-in-2048.html |
 | 2048 Strategy Notes | The Third Direction in 2048: When It Is Safe to Press It | 2026-11-30 | dofollow (2) | - | https://2048strategynotes.blogspot.com/2026/11/the-third-direction-in-2048-when-it-is.html |
 | 2048 Strategy Notes | A 7-Day Plan to Reach 2048 for the First Time | 2026-12-01 | dofollow (3) | - | https://2048strategynotes.blogspot.com/2026/12/a-7-day-plan-to-reach-2048-for-first.html |
+| 2048 Strategy Notes | Emergency Moves in 2048: When the Board Is Almost Full | 2026-12-02 | dofollow (2) | - | https://2048strategynotes.blogspot.com/2026/12/emergency-moves-in-2048-when-board-is.html |
+| Block Puzzle Notes | Block Blaster Game: How to Play and Clear More Lines | 2026-12-01 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html |
+| Block Puzzle Notes | Block Blast Online: Where to Play a Free Block Puzzle in Your Browser | 2026-12-02 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-online-where-to-play-free.html |
 | Puzzle Break | How to Play 2048 in Short Sessions | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/how-to-play-2048-in-short-sessions.html |
 | Puzzle Break | Is 2048 Good for Your Brain? An Honest Look | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/11/is-2048-good-for-your-brain-honest-look.html |
 | Puzzle Break | Why a Five-Minute Number Puzzle Makes a Good Break | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/why-five-minute-number-puzzle-makes.html |
@@ -57,3 +60,4 @@
 | Times Tables Corner | Why 6 × 7 and 7 × 8 Trip Everyone Up (and a Fix for Each) | 2026-11-30 | dofollow (1) | - | https://timestablescorner.blogspot.com/2026/11/why-6-7-and-7-8-trip-everyone-up-and.html |
 | Times Tables Corner | How to Use a Multiplication Chart: Patterns That Help | 2026-12-01 | dofollow (3) | - | https://timestablescorner.blogspot.com/2026/12/how-to-use-multiplication-chart.html |
 | Times Tables Corner | The 11 and 12 Times Tables: Easy Tricks for the Next Step | 2026-12-01 | dofollow (3) | - | https://timestablescorner.blogspot.com/2026/12/the-11-and-12-times-tables-easy-tricks.html |
+| Times Tables Corner | Times Tables Games and Practice Ideas for Every Table | 2026-12-02 | dofollow (3) | - | https://timestablescorner.blogspot.com/2026/12/times-tables-games-and-practice-ideas.html |
