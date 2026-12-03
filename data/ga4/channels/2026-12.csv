@@ -1,0 +1,12 @@
+date,sessionDefaultChannelGroup,sessionSource,sessions,engagedSessions,activeUsers
+2026-12-01,Direct,(direct),14,5,13
+2026-12-01,AI Assistant,chatgpt.com,2,2,2
+2026-12-01,Organic Search,bing,1,1,1
+2026-12-01,Organic Search,google,1,0,1
+2026-12-01,Organic Search,search.google.com,1,0,1
+2026-12-01,Referral,tnchub.com,1,1,1
+2026-12-02,Direct,(direct),19,4,19
+2026-12-02,Organic Search,bing,2,1,2
+2026-12-02,AI Assistant,chatgpt.com,1,0,0
+2026-12-02,Organic Search,search.google.com,1,1,1
+2026-12-02,Unassigned,(not set),1,0,1
