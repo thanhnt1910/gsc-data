@@ -1,20 +1,21 @@
-# Blog health, checked 2026-12-03
+# Blog health, checked 2026-12-04
 
 | Blog | Verdict | Live posts | Due, not live | Home | Robots | Issues |
 |---|---|---|---|---|---|---|
 | 2048 Strategy Notes | OK | 6 | 0 | ok | ok | - |
-| Powers of Two Club | OK | 5 | 0 | ok | ok | - |
-| Puzzle Break | OK | 5 | 0 | ok | missing | - |
-| Homeschool Math Games Corner | OK | 14 | 0 | ok | ok | - |
+| Powers of Two Club | WARN | 5 | 1 | ok | missing | 1 post(s) due by 2026-12-04 not live: N4 |
+| Puzzle Break | OK | 5 | 0 | ok | ok | - |
+| Homeschool Math Games Corner | OK | 14 | 0 | ok | missing | - |
 | Number Merge Puzzles | OK | 5 | 0 | ok | ok | - |
 | Times Tables Corner | OK | 6 | 0 | ok | ok | - |
-| Math Facts Practice | OK | 8 | 0 | ok | ok | - |
+| Math Facts Practice | WARN | 8 | 1 | ok | ok | 1 post(s) due by 2026-12-04 not live: G6 |
 | Primary Maths Games | OK | 8 | 0 | ok | ok | - |
+| Block Puzzle Notes | WARN | 3 | 0 | ok | ok | 3 live post(s) no longer link to mathlogicgames.com |
 
 ## Posts to look at
 
 | Title | Public page | Link to us | URL |
 |---|---|---|---|
-| Emergency Moves in 2048: When the Board Is Almost Full | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://2048strategynotes.blogspot.com/2026/12/emergency-moves-in-2048-when-board-is.html |
-| How to Get Past 1024 in 2048 | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://2048strategynotes.blogspot.com/2026/11/how-to-get-past-1024-in-2048.html |
-| Multiplication Games for Centers and Early Finishers | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://primarymathsgames.blogspot.com/2026/12/multiplication-games-for-centers-and.html |
+| Seven Habits That Keep an 8×8 Block Puzzle Going Longer | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html |
+| Block Blast Online: Where to Play a Free Block Puzzle in Your Browser | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-online-where-to-play-free.html |
+| Block Blaster Game: How to Play and Clear More Lines | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html |

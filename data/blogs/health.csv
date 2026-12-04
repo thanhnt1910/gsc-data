@@ -1,9 +1,10 @@
 checked,blog,name,verdict,live_posts,due_not_live,home,robots,issues
-2026-12-03,https://2048strategynotes.blogspot.com/,2048 Strategy Notes,OK,6,0,ok,ok,
-2026-12-03,https://powersoftwoclub.blogspot.com/,Powers of Two Club,OK,5,0,ok,ok,
-2026-12-03,https://fiveminutepuzzlebreak.blogspot.com/,Puzzle Break,OK,5,0,ok,missing,
-2026-12-03,https://homeschoolmathgamescorner.blogspot.com/,Homeschool Math Games Corner,OK,14,0,ok,ok,
-2026-12-03,https://numbermergepuzzles.blogspot.com/,Number Merge Puzzles,OK,5,0,ok,ok,
-2026-12-03,https://timestablescorner.blogspot.com/,Times Tables Corner,OK,6,0,ok,ok,
-2026-12-03,https://mathfactspractices.blogspot.com/,Math Facts Practice,OK,8,0,ok,ok,
-2026-12-03,https://primarymathsgames.blogspot.com/,Primary Maths Games,OK,8,0,ok,ok,
+2026-12-04,https://2048strategynotes.blogspot.com/,2048 Strategy Notes,OK,6,0,ok,ok,
+2026-12-04,https://powersoftwoclub.blogspot.com/,Powers of Two Club,WARN,5,1,ok,missing,1 post(s) due by 2026-12-04 not live: N4
+2026-12-04,https://fiveminutepuzzlebreak.blogspot.com/,Puzzle Break,OK,5,0,ok,ok,
+2026-12-04,https://homeschoolmathgamescorner.blogspot.com/,Homeschool Math Games Corner,OK,14,0,ok,missing,
+2026-12-04,https://numbermergepuzzles.blogspot.com/,Number Merge Puzzles,OK,5,0,ok,ok,
+2026-12-04,https://timestablescorner.blogspot.com/,Times Tables Corner,OK,6,0,ok,ok,
+2026-12-04,https://mathfactspractices.blogspot.com/,Math Facts Practice,WARN,8,1,ok,ok,1 post(s) due by 2026-12-04 not live: G6
+2026-12-04,https://primarymathsgames.blogspot.com/,Primary Maths Games,OK,8,0,ok,ok,
+2026-12-04,https://blockpuzzlenotes.blogspot.com/,Block Puzzle Notes,WARN,3,0,ok,ok,3 live post(s) no longer link to mathlogicgames.com
