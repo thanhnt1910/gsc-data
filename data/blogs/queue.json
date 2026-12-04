@@ -293,7 +293,7 @@
    "topic": "2048",
    "link_plan": "both",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "N6",
@@ -309,7 +309,7 @@
    "topic": "2048",
    "link_plan": "both",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "N8",
@@ -325,7 +325,7 @@
    "topic": "2048",
    "link_plan": "both",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "N10",
@@ -341,7 +341,7 @@
    "topic": "2048",
    "link_plan": "intro",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "M2",
@@ -566,7 +566,7 @@
    "topic": "mg",
    "link_plan": "intro",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "G6",
@@ -582,7 +582,7 @@
    "topic": "mg",
    "link_plan": "intro",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "G8",
@@ -598,7 +598,7 @@
    "topic": "mg",
    "link_plan": "intro",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "G9",
@@ -614,7 +614,7 @@
    "topic": "mg",
    "link_plan": "end",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "G10",
@@ -630,7 +630,7 @@
    "topic": "mg",
    "link_plan": "both",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "M1",
@@ -871,7 +871,7 @@
    "topic": "tt",
    "link_plan": "intro",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "T3",
@@ -887,7 +887,7 @@
    "topic": "tt",
    "link_plan": "end",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "T4",
@@ -903,7 +903,7 @@
    "topic": "tt",
    "link_plan": "end",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "T7",
@@ -919,7 +919,7 @@
    "topic": "tt",
    "link_plan": "both",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "S1",
@@ -935,7 +935,7 @@
    "link_plan": "both",
    "topic": "minesweeper",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "S2",
@@ -951,7 +951,7 @@
    "link_plan": "both",
    "topic": "minesweeper",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "S3",
@@ -967,7 +967,7 @@
    "link_plan": "both",
    "topic": "minesweeper",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "S4",
@@ -983,7 +983,7 @@
    "link_plan": "both",
    "topic": "minesweeper",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "S5",
@@ -999,7 +999,7 @@
    "link_plan": "both",
    "topic": "minesweeper",
    "approved": false,
-   "hold_reason": "Paused by the owner on 2026-12-03 (MathLogic blog plan on hold); set approved to true to resume"
+   "hold_reason": "Paused by the owner on 2026-12-03 and again on 2026-12-04: no MathLogic blog or Blogspot posts until Google has re-read the new 35-URL sitemap (GSC sitemap-index lastDownloaded after 2026-12-04); set approved to true and re-date to resume"
   },
   {
    "id": "B1",
