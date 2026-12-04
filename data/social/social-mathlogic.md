@@ -3,6 +3,8 @@
 Site: https://mathlogicgames.com
 Nguyên tắc: một tài khoản MathLogic cho mỗi nền tảng. Chỉ nói những điều có trong trang game hoặc bài viết. Không tự khen bằng tài khoản khác.
 
+> **Cập nhật 4/12/2026.** Blog của MathLogic đã bị xoá (mọi link `/blog/...` giờ trả 404) và đăng bài Blogspot của MathLogic đang tạm dừng cho đến khi Google đọc lại sitemap mới. Vì vậy: (1) cột "Bài blog lên" ở mục 4 và các dòng "flip", "Link Blogspot sau khi lên" ở mục 8, 9, 9b chỉ áp dụng cho bài đã lên (T1, N2 và các bài trước), không áp dụng cho 18 bài đang giữ; (2) các link trỏ vào blog đã được thay bằng trang game còn tồn tại; (3) các pin và bài Bluesky có nội dung chưa nằm trên trang đích được đánh dấu **[CHỜ]** ở mục 5 và 6.
+
 ## 1. Đọc trước
 
 - Link từ Pinterest, Bluesky, Quora, Flipboard, Wakelet gần như luôn là **nofollow**. Chúng mang lượt truy cập và tín hiệu thương hiệu, không tăng DR đáng kể. Nguồn dofollow là các blog Blogspot.
@@ -34,7 +36,7 @@ Nguyên tắc: một tài khoản MathLogic cho mỗi nền tảng. Chỉ nói n
 | pin-fact-family-triangle.png | /games/multiplication-simulator/ |
 | pin-2048-score-goals.png | /games/2048-number-merge/ |
 | pin-minesweeper-first-week.png | /minesweeper-games/ |
-| pin-minesweeper-luck-or-skill.png | /blog/is-minesweeper-luck-or-skill/ |
+| pin-minesweeper-luck-or-skill.png | /games/minesweeper/ (trước đó trỏ vào bài blog đã xoá) |
 | pin-minesweeper-vs-2048.png | /games/minesweeper/ |
 
 Pin Minesweeper 2 (wall patterns) bạn đã đăng ngày 1/12. Mô tả pin dùng tiêu đề và mô tả ở mục 5.
@@ -64,35 +66,35 @@ Bảng gợi ý: **Times Tables and Multiplication**, **2048 Strategy Tips**, **
    Tiêu đề: `The 3 Times Table Has a Pattern`
    Mô tả: `Add the digits of any answer in the 3 times table and you get 3, 6 or 9. A free table game to practise one table at a time, with no time limit. #timestables #multiplication #mathgames #homeschool`
    Link: https://mathlogicgames.com/games/multiplication-table/?utm_source=pinterest&utm_medium=social
-2. `pin-two-player-multiplication.png`
+2. `pin-two-player-multiplication.png` **[CHỜ: nội dung pin chưa có trên trang đích, xem ghi chú đầu file]**
    Tiêu đề: `Multiplication Games for Two Players`
    Mô tả: `Race games and team games for two players: same facts, different ways to play. Ideas for practising the times tables together, plus free browser games. #multiplicationgames #timestables #mathgames #teachers`
    Link: https://mathlogicgames.com/multiplication-games/?utm_source=pinterest&utm_medium=social
 3. `pin-minesweeper-number-clues.png` (bảng Minesweeper Tips and Strategy)
    Tiêu đề: `How to Read Minesweeper Numbers`
-   Mô tả: `What the numbers in Minesweeper really mean: each one counts the mines in the eight squares around it. Learn the two rules that solve most of a Beginner board, then play free in your browser. #minesweeper #logicpuzzles #braingames #freegames`
+   Mô tả: `What the numbers in Minesweeper really mean: each one counts the mines in the eight squares around it. Learn the three rules that solve most of a Beginner board, then play free in your browser. #minesweeper #logicpuzzles #braingames #freegames`
    Link: https://mathlogicgames.com/games/minesweeper/?utm_source=pinterest&utm_medium=social
-4. `pin-2048-board-sizes.png` (bảng 2048 Strategy Tips)
+4. `pin-2048-board-sizes.png` (bảng 2048 Strategy Tips) **[CHỜ: nội dung pin chưa có trên trang đích, xem ghi chú đầu file]**
    Tiêu đề: `How Board Size Changes 2048`
    Mô tả: `2048 on a 3x3, 4x4 and 5x5 board: a bigger board gives more room to recover from mistakes. Play the classic 4x4 version free online. #2048 #numberpuzzles #braingames #puzzlegames`
    Link: https://mathlogicgames.com/games/2048-number-merge/?utm_source=pinterest&utm_medium=social
-5. `pin-fact-family-triangle.png`
+5. `pin-fact-family-triangle.png` **[CHỜ: nội dung pin chưa có trên trang đích, xem ghi chú đầu file]**
    Tiêu đề: `One Triangle, Four Facts`
    Mô tả: `6, 7 and 42 give four facts at once: 6 x 7, 7 x 6, 42 divided by 6 and 42 divided by 7. Learn one and you know the whole family. Free practice game. #factfamilies #timestables #multiplication #mathforkids`
    Link: https://mathlogicgames.com/games/multiplication-simulator/?utm_source=pinterest&utm_medium=social
-6. `pin-2048-score-goals.png`
+6. `pin-2048-score-goals.png` **[CHỜ: nội dung pin chưa có trên trang đích, xem ghi chú đầu file]**
    Tiêu đề: `What a 2048 Score Tells You`
    Mô tả: `A rough ladder from your first game to the 4096 tile: typical scores at each goal tile. Use it to pick a target for your next game. Free 4x4 board. #2048 #2048game #numberpuzzles #braintraining`
    Link: https://mathlogicgames.com/games/2048-number-merge/?utm_source=pinterest&utm_medium=social
-7. `pin-minesweeper-first-week.png`
+7. `pin-minesweeper-first-week.png` **[CHỜ: nội dung pin chưa có trên trang đích, xem ghi chú đầu file]**
    Tiêu đề: `Learn Minesweeper in One Week: A Plan for Beginners and Kids`
    Mô tả: `A gentle plan for a first Minesweeper week: open squares, find sure mines, use the safe rule, then try the 1-2-1 pattern. Free to play in the browser. #minesweeperforkids #homeschool #logicgames #mathgames`
    Link: https://mathlogicgames.com/minesweeper-games/?utm_source=pinterest&utm_medium=social
 8. `pin-minesweeper-luck-or-skill.png`
-   Tiêu đề: `Is Minesweeper Luck or Skill? What 28,500 Simulated Games Show`
-   Mô tả: `A logic-only solver won 96% of Beginner, 82% of Intermediate and 28% of Expert boards. Clicking at random won none. See where the luck comes in. #minesweeper #probability #logicgames`
-   Link: https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/?utm_source=pinterest&utm_medium=social
-9. `pin-minesweeper-vs-2048.png`
+   Tiêu đề: `Is Minesweeper Luck or Skill? What Simulated Games Show`
+   Mô tả: `A simple logic-only solver won 96% of Beginner, 82% of Intermediate and 28% of Expert boards. See where the luck comes in, then play free in your browser. #minesweeper #probability #logicgames`
+   Link: https://mathlogicgames.com/games/minesweeper/?utm_source=pinterest&utm_medium=social
+9. `pin-minesweeper-vs-2048.png` **[CHỜ: nội dung pin chưa có trên trang đích, xem ghi chú đầu file]**
    Tiêu đề: `Minesweeper vs 2048: Which Number Puzzle Should You Play?`
    Mô tả: `Two free number puzzles compared: where the luck is, what you can see, how a game ends and how much planning matters. Try both in your browser. #minesweeper #2048 #numberpuzzles #braingames`
    Link: https://mathlogicgames.com/games/minesweeper/?utm_source=pinterest&utm_medium=social
@@ -105,7 +107,7 @@ Kèm ảnh nếu có, dùng ảnh blog cùng chủ đề hoặc ảnh pin.
 ```
 The 3 times table has a quiet pattern: add the digits of any answer and you get 3, 6 or 9. 12 gives 3, 15 gives 6, 18 gives 9. A free table to practise: https://mathlogicgames.com/games/multiplication-table/?utm_source=bluesky&utm_medium=social #timestables
 ```
-- **4/12:**
+- **4/12:** **[CHỜ: nội dung chưa có trên trang đích]**
 ```
 Multiplication practice works best as a mix: screens give instant feedback, cards and dice give conversation. Free browser options here: https://mathlogicgames.com/multiplication-games/?utm_source=bluesky&utm_medium=social #multiplicationgames
 ```
@@ -113,11 +115,11 @@ Multiplication practice works best as a mix: screens give instant feedback, card
 ```
 Minesweeper numbers count the mines in the eight squares around them. A 1 with one hidden neighbour means that neighbour is a mine. Free board to try it: https://mathlogicgames.com/games/minesweeper/?utm_source=bluesky&utm_medium=social #minesweeper
 ```
-- **6/12:**
+- **6/12:** **[CHỜ: nội dung chưa có trên trang đích]**
 ```
 2048 plays differently on a 3x3, 4x4 and 5x5 board. A bigger board gives more room to recover from mistakes. Play the classic 4x4 free: https://mathlogicgames.com/games/2048-number-merge/?utm_source=bluesky&utm_medium=social #2048
 ```
-- **7/12:**
+- **7/12:** **[CHỜ: nội dung chưa có trên trang đích]**
 ```
 A fact triangle: 6, 7 and 42 give four facts at once (6x7, 7x6, 42 divided by 6, 42 divided by 7). Learn one and you know the family. Practise: https://mathlogicgames.com/games/multiplication-simulator/?utm_source=bluesky&utm_medium=social #timestables
 ```
@@ -125,19 +127,19 @@ A fact triangle: 6, 7 and 42 give four facts at once (6x7, 7x6, 42 divided by 6,
 ```
 A goal for your next 2048 game: aim one tile higher than your usual best. 512 is a good first target, 1024 the next. Free 4x4 board: https://mathlogicgames.com/games/2048-number-merge/?utm_source=bluesky&utm_medium=social #2048
 ```
-- **9/12:**
+- **9/12:** **[CHỜ: nội dung chưa có trên trang đích]**
 ```
 A gentle first week of Minesweeper: open squares, find sure mines, use the safe rule, then try the 1-2-1 pattern. Plan and free boards: https://mathlogicgames.com/minesweeper-games/?utm_source=bluesky&utm_medium=social #minesweeper
 ```
 - **10/12:**
 ```
-Is Minesweeper luck or skill? In our test a logic-only solver won 96% of Beginner, 82% of Intermediate and 28% of Expert boards. Clicking at random won none. https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/?utm_source=bluesky&utm_medium=social #minesweeper
+Is Minesweeper luck or skill? In our test a simple logic-only solver won 96% of Beginner, 82% of Intermediate and 28% of Expert boards. Where the luck comes in: https://mathlogicgames.com/games/minesweeper/?utm_source=bluesky&utm_medium=social #minesweeper
 ```
-- **11/12:**
+- **11/12:** **[CHỜ: nội dung chưa có trên trang đích]**
 ```
 Minesweeper or 2048? Two free number puzzles: one asks you to reason about hidden squares, the other to plan merges. Try both: https://mathlogicgames.com/games/minesweeper/?utm_source=bluesky&utm_medium=social #numberpuzzles
 ```
-- **12/12:**
+- **12/12:** **[CHỜ: nội dung chưa có trên trang đích]**
 ```
 Songs and chants help some children learn the times tables, flashcards help others. A calm free game for checking one table at a time: https://mathlogicgames.com/games/multiplication-table/?utm_source=bluesky&utm_medium=social #timestables
 ```
@@ -232,8 +234,6 @@ I work on MathLogic, where a free 2048 board is here if you want to try it with 
 | 12/12 | G10 | Multiplication Games That Teach Division Too | Times Tables and Math Facts | `Multiplication games that also teach division through fact families.` |
 | 12/12 | S3 | Minesweeper vs 2048: Which Number Puzzle Should You Play? | Minesweeper and Logic Puzzles | `Two free number puzzles compared: Minesweeper and 2048.` |
 
-Cũng flip trang trên web khi cần: `https://mathlogicgames.com/blog/how-to-play-minesweeper/` và `https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/` (vào tạp chí Minesweeper and Logic Puzzles, nếu chưa flip).
-
 **Flip bài của người khác:** mỗi tuần 1–2 bài hay về trò chơi logic hoặc dạy bảng cửu chương từ nguồn uy tín (trường học, nhà giáo dục, trang đánh giá game). Nhận xét ví dụ: `Clear explanation, worth a read.` Mục đích là để tạp chí không chỉ toàn link của bạn.
 
 ## 9. Wakelet: chi tiết
@@ -258,9 +258,9 @@ Mô tả: `A free Minesweeper board, beginner guides, strategy and ideas for tea
 |---|---|---|---|---|
 | 1 | Free game | https://mathlogicgames.com/games/minesweeper/ | `Play Minesweeper free in your browser.` | 5/12 |
 | 2 | More boards | https://mathlogicgames.com/minesweeper-games/ | `Other free Minesweeper boards.` | 5/12 |
-| 3 | Beginner guide | https://mathlogicgames.com/blog/how-to-play-minesweeper/ | `The rules and four wall patterns, explained.` | 5/12 |
-| 4 | Luck or skill | https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/ | `How much of Minesweeper is luck, from simulated games.` | 5/12 |
-| 5 | S1, S2, S3, S4, S5 | Link Blogspot sau khi lên | Dùng nhận xét ở bảng Flipboard | khi lên |
+| 3 | No-guess boards | https://mathlogicgames.com/games/explainable-minesweeper/ | `Boards that can always be solved by logic, with a Hint button that explains each step.` | 5/12 |
+| 4 | Endless mode | https://mathlogicgames.com/games/minesweeper-infinite/ | `Classic and Endless Minesweeper for long practice runs.` | 5/12 |
+| 5 | S1 đến S5 | Đang giữ, chưa thêm | Chỉ thêm khi bài đã lên | — |
 
 **Bộ có sẵn: Free Math Games by Skill:** thêm bài N2, N4, N6, N8, N10 khi lên (ghi chú lấy từ bảng Flipboard), tối đa 1–2 mục mỗi ngày.
 
@@ -280,8 +280,8 @@ Trong bộ chính tạo 3 bộ con (tab **Collection**), mỗi bộ có mô tả
 | Multiplication games | https://mathlogicgames.com/multiplication-games/ | `Free multiplication and times tables games to play in the browser.` | Ngày tạo |
 | Multiplication Table | https://mathlogicgames.com/games/multiplication-table/ | `Fill in a whole table at your own pace, with no time limit.` | Ngày tạo |
 | Multiplication Simulator | https://mathlogicgames.com/games/multiplication-simulator/ | `A game for practising the times tables with some speed.` | Ngày tạo |
-| Learn tables in the right order | https://mathlogicgames.com/blog/times-tables-games-learn-in-the-right-order/ | `Which tables to learn first, and which games help.` | Ngày tạo |
-| T1, T2, T3, T4, T7, G6, G7, G8, G9, G10 | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Khi bài lên |
+| Planet Explorer Multiplication | https://mathlogicgames.com/games/planet-explorer-multiplication/ | `Find the multiplication whose result differs from the other three.` | Ngày tạo |
+| T1 (đã lên); T2, T3, T4, T7, G6 đến G10 đang giữ | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Chỉ khi bài đã lên |
 
 **Bộ con 2: `2048 and Number Puzzles`** (mô tả: `Free 2048 boards, strategy and guides.`)
 
@@ -289,8 +289,8 @@ Trong bộ chính tạo 3 bộ con (tab **Collection**), mỗi bộ có mô tả
 |---|---|---|---|
 | 2048 Number Merge | https://mathlogicgames.com/games/2048-number-merge/ | `The classic 4x4 sliding number puzzle, free in the browser.` | Ngày tạo |
 | More 2048 games | https://mathlogicgames.com/2048-games/ | `Other free 2048 versions to try.` | Ngày tạo |
-| How to win 2048 | https://mathlogicgames.com/blog/how-to-win-2048/ | `A plain guide to the corner strategy.` | Ngày tạo |
-| N2, N4, N6, N8, N10 | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Khi bài lên |
+| Classic 2048 | https://mathlogicgames.com/games/2048/ | `The classic 2048 with strategy tips and an FAQ.` | Ngày tạo |
+| N2 (đã lên); N4, N6, N8, N10 đang giữ | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Chỉ khi bài đã lên |
 
 **Bộ con 3: `Minesweeper and Logic Puzzles`** (mô tả: `A free Minesweeper board, beginner guides and strategy.`)
 
@@ -298,11 +298,11 @@ Trong bộ chính tạo 3 bộ con (tab **Collection**), mỗi bộ có mô tả
 |---|---|---|---|
 | Minesweeper | https://mathlogicgames.com/games/minesweeper/ | `Play Minesweeper free in your browser.` | Ngày tạo |
 | More boards | https://mathlogicgames.com/minesweeper-games/ | `Other free Minesweeper boards.` | Ngày tạo |
-| Beginner guide | https://mathlogicgames.com/blog/how-to-play-minesweeper/ | `The rules and four wall patterns, explained.` | Ngày tạo |
-| Luck or skill | https://mathlogicgames.com/blog/is-minesweeper-luck-or-skill/ | `How much of Minesweeper is luck, from simulated games.` | Ngày tạo |
-| S1, S2, S3, S4, S5 | Link Blogspot sau khi lên | Dùng nhận xét trong bảng Flipboard (mục 8) | Khi bài lên |
+| No-guess boards | https://mathlogicgames.com/games/explainable-minesweeper/ | `Boards that can always be solved by logic, with a Hint button that explains each step.` | Ngày tạo |
+| Endless mode | https://mathlogicgames.com/games/minesweeper-infinite/ | `Classic and Endless Minesweeper for long practice runs.` | Ngày tạo |
+| S1 đến S5 | Đang giữ, chưa thêm | Chỉ thêm khi bài đã lên | — |
 
-Làm trong ngày tạo: bộ chính, 3 bộ con và 4 + 3 + 4 mục đầu. Các bài Blogspot thêm dần 1–2 mục mỗi ngày theo lịch bài lên. Tạo xong gửi mình link bộ chính để ghi vào file theo dõi.
+Làm trong ngày tạo: bộ chính, 3 bộ con và 4 + 4 + 4 mục đầu. Các bài Blogspot thêm dần 1–2 mục mỗi ngày theo lịch bài lên. Tạo xong gửi mình link bộ chính để ghi vào file theo dõi.
 
 ## 10. Cần tránh
 - Không gọi số liệu mô phỏng là "đã kiểm chứng": đó là kết quả của một chương trình giải đơn giản, chương trình mạnh hơn hoặc người chơi giỏi có thể thắng nhiều hơn.
