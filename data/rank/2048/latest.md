@@ -1,4 +1,4 @@
-# Thứ hạng từ khoá (2048), ngày 2026-12-03
+# Thứ hạng từ khoá (2048), ngày 2026-12-04
 
 So với lần chạy trước: 2026-11-29. Google: 7 ngày gần nhất (tính cả ngày chưa chốt). Bing: 14 ngày gần nhất. Vị trí là trung bình; "–" nghĩa là trang không được hiển thị cho từ khoá đó.
 
