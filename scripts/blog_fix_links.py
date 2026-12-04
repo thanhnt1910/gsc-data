@@ -30,6 +30,7 @@ BROKEN_MAP = {
 }
 OUT = bp.ROOT / 'data' / 'blogs'
 HREF = re.compile(r'''(href\s*=\s*)(["'])(https?://(?:www\.)?mathlogicgames\.com[^"']*)\2''', re.I)
+SRC = re.compile(r'''src\s*=\s*(["'])(https?://(?:www\.)?mathlogicgames\.com[^"']*)\1''', re.I)
 _status = {}
 
 
@@ -56,6 +57,7 @@ def main():
     session = requests.Session()
     session.headers['Authorization'] = f'Bearer {bp.token()}'
     rows, changes, unmapped, total_links, posts = [], [], [], 0, 0
+    images, bad_images = 0, []
     for blog in blogs:
         bid = bp.api(session, 'GET', f'{bp.API}/blogs/byurl?url={quote(blog, safe="")}')['id']
         tok = None
@@ -64,6 +66,11 @@ def main():
             for post in page.get('items', []):
                 posts += 1
                 body, new_body, edits = post['content'], post['content'], []
+                for im in SRC.finditer(body):
+                    images += 1
+                    code, _ = status(norm_path(urlsplit(im.group(2)).path) if False else urlsplit(im.group(2)).path)
+                    if code != 200:
+                        bad_images.append((blog, post['title'], im.group(2), code))
                 for m in HREF.finditer(body):
                     total_links += 1
                     parts = urlsplit(m.group(3).replace('&amp;', '&'))
@@ -98,6 +105,8 @@ def main():
     lines += [f'- {t} ({b}): {o} -> {n}' for b, t, o, n, _ in changes] or ['- none']
     lines += ['', f'## Broken links with no replacement ({len(unmapped)})', '']
     lines += [f'- {t} ({b}): {o} (HTTP {c})' for b, t, o, c in unmapped] or ['- none']
+    lines += ['', f'## Images hosted on mathlogicgames.com: {images} used, {len(bad_images)} not loading', '']
+    lines += [f'- {t} ({b}): {o} (HTTP {c})' for b, t, o, c in bad_images[:60]] or ['- none']
     lines += ['', f'## Other notes ({len(rows)})', '']
     lines += [f'- {t} ({b}): {o} {n}' for b, t, o, n in rows] or ['- none']
     md = '\n'.join(lines) + '\n'
