@@ -2,7 +2,7 @@
 
 57 live posts, 104 links to mathlogicgames.com, 61 distinct pages checked.
 
-## Broken links that would be repointed (21)
+## Broken links repointed (21)
 
 - Emergency Moves in 2048: When the Board Is Almost Full (https://2048strategynotes.blogspot.com/): https://mathlogicgames.com/blog/how-to-win-2048/ -> https://mathlogicgames.com/games/2048/
 - A 7-Day Plan to Reach 2048 for the First Time (https://2048strategynotes.blogspot.com/): https://mathlogicgames.com/blog/how-to-win-2048/ -> https://mathlogicgames.com/games/2048/
