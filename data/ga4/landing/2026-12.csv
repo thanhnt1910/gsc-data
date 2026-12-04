@@ -34,10 +34,9 @@ date,landingPage,sessions,engagedSessions,activeUsers
 2026-12-02,/games/soldiers-capture-and-control,1,0,1
 2026-12-02,/games/tiled-farm,1,1,1
 2026-12-02,/halloween-games,1,0,1
-2026-12-03,,3,0,3
 2026-12-03,/,2,1,2
 2026-12-03,/game-search-demand,2,0,2
-2026-12-03,/games/spooky-link,2,0,2
+2026-12-03,/games/spooky-link,2,1,2
 2026-12-03,/addition-subtraction-games,1,0,1
 2026-12-03,/arrow-puzzle-games,1,0,1
 2026-12-03,/block-puzzle-games,1,0,1
@@ -50,7 +49,7 @@ date,landingPage,sessions,engagedSessions,activeUsers
 2026-12-03,/games/2048-block-fusion,1,0,1
 2026-12-03,/games/2048-number-merge,1,0,1
 2026-12-03,/games/3d-halloween-jigsaw,1,0,1
-2026-12-03,/games/alchemy-merge-elements,1,0,1
+2026-12-03,/games/alchemy-merge-elements,1,1,1
 2026-12-03,/games/battle-of-the-soldiers-red-vs-blue,1,0,1
 2026-12-03,/games/bird-line-math-addition,1,0,1
 2026-12-03,/games/cryptogram,1,0,1
