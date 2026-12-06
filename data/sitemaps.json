@@ -3,7 +3,7 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "534",
+        "submitted": "520",
         "type": "web"
       }
     ],
@@ -36,14 +36,14 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "17",
+        "submitted": "3",
         "type": "web"
       }
     ],
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:44.842Z",
+    "lastDownloaded": "2026-12-06T03:14:45.965Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/categories.xml",
     "type": "sitemap",
