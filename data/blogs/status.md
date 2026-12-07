@@ -1,4 +1,4 @@
-# Blog posts, checked 2026-12-03
+# Blog posts, checked 2026-12-07
 
 | Blog | Title | Published | Links to us | Left to fix | URL |
 |---|---|---|---|---|---|
@@ -10,6 +10,9 @@
 | 2048 Strategy Notes | Emergency Moves in 2048: When the Board Is Almost Full | 2026-12-02 | dofollow (2) | - | https://2048strategynotes.blogspot.com/2026/12/emergency-moves-in-2048-when-board-is.html |
 | Block Puzzle Notes | Block Blaster Game: How to Play and Clear More Lines | 2026-12-01 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blaster-game-how-to-play-and.html |
 | Block Puzzle Notes | Block Blast Online: Where to Play a Free Block Puzzle in Your Browser | 2026-12-02 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-online-where-to-play-free.html |
+| Block Puzzle Notes | Seven Habits That Keep an 8×8 Block Puzzle Going Longer | 2026-12-03 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html |
+| Block Puzzle Notes | Block Blast Free: How to Play a Free Block Puzzle Without Downloads | 2026-12-05 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-free-how-to-play-free-block.html |
+| Block Puzzle Notes | Why a Block Puzzle With No Rotation Is Harder, and Better | 2026-12-06 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/why-block-puzzle-with-no-rotation-is.html |
 | Puzzle Break | How to Play 2048 in Short Sessions | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/how-to-play-2048-in-short-sessions.html |
 | Puzzle Break | Is 2048 Good for Your Brain? An Honest Look | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/11/is-2048-good-for-your-brain-honest-look.html |
 | Puzzle Break | Why a Five-Minute Number Puzzle Makes a Good Break | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/why-five-minute-number-puzzle-makes.html |
