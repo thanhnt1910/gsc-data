@@ -72,7 +72,8 @@
   "what-block-puzzles-teach.png": "Four skills an 8x8 block puzzle practises, with a question for each",
   "block-puzzle-in-the-browser.png": "Three steps to play a block puzzle in the browser",
   "browser-vs-app-block-puzzle.png": "Table comparing a free browser game with a free app",
-  "tetris-vs-block-blaster.png": "Table comparing Tetris and Block Blaster: board, rotation, clearing and game end"
+  "tetris-vs-block-blaster.png": "Table comparing Tetris and Block Blaster: board, rotation, clearing and game end",
+  "block-puzzle-glossary.png": "Eight-by-eight grid labelled with a row, a column, a tray block and a hole"
  },
  "posts": [
   {
@@ -1114,6 +1115,22 @@
    "topic": "blockblast",
    "link_plan": "tnchub block blaster + puzzle",
    "approved": true
+  },
+  {
+   "id": "B9",
+   "blog": "https://blockpuzzlenotes.blogspot.com/",
+   "date": "2026-12-10",
+   "title": "A Block Puzzle Glossary: Grid, Line, Hole and Other Terms",
+   "labels": [
+    "block puzzle",
+    "block blaster",
+    "how to play"
+   ],
+   "content": "<p>Block puzzles use a handful of terms that players pick up without ever seeing them written down. This short glossary lists them in the order you meet them in a game, using <a href=\"https://tnchub.com/games/block-blaster/\">Block Blaster</a> as the example. It is a free browser puzzle on an 8×8 grid where blocks cannot be rotated, and the terms below match how its game page describes it.</p>\n\n<h2>The board</h2>\n<!-- HÌNH: block-puzzle-glossary.png -->\n<p><strong>Grid.</strong> The playing area. In Block Blaster it is 8 squares wide and 8 tall, so it holds 8 × 8 = 64 squares.</p>\n<p><strong>Row and column.</strong> A row runs across the grid and a column runs down it. Each one is 8 squares long.</p>\n<p><strong>Line.</strong> A row or a column, taken together. An 8×8 grid has 8 rows and 8 columns, which makes 16 lines that can be completed.</p>\n\n<h2>The pieces</h2>\n<p><strong>Block.</strong> A shape made of joined squares that you place on the grid.</p>\n<p><strong>Tray.</strong> The place where the blocks wait before you use them. You click and drag a block from the tray onto the grid, and it snaps into place when you let go over an empty area.</p>\n<p><strong>Fixed shape.</strong> A block that always keeps the orientation it arrives in. Block Blaster has no rotate button, so every block is a fixed shape, and a block three squares wide and one tall cannot be turned into one that is one wide and three tall.</p>\n\n<h2>The moves</h2>\n<p><strong>Placing.</strong> Putting a block on empty squares. A block must fit entirely on free squares, since it cannot overlap anything already on the board.</p>\n<p><strong>Clearing.</strong> Filling a whole line removes it from the board and scores.</p>\n<p><strong>Intersection clear.</strong> Completing a row and a column with one block. Because the two lines share a square, a single move removes 8 + 8 − 1 = 15 squares. The game guide suggests chasing these, even if that means holding an awkward block for a turn.</p>\n\n<h2>The trouble spots</h2>\n<p><strong>Hole.</strong> A gap of one or two empty squares that is cut off from the rest of the free space. Most blocks are wider than a hole, so holes tend to stay empty and take up room.</p>\n<p><strong>Open area.</strong> A large connected stretch of empty squares. It can take many different shapes, so it is the opposite of a hole.</p>\n<p><strong>Game over.</strong> Block Blaster ends when none of the blocks you currently hold fits anywhere on the board. That can happen while squares are still empty, if they are scattered into holes.</p>\n\n<h2>A small example</h2>\n<p>Suppose a row has six squares filled and two empty ones side by side. A block two squares wide and one tall fits exactly and completes the row. A block that is one square wide and one tall would fill only half of the gap, and the other half would become a one-square hole. The same two empty squares are good news for one block and bad news for another, and that is why the glossary above comes back to the same few ideas: line, fixed shape, hole and open area.</p>\n\n<h2>Using the terms to plan a move</h2>\n<p>The glossary turns into a quick routine before each drag. Three questions cover most positions:</p>\n<ol>\n<li><strong>Which line is nearly full?</strong> Count the empty squares in it. If the number matches the width of a block in your tray, that block can clear it.</li>\n<li><strong>Which fixed shape fits where?</strong> Check each block against each gap, since a block that cannot be turned only fits gaps of its own shape.</li>\n<li><strong>What will this leave behind?</strong> Imagine the board after the move. A placement that creates a hole is more expensive than one that keeps the open area in one piece.</li>\n</ol>\n<p>Asking them in that order takes a few seconds and tends to catch the move you would regret a turn later.</p>\n\n<h2>Where to try it</h2>\n<p>Block Blaster is free in the browser with no download and no account. More free puzzles are on the <a href=\"https://tnchub.com/category/puzzle/\">TNCHub puzzle page</a>.</p>",
+   "topic": "blockblast",
+   "link_plan": "tnchub block blaster + puzzle",
+   "approved": false,
+   "hold_reason": "Draft written 2026-12-09, waiting for the owner's approval; the image block-puzzle-glossary.png is not built yet"
   }
  ]
 }
