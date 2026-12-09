@@ -1,21 +1,22 @@
-# Blog health, checked 2026-12-08
+# Blog health, checked 2026-12-10
 
 | Blog | Verdict | Live posts | Due, not live | Home | Robots | Issues |
 |---|---|---|---|---|---|---|
-| 2048 Strategy Notes | WARN | 6 | 1 | ok | ok | 1 post(s) due by 2026-12-08 not live: S2 |
-| Powers of Two Club | WARN | 5 | 1 | ok | ok | 1 post(s) due by 2026-12-08 not live: N4 |
-| Puzzle Break | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-08 not live: N6, S1 |
-| Homeschool Math Games Corner | WARN | 14 | 1 | ok | ok | 1 post(s) due by 2026-12-08 not live: G7 |
-| Number Merge Puzzles | WARN | 5 | 1 | ok | ok | 1 post(s) due by 2026-12-08 not live: N10 |
-| Times Tables Corner | WARN | 6 | 2 | ok | ok | 2 post(s) due by 2026-12-08 not live: T2, T3 |
-| Math Facts Practice | WARN | 8 | 1 | ok | ok | 1 post(s) due by 2026-12-08 not live: G6 |
-| Primary Maths Games | WARN | 8 | 1 | ok | ok | 1 post(s) due by 2026-12-08 not live: G8 |
-| Block Puzzle Notes | WARN | 7 | 0 | ok | ok | 7 live post(s) no longer link to mathlogicgames.com |
+| 2048 Strategy Notes | WARN | 6 | 1 | ok | ok | 1 post(s) due by 2026-12-10 not live: S2 |
+| Powers of Two Club | WARN | 5 | 1 | ok | ok | 1 post(s) due by 2026-12-10 not live: N4 |
+| Puzzle Break | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-10 not live: N6, S1 |
+| Homeschool Math Games Corner | WARN | 14 | 2 | ok | ok | 2 post(s) due by 2026-12-10 not live: N8, G7 |
+| Number Merge Puzzles | WARN | 5 | 1 | ok | ok | 1 post(s) due by 2026-12-10 not live: N10 |
+| Times Tables Corner | WARN | 6 | 3 | ok | ok | 3 post(s) due by 2026-12-10 not live: T2, T3, T4 |
+| Math Facts Practice | WARN | 8 | 2 | ok | ok | 2 post(s) due by 2026-12-10 not live: G6, G9 |
+| Primary Maths Games | WARN | 8 | 2 | ok | ok | 2 post(s) due by 2026-12-10 not live: G8, S5 |
+| Block Puzzle Notes | WARN | 8 | 1 | ok | ok | 1 post(s) due by 2026-12-10 not live: B9 | 8 live post(s) no longer link to mathlogicgames.com |
 
 ## Posts to look at
 
 | Title | Public page | Link to us | URL |
 |---|---|---|---|
+| Block Blast and Tetris: Two Block Puzzles That Ask Different Questions | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-and-tetris-two-block.html |
 | What an 8×8 Block Puzzle Teaches Kids: Questions to Ask While They Play | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/what-88-block-puzzle-teaches-kids.html |
 | How to Pick a Free Browser Puzzle for a Five-Minute Break | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/how-to-pick-free-browser-puzzle-for.html |
 | Why a Block Puzzle With No Rotation Is Harder, and Better | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/why-block-puzzle-with-no-rotation-is.html |
