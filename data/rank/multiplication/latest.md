@@ -1,4 +1,4 @@
-# Thứ hạng từ khoá (multiplication), ngày 2026-12-09
+# Thứ hạng từ khoá (multiplication), ngày 2026-12-10
 
 So với lần chạy trước: chưa có. Google: 7 ngày gần nhất (tính cả ngày chưa chốt). Bing: 14 ngày gần nhất. Vị trí là trung bình; "–" nghĩa là trang không được hiển thị cho từ khoá đó.
 
