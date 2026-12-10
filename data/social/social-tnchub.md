@@ -159,7 +159,7 @@ In Tetris, pieces fall from the top, you can rotate them, and only full rows cle
 
 In an 8x8 block puzzle of the Block Blast type, nothing falls. You drag blocks from a tray onto the grid, and both full rows and full columns clear. In Block Blaster, the version I can describe in detail, blocks cannot be rotated, and the game ends only when none of the current blocks fit anywhere.
 
-So Tetris is about speed and quick decisions, while the 8x8 kind has no timer and is about planning where each fixed shape goes.
+So Tetris asks for quick decisions while pieces fall. In the 8x8 kind the blocks wait in the tray until you place them, so the challenge is planning where each fixed shape goes.
 
 Full disclosure: I help run TNCHub, which hosts a free browser version: https://tnchub.com/games/block-blaster/?utm_source=quora&utm_medium=social
 ```
