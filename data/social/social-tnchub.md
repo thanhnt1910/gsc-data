@@ -73,6 +73,11 @@ Bảng gợi ý: **Block Puzzle Tips**.
    Mô tả: `Which line is nearly full? Where will this block leave gaps? Which squares stay open? Short questions that turn a block puzzle into a thinking game for children and families. #blockpuzzle #kidsgames #familygames #braingames`
    Link: https://tnchub.com/games/block-blaster/?utm_source=pinterest&utm_medium=social
 
+6. `pin-tetris-vs-block-puzzle.png` (thêm 10/12)
+   Tiêu đề: `Tetris vs an 8x8 Block Puzzle: 4 Differences`
+   Mô tả: `In Tetris pieces fall and can rotate, and full rows clear. In Block Blaster you drag blocks from a tray, cannot rotate them, and both rows and columns clear. Play the block blast style puzzle free in your browser. #blockpuzzle #tetris #puzzlegames #freegames`
+   Link: https://tnchub.com/games/block-blaster/?utm_source=pinterest&utm_medium=social
+
 ## 6. Bluesky: 7 bài (dưới 300 ký tự, dán nguyên văn)
 
 - **Bài 1, 2/12, kèm ảnh block-blaster-how-it-works.png:**
@@ -144,6 +149,19 @@ A few habits help on an 8x8 grid:
 5. When the board looks full, check each block against each gap before assuming you are stuck. Some games, like Block Blaster, only end when none of your current blocks can be placed.
 
 I help run TNCHub, where a free no-rotation version is here if you want to practise: https://tnchub.com/games/block-blaster/?utm_source=quora&utm_medium=social
+```
+
+**Câu 3 (10/12). "Is Block Blast like Tetris?" (hoặc câu tương tự: "What is the difference between Block Blast and Tetris?")**
+```
+They share the idea of fitting shapes and clearing lines, but they play quite differently.
+
+In Tetris, pieces fall from the top, you can rotate them, and only full rows clear. The game ends when the stack reaches the top.
+
+In an 8x8 block puzzle of the Block Blast type, nothing falls. You drag blocks from a tray onto the grid, and both full rows and full columns clear. In Block Blaster, the version I can describe in detail, blocks cannot be rotated, and the game ends only when none of the current blocks fit anywhere.
+
+So Tetris is about speed and quick decisions, while the 8x8 kind has no timer and is about planning where each fixed shape goes.
+
+Full disclosure: I help run TNCHub, which hosts a free browser version: https://tnchub.com/games/block-blaster/?utm_source=quora&utm_medium=social
 ```
 
 ## 8. Flipboard: chi tiết
