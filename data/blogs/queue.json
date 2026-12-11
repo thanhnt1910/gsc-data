@@ -74,7 +74,8 @@
   "browser-vs-app-block-puzzle.png": "Table comparing a free browser game with a free app",
   "tetris-vs-block-blaster.png": "Table comparing Tetris and Block Blaster: board, rotation, clearing and game end",
   "block-puzzle-glossary.png": "Eight-by-eight grid labelled with a row, a column, a tray block and a hole",
-  "nearly-full-board-check.png": "Nearly full 8x8 grid with tray blocks checked against the open gaps"
+  "nearly-full-board-check.png": "Nearly full 8x8 grid with tray blocks checked against the open gaps",
+  "block-places-heatmap.png": "8x8 grid showing how many 3x3 block placements cover each square, corners 1, centre 9"
  },
  "posts": [
   {
@@ -1146,6 +1147,21 @@
    "topic": "blockblast",
    "link_plan": "tnchub block blaster + puzzle",
    "approved": true
+  },
+  {
+   "id": "B11",
+   "blog": "https://blockpuzzlenotes.blogspot.com/",
+   "date": "2026-12-12",
+   "title": "Block Blast by the Numbers: How Many Places Each Block Fits on an 8×8 Grid",
+   "labels": [
+    "block blast",
+    "block puzzle",
+    "tips"
+   ],
+   "content": "<p>An 8×8 grid has 64 squares, and that small number makes it easy to count things that are usually left to feel. How many places can a given block go on an empty board? How many of those places disappear when one square fills up? This post works through those counts for a few simple shapes, using <a href=\"https://tnchub.com/games/block-blaster/\">Block Blaster</a> as the reference board. Its blocks cannot be rotated, so each shape keeps one orientation, and that keeps the arithmetic clean.</p>\n\n<h2>Counting places on an empty grid</h2>\n<p>A block that is a rectangle, a squares tall and b squares wide, can start in any of (9 − a) rows and (9 − b) columns. Multiply the two and you have the number of places it fits on an empty 8×8 grid. Shapes that are not rectangles, such as a small L, can be counted the same way using the box that surrounds them.</p>\n<table>\n<thead><tr><th>Shape (fixed orientation)</th><th>Squares</th><th>Places on an empty grid</th></tr></thead>\n<tbody>\n<tr><td>Single square</td><td>1</td><td>8 × 8 = 64</td></tr>\n<tr><td>Flat bar of three</td><td>3</td><td>8 × 6 = 48</td></tr>\n<tr><td>Flat bar of five</td><td>5</td><td>8 × 4 = 32</td></tr>\n<tr><td>2×2 square</td><td>4</td><td>7 × 7 = 49</td></tr>\n<tr><td>Small L (three squares in a 2×2 box)</td><td>3</td><td>7 × 7 = 49</td></tr>\n<tr><td>3×3 square</td><td>9</td><td>6 × 6 = 36</td></tr>\n</tbody>\n</table>\n<p>Two things stand out. Long, thin shapes lose places fast as they get longer: a bar of five has a third fewer places than a bar of three. And the 3×3 square starts with only 36 places even on a completely empty board, more than a third fewer than the single square's 64.</p>\n\n<h2>What one filled square takes away</h2>\n<!-- HÌNH: block-places-heatmap.png -->\n<p>Now fill a single square and count how many of those places it removes. The answer depends heavily on where the square is.</p>\n<p>Take the 3×3 square. A square in a corner of the grid is covered by only one of the 36 possible positions, so filling it removes one place. A square near the middle, such as the fourth square of the fourth row, sits inside nine of them. Filling it removes nine places, a quarter of the total, in one move.</p>\n<table>\n<thead><tr><th>Shape</th><th>Places lost: corner square</th><th>Places lost: middle square</th></tr></thead>\n<tbody>\n<tr><td>Flat bar of three</td><td>1</td><td>3</td></tr>\n<tr><td>Flat bar of five</td><td>1</td><td>4</td></tr>\n<tr><td>2×2 square</td><td>1</td><td>4</td></tr>\n<tr><td>3×3 square</td><td>1</td><td>9</td></tr>\n</tbody>\n</table>\n<p>The pattern holds for every shape: a filled square blocks more future placements as it moves away from the border, until it reaches the band where the count levels off. Corners block the fewest and squares along the edges come next. For the 3×3 square, every one of the 16 squares in the central 4×4 area blocks the full nine.</p>\n\n<h2>What the numbers suggest for play</h2>\n<ol>\n<li><strong>Start from the edges and corners.</strong> A block placed against the border uses squares that take part in fewer placements, so it leaves more room for the shapes still to come.</li>\n<li><strong>Protect the middle while big shapes are possible.</strong> The middle squares are the ones a 3×3 square or a long bar needs. Filling them early with small pieces is the quickest way to make large shapes unplayable.</li>\n<li><strong>Clear lines through the middle when you can.</strong> A cleared row or column gives back 8 squares at once. When it runs through the centre, it reopens many of the placements that the middle squares were blocking.</li>\n<li><strong>Check big shapes first when the board is busy.</strong> With fewer places to begin with, they are the first to run out of room, so look for a spot for them before you place anything smaller.</li>\n</ol>\n\n<h2>Where the counting stops</h2>\n<p>These figures describe an empty board and one filled square at a time. A real game changes all the counts with every placement and every cleared line, and you never know which blocks will arrive next. The numbers will not tell you the best move in a given position. They do explain why the usual advice to build from the edges and keep one open area works, and they give a quick way to compare two possible placements: ask which one blocks fewer future positions.</p>\n\n<h2>Try the counts on a real board</h2>\n<p>The next time you hold a block, look at where it would land and ask how central those squares are. You can test the idea on the <a href=\"https://tnchub.com/games/block-blaster/\">free 8×8 puzzle at TNCHub</a>, which runs in the browser with no download, or try something different from the <a href=\"https://tnchub.com/category/puzzle/\">puzzle games collection</a>.</p>\n",
+   "topic": "blockblast",
+   "link_plan": "tnchub block blaster + puzzle",
+   "approved": false
   }
  ]
 }
