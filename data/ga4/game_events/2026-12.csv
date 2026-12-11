@@ -25,3 +25,4 @@ date,eventName,pagePath,eventCount
 2026-12-05,game_start,/games/tangram-grid/,1
 2026-12-07,game_start,/games/tangram-grid/,1
 2026-12-08,game_start,/games/multiplication-simulator/,1
+2026-12-10,game_start,/games/classic-sudoku/,3
