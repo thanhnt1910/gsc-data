@@ -78,6 +78,11 @@ Bảng gợi ý: **Block Puzzle Tips**.
    Mô tả: `In Tetris pieces fall and can rotate, and full rows clear. In Block Blaster you drag blocks from a tray, cannot rotate them, and both rows and columns clear. Play the block blast style puzzle free in your browser. #blockpuzzle #tetris #puzzlegames #freegames`
    Link: https://tnchub.com/games/block-blaster/?utm_source=pinterest&utm_medium=social
 
+7. `pin-board-almost-full.png` (thêm 11/12, trỏ thẳng vào bài blog B10 để Google thấy bài)
+   Tiêu đề: `Block Puzzle Board Almost Full? 5 Checks Before You Give Up`
+   Mô tả: `In an 8x8 block puzzle like Block Blaster the game ends only when no block in the tray fits. Count the open squares, find the biggest pocket, match each block, check edges and corners, and look for a line one block from clearing. #blockpuzzle #blockblast #puzzletips #braingames`
+   Link: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html?utm_source=pinterest&utm_medium=social
+
 ## 6. Bluesky: 7 bài (dưới 300 ký tự, dán nguyên văn)
 
 - **Bài 1, 2/12, kèm ảnh block-blaster-how-it-works.png:**
@@ -110,6 +115,11 @@ Questions to ask while a child plays a block puzzle: which line is nearly full? 
 ```
 
 Ảnh blog nằm ở https://tnchub.com/blog-assets/ (tải về từ đó hoặc dùng bản bạn đã nhận).
+
+- **Bài 8, 11/12 (khớp B10), kèm ảnh nearly-full-board-check.png:**
+```
+Block puzzle board almost full? The round only ends when no block in the tray fits anywhere. Five checks to run before you give up: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html #blockpuzzle
+```
 
 ## 6b. X: cách đăng
 
@@ -162,6 +172,23 @@ In an 8x8 block puzzle of the Block Blast type, nothing falls. You drag blocks f
 So Tetris asks for quick decisions while pieces fall. In the 8x8 kind the blocks wait in the tray until you place them, so the challenge is planning where each fixed shape goes.
 
 Full disclosure: I help run TNCHub, which hosts a free browser version: https://tnchub.com/games/block-blaster/?utm_source=quora&utm_medium=social
+```
+
+**Câu 4 (11/12). "What should I do when the board is almost full in Block Blast?" (hoặc câu tương tự về block puzzle). Nếu không có câu hỏi phù hợp, đăng thành Post với tiêu đề `Block puzzle board almost full? Five checks before you give up`.**
+```
+First, check whether the game is really over. In 8x8 block puzzles of this kind the round usually ends only when none of the blocks in your tray fit anywhere, so a crowded board is still a live game.
+
+A quick check that takes less than a minute:
+
+1. Count the open squares. A block with more squares than the board has empty squares cannot fit.
+2. Find the largest open pocket and note its width and height.
+3. Compare each block with that pocket. If blocks cannot be rotated, a flat bar of three needs three empty squares side by side, not stacked.
+4. Look along the edges and in the corners. Pockets there are easy to miss.
+5. Look for a row or column that one of your blocks would complete. A cleared line frees 8 squares, and a row and a column cleared together free 15.
+
+To avoid the situation, place awkward shapes along the edges early and keep one open area instead of scattered single-square holes.
+
+I help run TNCHub and wrote these checks up with a diagram here: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html?utm_source=quora&utm_medium=social
 ```
 
 ## 8. Flipboard: chi tiết
