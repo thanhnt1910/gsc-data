@@ -83,6 +83,11 @@ Bảng gợi ý: **Block Puzzle Tips**.
    Mô tả: `In an 8x8 block puzzle like Block Blaster the game ends only when no block in the tray fits. Count the open squares, find the biggest pocket, match each block, check edges and corners, and look for a line one block from clearing. #blockpuzzle #blockblast #puzzletips #braingames`
    Link: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html?utm_source=pinterest&utm_medium=social
 
+8. `pin-seven-habits.png` (thêm 12/12, trỏ vào bài blog B3)
+   Tiêu đề: `7 Habits for a Longer 8x8 Block Puzzle Game`
+   Mô tả: `Check the whole tray first, keep the empty space in one piece, finish nearly full lines, look for the double clear, treat edges with care, compare every shape with every gap and slow down as the board fills. #blockpuzzle #blockblast #puzzletips #braingames`
+   Link: https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html?utm_source=pinterest&utm_medium=social
+
 ## 6. Bluesky: 7 bài (dưới 300 ký tự, dán nguyên văn)
 
 - **Bài 1, 2/12, kèm ảnh block-blaster-how-it-works.png:**
@@ -119,6 +124,11 @@ Questions to ask while a child plays a block puzzle: which line is nearly full? 
 - **Bài 8, 11/12 (khớp B10), kèm ảnh nearly-full-board-check.png:**
 ```
 Block puzzle board almost full? The round only ends when no block in the tray fits anywhere. Five checks to run before you give up: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html #blockpuzzle
+```
+
+- **Bài 9, 12/12 (khớp B3), kèm ảnh pin-seven-habits.png hoặc không ảnh:**
+```
+Seven habits for a longer game on an 8x8 block puzzle, starting with the simplest: look at every block in the tray before you place any of them. All seven: https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html #blockpuzzle
 ```
 
 ## 6b. X: cách đăng
@@ -189,6 +199,17 @@ A quick check that takes less than a minute:
 To avoid the situation, place awkward shapes along the edges early and keep one open area instead of scattered single-square holes.
 
 I help run TNCHub and wrote these checks up with a diagram here: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html?utm_source=quora&utm_medium=social
+```
+
+**Câu 5 (12/12). "Why can't you rotate blocks in some block puzzle games?" (hoặc "Is a block puzzle harder without rotation?"). Nếu không có câu hỏi phù hợp, đăng thành Post với tiêu đề `What changes when a block puzzle has no rotate button`.**
+```
+In games that allow rotation, the rotate button works a bit like an undo for bad luck: a piece that does not fit can be turned until it does. Take the button away and the game changes in three ways.
+
+1. The thinking moves to before the move. You cannot pick a block up and try orientations over the board, so you study the gaps first and only then choose which block to place.
+2. You read each shape as it is. A bar four squares wide needs four free squares in a row, in that direction. A corner-shaped block needs a gap with a corner facing the same way.
+3. Small holes cost more. With rotation, an awkward one- or two-square gap can sometimes be filled by turning a piece. Without it, that gap may stay empty for the rest of the game.
+
+So the puzzle becomes more about planning than reacting. Block Blaster on TNCHub, which I help run, is one example: its blocks arrive in a fixed shape on an 8x8 grid. I wrote a longer explanation here: https://blockpuzzlenotes.blogspot.com/2026/12/why-block-puzzle-with-no-rotation-is.html?utm_source=quora&utm_medium=social
 ```
 
 ## 8. Flipboard: chi tiết
