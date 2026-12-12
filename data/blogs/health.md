@@ -1,16 +1,16 @@
-# Blog health, checked 2026-12-12
+# Blog health, checked 2026-12-13
 
 | Blog | Verdict | Live posts | Due, not live | Home | Robots | Issues |
 |---|---|---|---|---|---|---|
-| 2048 Strategy Notes | WARN | 6 | 1 | ok | missing | 1 post(s) due by 2026-12-12 not live: S2 |
-| Powers of Two Club | WARN | 5 | 1 | ok | ok | 1 post(s) due by 2026-12-12 not live: N4 |
-| Puzzle Break | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-12 not live: N6, S1 |
-| Homeschool Math Games Corner | WARN | 14 | 3 | ok | missing | 3 post(s) due by 2026-12-12 not live: N8, G7, S4 |
-| Number Merge Puzzles | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-12 not live: N10, S3 |
-| Times Tables Corner | WARN | 6 | 4 | ok | ok | 4 post(s) due by 2026-12-12 not live: T2, T3, T4, T7 |
-| Math Facts Practice | WARN | 8 | 2 | ok | ok | 2 post(s) due by 2026-12-12 not live: G6, G9 |
-| Primary Maths Games | WARN | 8 | 3 | ok | ok | 3 post(s) due by 2026-12-12 not live: G8, G10, S5 |
-| Block Puzzle Notes | WARN | 10 | 1 | ok | ok | 1 post(s) due by 2026-12-12 not live: B11 | 10 live post(s) no longer link to mathlogicgames.com |
+| 2048 Strategy Notes | WARN | 6 | 1 | ok | ok | 1 post(s) due by 2026-12-13 not live: S2 |
+| Powers of Two Club | WARN | 5 | 1 | ok | ok | 1 post(s) due by 2026-12-13 not live: N4 |
+| Puzzle Break | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-13 not live: N6, S1 |
+| Homeschool Math Games Corner | WARN | 14 | 3 | ok | ok | 3 post(s) due by 2026-12-13 not live: N8, G7, S4 |
+| Number Merge Puzzles | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-13 not live: N10, S3 |
+| Times Tables Corner | WARN | 6 | 4 | ok | ok | 4 post(s) due by 2026-12-13 not live: T2, T3, T4, T7 |
+| Math Facts Practice | WARN | 8 | 2 | ok | ok | 2 post(s) due by 2026-12-13 not live: G6, G9 |
+| Primary Maths Games | WARN | 8 | 3 | ok | ok | 3 post(s) due by 2026-12-13 not live: G8, G10, S5 |
+| Block Puzzle Notes | WARN | 10 | 1 | ok | ok | 1 post(s) due by 2026-12-13 not live: B11 | 10 live post(s) no longer link to mathlogicgames.com |
 
 ## Posts to look at
 
