@@ -26,3 +26,5 @@ date,eventName,pagePath,eventCount
 2026-12-07,game_start,/games/tangram-grid/,1
 2026-12-08,game_start,/games/multiplication-simulator/,1
 2026-12-10,game_start,/games/classic-sudoku/,3
+2026-12-11,game_start,/games/detective-logic-puzzles/,1
+2026-12-11,game_start,/games/multiplication-simulator/,1
