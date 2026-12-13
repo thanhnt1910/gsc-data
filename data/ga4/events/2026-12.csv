@@ -66,3 +66,8 @@ date,eventName,eventCount
 2026-12-11,user_engagement,3
 2026-12-11,game_start,2
 2026-12-11,scroll,2
+2026-12-12,first_visit,5
+2026-12-12,page_view,5
+2026-12-12,session_start,5
+2026-12-12,user_engagement,3
+2026-12-12,scroll,2
