@@ -75,7 +75,8 @@
   "tetris-vs-block-blaster.png": "Table comparing Tetris and Block Blaster: board, rotation, clearing and game end",
   "block-puzzle-glossary.png": "Eight-by-eight grid labelled with a row, a column, a tray block and a hole",
   "nearly-full-board-check.png": "Nearly full 8x8 grid with tray blocks checked against the open gaps",
-  "block-places-heatmap.png": "8x8 grid showing how many 3x3 block placements cover each square, corners 1, centre 9"
+  "block-places-heatmap.png": "8x8 grid showing how many 3x3 block placements cover each square, corners 1, centre 9",
+  "block-blaster-faq.png": "Six answer cards about Block Blaster: free, no rotation, 64 squares, clears and game over"
  },
  "posts": [
   {
@@ -1162,6 +1163,21 @@
    "topic": "blockblast",
    "link_plan": "tnchub block blaster + puzzle",
    "approved": true
+  },
+  {
+   "id": "B12",
+   "blog": "https://blockpuzzlenotes.blogspot.com/",
+   "date": "2026-12-15",
+   "title": "Block Blast Style Puzzle Questions Answered: Rules, Rotation and Game Over",
+   "labels": [
+    "block blast",
+    "block puzzle",
+    "how to play"
+   ],
+   "content": "<p>People who search for a Block Blast style game tend to ask the same handful of questions before they start: is it free, can the blocks turn, when is the game over, and what counts as a good move. This post answers them one at a time. The answers describe <a href=\"https://tnchub.com/games/block-blaster/\">Block Blaster</a>, a free 8×8 block puzzle on TNCHub, and every rule below comes from its game page.</p>\n\n<h2>Is Block Blaster the same game as Block Blast?</h2>\n<p>No. Block Blast is a separate game with its own app. Block Blaster is a different game of the same type: blocks go onto an 8×8 grid and full lines clear. If you like that style of puzzle and want to play in a browser tab, it is one option. The rules described here are Block Blaster's own.</p>\n\n<h2>Is it free, and do I need to download anything?</h2>\n<p>It is free to play. It runs in the browser, so there is nothing to install, and it does not ask for an account. You open the page and the board is there.</p>\n\n<h2>How do I place a block?</h2>\n<p>New blocks wait in a tray next to the grid. Click a block, drag it over the grid and let go above an empty area. It snaps into place on the squares under it. A block can only go where every one of its squares lands on an empty square.</p>\n\n<h2>Can I rotate the blocks?</h2>\n<p>No, and this is the rule that shapes the whole game. Each block keeps the orientation it arrives in. A flat bar stays flat, and an L-shaped block keeps its corner facing the same way. The game page suggests treating each fixed shape as part of the puzzle: plan where it goes before you pick it up.</p>\n\n<!-- HÌNH: block-blaster-faq.png -->\n\n<h2>How do lines clear?</h2>\n<p>Fill every square in a row or a column and that line clears. The grid is 8 squares wide and 8 tall, so a cleared line always frees 8 squares. Rows and columns both count, which gives 16 lines that can be completed on the board.</p>\n\n<h2>What is an intersection clear?</h2>\n<p>It is the name the game guide uses for completing a row and a column with the same placement. Both lines clear together. Because a row and a column always share exactly one square, the pair frees 8 + 8 − 1 = 15 squares. The guide says this kind of clear is worth chasing, even if it means holding an awkward block for a turn.</p>\n\n<h2>When is the game over?</h2>\n<p>Only when none of the blocks currently in the tray can be placed anywhere on the board. A crowded grid on its own does not end the round. Before you decide you are stuck, check each remaining block against each open gap, including the edges and corners, where pockets are easy to miss.</p>\n\n<h2>What usually ends a game?</h2>\n<p>Small holes. A single empty square boxed in on all four sides can only be filled by a one-square block, and with no rotation there is no way to turn a bigger block to fit it. One or two of these are manageable. A board covered in them leaves larger blocks with nowhere to go. Keeping the empty squares together in one open area is the most useful single habit.</p>\n\n<h2>Where should a beginner start?</h2>\n<ol>\n<li>Look at every block in the tray before placing any of them.</li>\n<li>Put awkward shapes against the edges and corners while there is still room to choose.</li>\n<li>Finish rows and columns that are nearly full before starting new ones.</li>\n<li>Keep the middle of the board open while large blocks can still arrive.</li>\n</ol>\n<p>None of these guarantees a long game, because the blocks you receive still matter. They do keep more of the 64 squares usable for longer.</p>\n\n<h2>Where can I try it?</h2>\n<p>You can play on the <a href=\"https://tnchub.com/games/block-blaster/\">free Block Blaster page</a> in any browser tab. If you want something different afterwards, TNCHub keeps a list of <a href=\"https://tnchub.com/category/puzzle/\">other free puzzle games</a> that also run without a download.</p>\n",
+   "topic": "blockblast",
+   "link_plan": "tnchub block blaster + puzzle",
+   "approved": false
   }
  ]
 }
