@@ -3,7 +3,7 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "342",
+        "submitted": "35",
         "type": "web"
       }
     ],
@@ -13,6 +13,74 @@
     "lastDownloaded": "2026-12-12T22:49:18.677Z",
     "lastSubmitted": "2026-12-07T07:22:55.151Z",
     "path": "https://mathlogicgames.com/sitemap-index.xml",
+    "warnings": "0"
+  },
+  {
+    "contents": [
+      {
+        "indexed": "0",
+        "submitted": "5",
+        "type": "web"
+      }
+    ],
+    "errors": "0",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "lastDownloaded": "2026-12-14T03:58:21.202Z",
+    "lastSubmitted": "2026-12-14T03:58:20.061Z",
+    "path": "https://mathlogicgames.com/sitemaps/focus.xml",
+    "type": "sitemap",
+    "warnings": "0"
+  },
+  {
+    "contents": [
+      {
+        "indexed": "0",
+        "submitted": "8",
+        "type": "web"
+      }
+    ],
+    "errors": "0",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "lastDownloaded": "2026-12-14T03:58:34.396Z",
+    "lastSubmitted": "2026-12-14T03:58:32.797Z",
+    "path": "https://mathlogicgames.com/sitemaps/games-math-logic.xml",
+    "type": "sitemap",
+    "warnings": "0"
+  },
+  {
+    "contents": [
+      {
+        "indexed": "0",
+        "submitted": "12",
+        "type": "web"
+      }
+    ],
+    "errors": "0",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "lastDownloaded": "2026-12-14T03:58:43.433Z",
+    "lastSubmitted": "2026-12-14T03:58:41.524Z",
+    "path": "https://mathlogicgames.com/sitemaps/games-puzzles.xml",
+    "type": "sitemap",
+    "warnings": "0"
+  },
+  {
+    "contents": [
+      {
+        "indexed": "0",
+        "submitted": "7",
+        "type": "web"
+      }
+    ],
+    "errors": "0",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "lastDownloaded": "2026-12-14T03:59:02.787Z",
+    "lastSubmitted": "2026-12-14T03:59:02.204Z",
+    "path": "https://mathlogicgames.com/sitemaps/pages.xml",
+    "type": "sitemap",
     "warnings": "0"
   },
   {
@@ -36,14 +104,14 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "8",
+        "submitted": "5",
         "type": "web"
       }
     ],
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:45.599Z",
+    "lastDownloaded": "2026-12-14T03:58:21.202Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/focus.xml",
     "type": "sitemap",
@@ -53,14 +121,14 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "67",
+        "submitted": "8",
         "type": "web"
       }
     ],
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:50.117Z",
+    "lastDownloaded": "2026-12-14T03:58:34.396Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/games-math-logic.xml",
     "type": "sitemap",
@@ -70,14 +138,14 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "247",
+        "submitted": "12",
         "type": "web"
       }
     ],
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:53.433Z",
+    "lastDownloaded": "2026-12-14T03:58:43.433Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/games-puzzles.xml",
     "type": "sitemap",
@@ -87,14 +155,14 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "17",
+        "submitted": "7",
         "type": "web"
       }
     ],
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-01T03:47:57.668Z",
+    "lastDownloaded": "2026-12-14T03:59:02.787Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/pages.xml",
     "type": "sitemap",
