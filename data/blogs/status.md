@@ -1,4 +1,4 @@
-# Blog posts, checked 2026-12-07
+# Blog posts, checked 2026-12-14
 
 | Blog | Title | Published | Links to us | Left to fix | URL |
 |---|---|---|---|---|---|
@@ -13,6 +13,12 @@
 | Block Puzzle Notes | Seven Habits That Keep an 8×8 Block Puzzle Going Longer | 2026-12-03 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html |
 | Block Puzzle Notes | Block Blast Free: How to Play a Free Block Puzzle Without Downloads | 2026-12-05 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-free-how-to-play-free-block.html |
 | Block Puzzle Notes | Why a Block Puzzle With No Rotation Is Harder, and Better | 2026-12-06 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/why-block-puzzle-with-no-rotation-is.html |
+| Block Puzzle Notes | How to Pick a Free Browser Puzzle for a Five-Minute Break | 2026-12-07 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/how-to-pick-free-browser-puzzle-for.html |
+| Block Puzzle Notes | What an 8×8 Block Puzzle Teaches Kids: Questions to Ask While They Play | 2026-12-07 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/what-88-block-puzzle-teaches-kids.html |
+| Block Puzzle Notes | A Block Puzzle Glossary: Grid, Line, Hole and Other Terms | 2026-12-09 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/a-block-puzzle-glossary-grid-line-hole.html |
+| Block Puzzle Notes | Block Blast and Tetris: Two Block Puzzles That Ask Different Questions | 2026-12-09 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-and-tetris-two-block.html |
+| Block Puzzle Notes | Block Blast on a Nearly Full Board: How to Check If You Are Really Stuck | 2026-12-10 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html |
+| Block Puzzle Notes | Block Blast by the Numbers: How Many Places Each Block Fits on an 8×8 Grid | 2026-12-13 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-by-numbers-how-many-places.html |
 | Puzzle Break | How to Play 2048 in Short Sessions | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/how-to-play-2048-in-short-sessions.html |
 | Puzzle Break | Is 2048 Good for Your Brain? An Honest Look | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/11/is-2048-good-for-your-brain-honest-look.html |
 | Puzzle Break | Why a Five-Minute Number Puzzle Makes a Good Break | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/why-five-minute-number-puzzle-makes.html |
