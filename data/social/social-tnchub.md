@@ -88,6 +88,11 @@ Bảng gợi ý: **Block Puzzle Tips**.
    Mô tả: `Check the whole tray first, keep the empty space in one piece, finish nearly full lines, look for the double clear, treat edges with care, compare every shape with every gap and slow down as the board fills. #blockpuzzle #blockblast #puzzletips #braingames`
    Link: https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html?utm_source=pinterest&utm_medium=social
 
+9. `pin-edges-first.png` (thêm 15/12, trỏ vào bài blog B11)
+   Tiêu đề: `Why You Should Fill the Edges First in an 8x8 Block Puzzle`
+   Mô tả: `A 3x3 block fits in 36 places on an empty 8x8 grid. A filled corner square removes 1 of them; a square in the middle removes 9. That is why block puzzle players build from the edges and keep the centre open. #blockpuzzle #blockblast #puzzletips #mathgames`
+   Link: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-by-numbers-how-many-places.html?utm_source=pinterest&utm_medium=social
+
 ## 6. Bluesky: 7 bài (dưới 300 ký tự, dán nguyên văn)
 
 - **Bài 1, 2/12, kèm ảnh block-blaster-how-it-works.png:**
@@ -129,6 +134,11 @@ Block puzzle board almost full? The round only ends when no block in the tray fi
 - **Bài 9, 12/12 (khớp B3), kèm ảnh pin-seven-habits.png hoặc không ảnh:**
 ```
 Seven habits for a longer game on an 8x8 block puzzle, starting with the simplest: look at every block in the tray before you place any of them. All seven: https://blockpuzzlenotes.blogspot.com/2026/12/seven-habits-that-keep-88-block-puzzle.html #blockpuzzle
+```
+
+- **Bài 10, 15/12 (khớp B12), kèm ảnh block-blaster-faq.png:**
+```
+Is it free? Can blocks rotate? When is it game over? Ten quick answers about Block Blaster, a free 8x8 block puzzle in the Block Blast style: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-style-puzzle-questions.html #blockpuzzle
 ```
 
 ## 6b. X: cách đăng
@@ -210,6 +220,23 @@ In games that allow rotation, the rotate button works a bit like an undo for bad
 3. Small holes cost more. With rotation, an awkward one- or two-square gap can sometimes be filled by turning a piece. Without it, that gap may stay empty for the rest of the game.
 
 So the puzzle becomes more about planning than reacting. Block Blaster on TNCHub, which I help run, is one example: its blocks arrive in a fixed shape on an 8x8 grid. I wrote a longer explanation here: https://blockpuzzlenotes.blogspot.com/2026/12/why-block-puzzle-with-no-rotation-is.html?utm_source=quora&utm_medium=social
+```
+
+**Câu 6 (15/12). "Where should you place blocks in Block Blast?" (hoặc "What is the best strategy for 8x8 block puzzles?"). Nếu không có câu hỏi phù hợp, đăng thành Post với tiêu đề `Why block puzzle players fill the edges first: the numbers`.**
+```
+Start along the edges and in the corners, and keep the middle open for as long as you can. There is a simple count behind that advice.
+
+On an empty 8x8 grid, a 3x3 block fits in 6 x 6 = 36 different places. Now fill a single square:
+
+- A corner square is part of only 1 of those 36 places, so filling it costs almost nothing.
+- A square on the edge is part of 2 or 3.
+- A square in the central 4x4 area is part of 9, a quarter of all the places a 3x3 block could go.
+
+The same pattern holds for long bars and 2x2 squares: the closer a filled square is to the middle, the more future placements it blocks.
+
+Two other habits follow from the same idea: finish lines that are almost full (a cleared line gives back 8 squares, a row and a column together give back 15), and avoid leaving single boxed-in squares, which only a one-square block can fill.
+
+I help run TNCHub and wrote out the full counts, with a diagram, here: https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-by-numbers-how-many-places.html?utm_source=quora&utm_medium=social
 ```
 
 ## 8. Flipboard: chi tiết

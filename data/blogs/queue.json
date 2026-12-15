@@ -76,7 +76,8 @@
   "block-puzzle-glossary.png": "Eight-by-eight grid labelled with a row, a column, a tray block and a hole",
   "nearly-full-board-check.png": "Nearly full 8x8 grid with tray blocks checked against the open gaps",
   "block-places-heatmap.png": "8x8 grid showing how many 3x3 block placements cover each square, corners 1, centre 9",
-  "block-blaster-faq.png": "Six answer cards about Block Blaster: free, no rotation, 64 squares, clears and game over"
+  "block-blaster-faq.png": "Six answer cards about Block Blaster: free, no rotation, 64 squares, clears and game over",
+  "beginner-mistakes.png": "Seven beginner mistakes in 8x8 block puzzles listed beside the fix for each one"
  },
  "posts": [
   {
@@ -1178,6 +1179,21 @@
    "topic": "blockblast",
    "link_plan": "tnchub block blaster + puzzle",
    "approved": true
+  },
+  {
+   "id": "B13",
+   "blog": "https://blockpuzzlenotes.blogspot.com/",
+   "date": "2026-12-16",
+   "title": "Seven Beginner Mistakes in Block Blast Style Puzzles, and How to Fix Each One",
+   "labels": [
+    "block blast",
+    "block puzzle",
+    "tips"
+   ],
+   "content": "<p>Most short games of an 8×8 block puzzle end for one of a few reasons, and they are the same reasons again and again. This post lists seven common beginner mistakes, explains why each one costs room on the board, and gives a simple fix for each. The rules referred to are those of <a href=\"https://tnchub.com/games/block-blaster/\">Block Blaster</a>, a free browser puzzle in the Block Blast style: an 8×8 grid, blocks dragged from a tray, no rotation, and full rows and columns that clear.</p>\n\n<h2>1. Placing the first block that fits</h2>\n<p><strong>Why it hurts.</strong> The first spot you see is often in the middle of the board, and a block there splits the open space in two.</p>\n<p><strong>Fix.</strong> Before placing anything, find two or three possible spots for the block and pick the one that leaves the largest open area in one piece.</p>\n\n<h2>2. Looking at one block at a time</h2>\n<p><strong>Why it hurts.</strong> A placement that suits the current block can leave no room for the next one already waiting in the tray.</p>\n<p><strong>Fix.</strong> Read the whole tray first. Place the hardest shape while you still have a choice of spots, and keep the easy shapes for later.</p>\n\n<!-- HÌNH: beginner-mistakes.png -->\n\n<h2>3. Forgetting that blocks cannot rotate</h2>\n<p><strong>Why it hurts.</strong> Players used to games with a rotate button leave gaps that would fit a block turned sideways. In Block Blaster a block keeps the orientation it arrives in, so a vertical gap of three squares does nothing for a flat bar of three.</p>\n<p><strong>Fix.</strong> Describe each block to yourself in squares, width first and then height, and compare that with the gap before you drag.</p>\n\n<h2>4. Leaving single-square holes</h2>\n<p><strong>Why it hurts.</strong> A square boxed in on all four sides can only be filled by a one-square block. With no rotation, there is no way to turn a bigger piece to cover it.</p>\n<p><strong>Fix.</strong> Before you let go of a block, look at the squares it will leave next to it. If a placement creates an isolated square, look for another spot.</p>\n\n<h2>5. Building in the middle first</h2>\n<p><strong>Why it hurts.</strong> Squares near the centre are part of more possible placements than squares on the edge. For a 3×3 block, a corner square is used by 1 of its 36 possible positions, while a square in the central 4×4 area is used by 9.</p>\n<p><strong>Fix.</strong> Fill along the edges and into the corners first, and keep the middle open while large blocks can still arrive.</p>\n\n<h2>6. Starting new lines instead of finishing old ones</h2>\n<p><strong>Why it hurts.</strong> Squares only come back when a whole row or column is full. A board with many half-filled lines has little open space and nothing close to clearing.</p>\n<p><strong>Fix.</strong> Prefer placements that complete or nearly complete a line. Each cleared line returns 8 squares, and a row and a column cleared together return 15, since they share one square.</p>\n\n<h2>7. Giving up too early</h2>\n<p><strong>Why it hurts.</strong> A crowded grid looks like the end, but the game page is clear on the rule: the round ends only when none of the current blocks can be placed anywhere.</p>\n<p><strong>Fix.</strong> When the board looks full, check each block against each open pocket, including the edges and corners, before you stop.</p>\n\n<h2>The seven fixes in one place</h2>\n<table>\n<thead><tr><th>Mistake</th><th>Fix</th></tr></thead>\n<tbody>\n<tr><td>First spot that fits</td><td>Compare two or three spots</td></tr>\n<tr><td>One block at a time</td><td>Read the whole tray first</td></tr>\n<tr><td>Forgetting no rotation</td><td>Match width and height exactly</td></tr>\n<tr><td>Single-square holes</td><td>Check the squares a block leaves behind</td></tr>\n<tr><td>Middle first</td><td>Edges and corners first</td></tr>\n<tr><td>Too many half lines</td><td>Finish nearly full lines</td></tr>\n<tr><td>Giving up early</td><td>Test every block against every gap</td></tr>\n</tbody>\n</table>\n\n<h2>Practise the fixes</h2>\n<p>Pick one mistake to watch for in your next few rounds rather than all seven at once. Habits stick better one at a time, and it is easier to see whether a single change makes your games last longer. The <a href=\"https://tnchub.com/games/block-blaster/\">no-download block puzzle on TNCHub</a> runs in any browser tab and needs no account, so you can start a new round whenever you want to try the next fix.</p>\n",
+   "topic": "blockblast",
+   "link_plan": "tnchub block blaster",
+   "approved": false
   }
  ]
 }
