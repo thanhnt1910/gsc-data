@@ -78,3 +78,7 @@ date,eventName,eventCount
 2026-12-13,game_start,2
 2026-12-13,game_play_300s,1
 2026-12-13,game_play_60s,1
+2026-12-14,first_visit,4
+2026-12-14,page_view,4
+2026-12-14,session_start,4
+2026-12-14,scroll,1
