@@ -1,0 +1,40 @@
+name: Keyword volume from Google Ads (read-only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      keywords:
+        description: 'Keywords, separated by commas'
+        default: 'minesweeper, 2048'
+      geo:
+        description: 'all, us, gb, ca, au, in or vn'
+        default: 'all'
+      lang:
+        description: 'en or vi'
+        default: 'en'
+
+permissions:
+  contents: read
+
+jobs:
+  volume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Query
+        env:
+          GOOGLE_ADS_DEVELOPER_TOKEN: ${{ secrets.GOOGLE_ADS_DEVELOPER_TOKEN }}
+          GOOGLE_ADS_CLIENT_ID: ${{ secrets.GOOGLE_ADS_CLIENT_ID }}
+          GOOGLE_ADS_CLIENT_SECRET: ${{ secrets.GOOGLE_ADS_CLIENT_SECRET }}
+          GOOGLE_ADS_REFRESH_TOKEN: ${{ secrets.GOOGLE_ADS_REFRESH_TOKEN }}
+          GOOGLE_ADS_LOGIN_CUSTOMER_ID: ${{ secrets.GOOGLE_ADS_LOGIN_CUSTOMER_ID }}
+          GOOGLE_ADS_CUSTOMER_ID: ${{ secrets.GOOGLE_ADS_CUSTOMER_ID }}
+          KEYWORDS: ${{ inputs.keywords }}
+          GEO: ${{ inputs.geo }}
+          LANG: ${{ inputs.lang }}
+        run: python scripts/ads_keyword_volume.py | tee -a "$GITHUB_STEP_SUMMARY"
