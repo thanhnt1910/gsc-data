@@ -36,5 +36,5 @@ jobs:
           GOOGLE_ADS_CUSTOMER_ID: ${{ secrets.GOOGLE_ADS_CUSTOMER_ID }}
           KEYWORDS: ${{ inputs.keywords }}
           GEO: ${{ inputs.geo }}
-          LANG: ${{ inputs.lang }}
+          KW_LANG: ${{ inputs.lang }}
         run: python scripts/ads_keyword_volume.py | tee -a "$GITHUB_STEP_SUMMARY"

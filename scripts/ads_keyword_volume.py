@@ -13,7 +13,7 @@ Secrets (GitHub Actions, never in the repo):
   GOOGLE_ADS_LOGIN_CUSTOMER_ID manager account id, digits only
   GOOGLE_ADS_CUSTOMER_ID       client account id, digits only
 Inputs (env): KEYWORDS (newline or comma separated), GEO (all, us, vn, gb...),
-  LANG (en, vi).
+  KW_LANG (en, vi).
 Prints a markdown table; writes data/keywords/ads-volume-latest.csv.
 """
 import csv, os, re, sys, datetime as dt
@@ -49,7 +49,7 @@ def main():
     if len(kws) > 1000:
         sys.exit('At most 1000 keywords per run.')
     geo = GEO.get(os.environ.get('GEO', 'all').lower().strip(), None)
-    lang = LANG.get(os.environ.get('LANG', 'en').lower().strip()[:2], 1000)
+    lang = LANG.get(os.environ.get('KW_LANG', 'en').lower().strip()[:2], 1000)
     cid = re.sub(r'\D', '', env('GOOGLE_ADS_CUSTOMER_ID'))
     login = re.sub(r'\D', '', env('GOOGLE_ADS_LOGIN_CUSTOMER_ID'))
     headers = {'Authorization': f'Bearer {access_token()}',
