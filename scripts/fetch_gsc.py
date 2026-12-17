@@ -18,7 +18,9 @@ Only finalized data is requested, so the newest 2-3 days appear a few days
 later. Dates are Search Console's own (Pacific Time).
 
 Optional: GSC_SITE picks the property (e.g. "sc-domain:example.com");
-without it the first property whose URL contains SITE_HINT is used.
+without it the first property whose URL contains SITE_HINT (GSC_SITE_HINT,
+default mathlogicgames.com) is used. GSC_DATA_DIR changes the output folder
+(default data/), so another site can be stored next to the main one.
 """
 
 import csv
@@ -32,8 +34,10 @@ from urllib.parse import quote
 
 API = 'https://searchconsole.googleapis.com/webmasters/v3'
 SCOPES = ['https://www.googleapis.com/auth/webmasters.readonly']
-SITE_HINT = 'mathlogicgames.com'
-DATA = Path(__file__).resolve().parent.parent / 'data'
+SITE_HINT = os.environ.get('GSC_SITE_HINT', '').strip() or 'mathlogicgames.com'
+# GSC_DATA_DIR lets a second site (e.g. idlecookie.com) keep its files apart
+# from data/. Relative paths are taken from the repository root.
+DATA = Path(__file__).resolve().parent.parent / (os.environ.get('GSC_DATA_DIR', '').strip() or 'data')
 ROW_LIMIT = 25000
 HISTORY_DAYS = 486  # ~16 months, the most Search Console returns
 METRICS = ['clicks', 'impressions', 'ctr', 'position']

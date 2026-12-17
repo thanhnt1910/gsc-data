@@ -66,3 +66,14 @@ up to less than the page and totals tables.
 
 Actions → *Fetch Search Console data* → *Run workflow*. Tick **backfill**
 to re-download the full history.
+
+## Second site: idlecookie.com
+
+`.github/workflows/fetch-idlecookie.yml` runs the same `scripts/fetch_gsc.py`
+daily at 03:37 UTC with `GSC_SITE_HINT=idlecookie.com` and
+`GSC_DATA_DIR=data-idlecookie`, so idlecookie.com files live in
+`data-idlecookie/` (same layout as `data/`: `totals.csv`, `pages/`,
+`queries/`, `countries/`, `devices/`, `sitemaps.json`). Before the first run,
+add the service account's `client_email` as a user (Restricted) on the
+idlecookie.com Search Console property. The repository variable
+`IDLECOOKIE_GSC_SITE` can name the exact property.

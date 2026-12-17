@@ -1,0 +1,67 @@
+name: Fetch Search Console data (idlecookie.com)
+
+# Same script as fetch.yml, pointed at idlecookie.com and writing to
+# data-idlecookie/ so it never mixes with the mathlogicgames.com files.
+# Needs: the service account in GSC_SERVICE_ACCOUNT_JSON added as a user
+# (Restricted is enough) on the idlecookie.com Search Console property.
+# Optional repository variable IDLECOOKIE_GSC_SITE picks the exact property
+# (e.g. "sc-domain:idlecookie.com" or "https://idlecookie.com/"); without it
+# the first visible property containing idlecookie.com is used.
+
+on:
+  schedule:
+    - cron: '37 3 * * *' # daily, 03:37 UTC (20 min after fetch.yml)
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Re-download the full 16 months'
+        type: boolean
+        default: false
+      days:
+        description: 'Days to re-download on a normal run'
+        default: '10'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-gsc-idlecookie
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch data
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ vars.IDLECOOKIE_GSC_SITE }}
+          GSC_SITE_HINT: idlecookie.com
+          GSC_DATA_DIR: data-idlecookie
+          BACKFILL: ${{ inputs.backfill }}
+          DAYS: ${{ inputs.days }}
+        run: python scripts/fetch_gsc.py
+
+      - name: Commit changes
+        run: |
+          git add data-idlecookie
+          if git diff --cached --quiet; then
+            echo "No new data."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Search Console data (idlecookie.com), run $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
