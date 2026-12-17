@@ -29,4 +29,5 @@ jobs:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           SITES: ${{ inputs.sites }}
           SAMPLE: ${{ inputs.sample }}
+          ALL_ROWS: '1'
         run: python scripts/inspect_sitemap_field.py | tee -a "$GITHUB_STEP_SUMMARY"

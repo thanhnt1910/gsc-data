@@ -57,8 +57,17 @@ def main():
         for k, v in sorted(by.items()):
             print(f'  {k[0]:45} {k[1]:15} {v}')
         print('  sitemaps named:', dict(names))
-        for u, s in res[:5]:
-            print('  ', u, '|', s.get('coverageState'), '| sitemap=', s.get('sitemap'), '| referring=', len(s.get('referringUrls', [])), '| lastCrawl=', s.get('lastCrawlTime'))
+        rows = res if os.environ.get('ALL_ROWS') else res[:5]
+        if os.environ.get('ALL_ROWS'):
+            print('\n| URL | Trang thai | Lan doc gan nhat | Canonical Google khac? |')
+            print('|---|---|---|---|')
+            for u, s in sorted(rows, key=lambda r: r[1].get('lastCrawlTime') or ''):
+                gc = s.get('googleCanonical')
+                diff = 'co: ' + gc if gc and gc != s.get('userCanonical') else ''
+                print(f"| {u} | {s.get('coverageState', s.get('error'))} | {s.get('lastCrawlTime')} | {diff} |")
+        else:
+            for u, s in rows:
+                print('  ', u, '|', s.get('coverageState'), '| sitemap=', s.get('sitemap'), '| referring=', len(s.get('referringUrls', [])), '| lastCrawl=', s.get('lastCrawlTime'))
 
 
 if __name__ == '__main__':
