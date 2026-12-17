@@ -20,9 +20,12 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
+import os
+
 from fetch_gsc import DATA, ApiError, call, make_session, pick_site
 
-SITEMAP = 'https://mathlogicgames.com/sitemap-index.xml'
+# GSC_SITEMAP lets a second site (e.g. idlecookie.com) use its own sitemap.
+SITEMAP = os.environ.get('GSC_SITEMAP', '').strip() or 'https://mathlogicgames.com/sitemap-index.xml'
 INSPECT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect'
 NS = {'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 DAILY_QUOTA = 2000
@@ -48,6 +51,8 @@ def page_type(url: str) -> str:
     first = path.split('/', 1)[0]
     if not first:
         return 'home'
+    if first.startswith('cookie-clicker-'):
+        return 'guide'
     return {'games': 'game', 'blog': 'blog', 'category': 'category'}.get(first, 'other')
 
 

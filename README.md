@@ -73,7 +73,9 @@ to re-download the full history.
 daily at 03:37 UTC with `GSC_SITE_HINT=idlecookie.com` and
 `GSC_DATA_DIR=data-idlecookie`, so idlecookie.com files live in
 `data-idlecookie/` (same layout as `data/`: `totals.csv`, `pages/`,
-`queries/`, `countries/`, `devices/`, `sitemaps.json`). Before the first run,
+`queries/`, `countries/`, `devices/`, `sitemaps.json`, and on Mondays or
+manual runs with **inspect** ticked, `index/status.csv` and
+`index/summary.csv` from the URL Inspection API). Before the first run,
 add the service account's `client_email` as a user (Restricted) on the
 idlecookie.com Search Console property. The repository variable
 `IDLECOOKIE_GSC_SITE` can name the exact property.
