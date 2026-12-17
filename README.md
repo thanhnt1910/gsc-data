@@ -79,3 +79,9 @@ manual runs with **inspect** ticked, `index/status.csv` and
 add the service account's `client_email` as a user (Restricted) on the
 idlecookie.com Search Console property. The repository variable
 `IDLECOOKIE_GSC_SITE` can name the exact property.
+
+`fetch-idlecookie.yml` also downloads the idlecookie.com GA4 property
+(`properties/568849589`, service account needs Viewer access) into
+`data-idlecookie/ga4/`, same layout as `data/ga4/` (daily totals with
+`userEngagementDuration`, per page, landing pages, channels, events,
+`game_*` events per page).

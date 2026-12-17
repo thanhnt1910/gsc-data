@@ -1,0 +1,29 @@
+date,sessionDefaultChannelGroup,sessionSource,sessions,engagedSessions,activeUsers
+2026-12-09,Direct,(direct),3,1,3
+2026-12-10,Direct,(direct),4,1,4
+2026-12-10,Organic Search,cn.bing.com,1,1,1
+2026-12-10,Organic Search,google,1,1,1
+2026-12-11,Direct,(direct),5,0,5
+2026-12-11,Organic Search,google,1,1,1
+2026-12-12,Direct,(direct),7,5,5
+2026-12-12,Organic Search,bing,2,2,2
+2026-12-12,Organic Search,google,1,1,1
+2026-12-13,Direct,(direct),8,3,7
+2026-12-13,Organic Search,bing,7,2,7
+2026-12-13,Organic Search,google,1,1,1
+2026-12-14,Organic Search,bing,9,3,9
+2026-12-14,Direct,(direct),4,2,4
+2026-12-14,Organic Search,google,2,2,2
+2026-12-15,Organic Search,bing,23,7,23
+2026-12-15,Direct,(direct),11,8,11
+2026-12-15,Organic Search,duckduckgo,3,2,3
+2026-12-15,Organic Search,google,2,1,2
+2026-12-15,Organic Search,au.search.yahoo.com,1,1,1
+2026-12-15,Organic Search,yahoo,1,0,1
+2026-12-16,Organic Search,bing,15,8,15
+2026-12-16,Direct,(direct),5,1,5
+2026-12-16,Organic Search,yahoo,2,0,2
+2026-12-16,Unassigned,(not set),2,0,2
+2026-12-16,Organic Search,cn.bing.com,1,0,1
+2026-12-16,Organic Search,duckduckgo,1,0,1
+2026-12-16,Organic Search,google,1,0,1
