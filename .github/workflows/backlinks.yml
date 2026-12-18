@@ -9,6 +9,9 @@ on:
       targets:
         description: 'Comma-separated domains (empty = default list in the script)'
         required: false
+      ours:
+        description: 'Our domain for the gap report (empty = mathlogicgames.com)'
+        required: false
 
 permissions:
   contents: write
@@ -30,6 +33,7 @@ jobs:
         env:
           RELEASE: ${{ inputs.release }}
           TARGETS: ${{ inputs.targets }}
+          OURS: ${{ inputs.ours }}
         run: python scripts/cc_backlinks.py
       - name: Commit results
         run: |
