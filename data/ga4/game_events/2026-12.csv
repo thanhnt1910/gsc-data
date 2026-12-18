@@ -47,3 +47,6 @@ date,eventName,pagePath,eventCount
 2026-12-16,game_start,/games/multiplication-simulator/,1
 2026-12-16,game_start,/games/planet-explorer-multiplication/,1
 2026-12-16,game_start,/games/tangram-grid/,1
+2026-12-17,game_start,/games/mate-in-chess/,2
+2026-12-17,game_play_60s,/games/mate-in-chess/,1
+2026-12-17,game_start,/games/2048-block-fusion/,1
