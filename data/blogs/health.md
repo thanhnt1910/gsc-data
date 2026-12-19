@@ -1,23 +1,23 @@
-# Blog health, checked 2026-12-18
+# Blog health, checked 2026-12-19
 
 | Blog | Verdict | Live posts | Due, not live | Home | Robots | Issues |
 |---|---|---|---|---|---|---|
-| 2048 Strategy Notes | WARN | 6 | 1 | ok | ok | 1 post(s) due by 2026-12-18 not live: S2 |
-| Powers of Two Club | WARN | 5 | 1 | unknown | missing | 1 post(s) due by 2026-12-18 not live: N4 | home page unknown: HTTP 429 (rate limit or server error, not proof it is down) |
-| Puzzle Break | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-18 not live: N6, S1 |
-| Homeschool Math Games Corner | WARN | 14 | 3 | ok | ok | 3 post(s) due by 2026-12-18 not live: N8, G7, S4 |
-| Number Merge Puzzles | WARN | 5 | 2 | ok | missing | 2 post(s) due by 2026-12-18 not live: N10, S3 |
-| Times Tables Corner | WARN | 6 | 4 | ok | ok | 4 post(s) due by 2026-12-18 not live: T2, T3, T4, T7 |
-| Math Facts Practice | WARN | 8 | 2 | ok | missing | 2 post(s) due by 2026-12-18 not live: G6, G9 |
-| Primary Maths Games | WARN | 8 | 3 | ok | ok | 3 post(s) due by 2026-12-18 not live: G8, G10, S5 |
-| Block Puzzle Notes | WARN | 12 | 1 | ok | ok | 1 post(s) due by 2026-12-18 not live: B13 | 12 live post(s) no longer link to mathlogicgames.com |
+| 2048 Strategy Notes | WARN | 6 | 1 | ok | ok | 1 post(s) due by 2026-12-19 not live: S2 |
+| Powers of Two Club | WARN | 5 | 1 | unknown | missing | 1 post(s) due by 2026-12-19 not live: N4 | home page unknown: HTTP 429 (rate limit or server error, not proof it is down) |
+| Puzzle Break | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-19 not live: N6, S1 |
+| Homeschool Math Games Corner | WARN | 14 | 3 | ok | ok | 3 post(s) due by 2026-12-19 not live: N8, G7, S4 |
+| Number Merge Puzzles | WARN | 5 | 2 | ok | ok | 2 post(s) due by 2026-12-19 not live: N10, S3 |
+| Times Tables Corner | WARN | 6 | 4 | ok | missing | 4 post(s) due by 2026-12-19 not live: T2, T3, T4, T7 |
+| Math Facts Practice | WARN | 8 | 2 | ok | missing | 2 post(s) due by 2026-12-19 not live: G6, G9 |
+| Primary Maths Games | WARN | 8 | 3 | ok | missing | 3 post(s) due by 2026-12-19 not live: G8, G10, S5 |
+| Block Puzzle Notes | WARN | 12 | 1 | ok | ok | 1 post(s) due by 2026-12-19 not live: B13 | 12 live post(s) no longer link to mathlogicgames.com |
 
 ## Posts to look at
 
 | Title | Public page | Link to us | URL |
 |---|---|---|---|
-| A 7-Day Plan to Reach 2048 for the First Time | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://2048strategynotes.blogspot.com/2026/12/a-7-day-plan-to-reach-2048-for-first.html |
-| Is 2048 Luck or Skill? What the Game Really Rewards | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://fiveminutepuzzlebreak.blogspot.com/2026/12/is-2048-luck-or-skill-what-game-really.html |
+| Emergency Moves in 2048: When the Board Is Almost Full | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://2048strategynotes.blogspot.com/2026/12/emergency-moves-in-2048-when-board-is.html |
+| Planning a Week Around One Free Math Game | unknown HTTP 429 (rate limit or server error, not proof it is down) | dofollow | https://homeschoolmathgamescorner.blogspot.com/2026/12/planning-week-around-one-free-math-game.html |
 | Block Blast Style Puzzle Questions Answered: Rules, Rotation and Game Over | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-style-puzzle-questions.html |
 | Block Blast by the Numbers: How Many Places Each Block Fits on an 8×8 Grid | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-by-numbers-how-many-places.html |
 | Block Blast on a Nearly Full Board: How to Check If You Are Really Stuck | ok  | none | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html |
