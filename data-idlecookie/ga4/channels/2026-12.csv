@@ -27,7 +27,10 @@ date,sessionDefaultChannelGroup,sessionSource,sessions,engagedSessions,activeUse
 2026-12-16,Organic Search,duckduckgo,1,0,1
 2026-12-16,Organic Search,google,1,1,1
 2026-12-17,Direct,(direct),24,11,24
-2026-12-17,Organic Search,bing,16,7,16
-2026-12-17,Organic Search,google,3,0,2
-2026-12-17,Unassigned,(not set),3,0,3
+2026-12-17,Organic Search,bing,17,8,17
+2026-12-17,Organic Search,google,3,1,2
 2026-12-17,Organic Search,duckduckgo,2,2,2
+2026-12-17,Unassigned,(not set),2,0,2
+2026-12-18,Organic Search,bing,28,7,26
+2026-12-18,Direct,(direct),6,2,6
+2026-12-18,Unassigned,(not set),1,0,1
