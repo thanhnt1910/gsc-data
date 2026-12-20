@@ -16,5 +16,7 @@ date,eventName,pagePath,eventCount
 2026-12-16,game_fullscreen,/,5
 2026-12-17,game_start,/,19
 2026-12-17,game_fullscreen,/,7
-2026-12-18,game_fullscreen,/,13
-2026-12-18,game_start,/,12
+2026-12-18,game_start,/,15
+2026-12-18,game_fullscreen,/,14
+2026-12-19,game_fullscreen,/,11
+2026-12-19,game_start,/,6
