@@ -35,4 +35,5 @@ jobs:
           BLOG_ID: ${{ inputs.blog_id }}
           BLOG_URLS: ${{ inputs.blog_urls }}
           LIST_POSTS: ${{ inputs.list_posts }}
-        run: cd scripts && python blog_info.py | tee -a "$GITHUB_STEP_SUMMARY"
+          BLOG_URL: ${{ inputs.blog_urls }}
+        run: cd scripts && python blog_scheduled_list.py | tee -a "$GITHUB_STEP_SUMMARY"
