@@ -1,4 +1,4 @@
-# Blog posts, checked 2026-12-14
+# Blog posts, checked 2026-12-21
 
 | Blog | Title | Published | Links to us | Left to fix | URL |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | Block Puzzle Notes | Block Blast and Tetris: Two Block Puzzles That Ask Different Questions | 2026-12-09 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-and-tetris-two-block.html |
 | Block Puzzle Notes | Block Blast on a Nearly Full Board: How to Check If You Are Really Stuck | 2026-12-10 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-on-nearly-full-board-how-to.html |
 | Block Puzzle Notes | Block Blast by the Numbers: How Many Places Each Block Fits on an 8×8 Grid | 2026-12-13 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-by-numbers-how-many-places.html |
+| Block Puzzle Notes | Block Blast Style Puzzle Questions Answered: Rules, Rotation and Game Over | 2026-12-14 | none (0) | - | https://blockpuzzlenotes.blogspot.com/2026/12/block-blast-style-puzzle-questions.html |
 | Puzzle Break | How to Play 2048 in Short Sessions | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/how-to-play-2048-in-short-sessions.html |
 | Puzzle Break | Is 2048 Good for Your Brain? An Honest Look | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/11/is-2048-good-for-your-brain-honest-look.html |
 | Puzzle Break | Why a Five-Minute Number Puzzle Makes a Good Break | 2026-11-29 | dofollow (1) | - | https://fiveminutepuzzlebreak.blogspot.com/2026/12/why-five-minute-number-puzzle-makes.html |
