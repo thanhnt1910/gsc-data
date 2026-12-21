@@ -71,6 +71,17 @@ jobs:
           DAYS: ${{ inputs.days }}
         run: python scripts/fetch_ga4.py
 
+      - name: Fetch Bing Webmaster data
+        # Needs the BING_WEBMASTER_API_KEY secret (Bing Webmaster Tools >
+        # Settings > API access). Without it the script skips Bing. A Bing
+        # problem must not block the Search Console data from being committed.
+        continue-on-error: true
+        env:
+          BING_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          BING_SITE: ${{ vars.IDLECOOKIE_BING_SITE || 'https://idlecookie.com/' }}
+          GSC_DATA_DIR: data-idlecookie
+        run: python scripts/fetch_bing.py
+
       - name: Check index status
         if: inputs.inspect || github.event.schedule == '7 4 * * 1'
         env:
