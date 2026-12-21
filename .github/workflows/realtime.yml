@@ -2,6 +2,10 @@ name: GA4 realtime
 
 on:
   workflow_dispatch:
+    inputs:
+      property:
+        description: 'GA4 property to read (blank = the repository default; e.g. properties/568849589 for idlecookie.com). With a value, nothing is committed.'
+        default: ''
 
 permissions:
   contents: write
@@ -20,12 +24,13 @@ jobs:
       - name: Print realtime and today's activity
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
-          GA4_PROPERTY: ${{ vars.GA4_PROPERTY }}
+          GA4_PROPERTY: ${{ inputs.property || vars.GA4_PROPERTY }}
         run: |
           mkdir -p data/fresh
           python scripts/ga4_realtime.py | tee "data/fresh/ga4-$(date -u +%F).md"
 
       - name: Print fresh Search Console data
+        if: inputs.property == ''
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           GSC_SITE: ${{ vars.GSC_SITE }}
@@ -33,6 +38,7 @@ jobs:
 
       # Keep a copy: the run log itself can't be read back from outside GitHub.
       - name: Commit results
+        if: inputs.property == ''
         run: |
           git add data/fresh
           if git diff --cached --quiet; then
