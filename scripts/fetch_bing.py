@@ -8,6 +8,9 @@ Settings > API access), read from the BING_API_KEY secret. Writes:
   data/bing/crawl.csv      pages crawled, crawl errors and pages in index per day
   data/bing/queries.csv    clicks, impressions and positions per query per period
   data/bing/pages.csv      the same per page
+  data/bing/backlinks.csv  inbound links Bing knows: target page, source page,
+                           anchor text, firstSeen (first run that listed it),
+                           lastSeen (stops advancing once Bing drops the link)
 
 Bing returns roughly the last six months on every call, so each run
 replaces the rows for the dates it gets back and keeps older ones. The
@@ -30,6 +33,7 @@ from fetch_gsc import DATA
 API = 'https://ssl.bing.com/webmaster/api.svc/json'
 DEFAULT_SITE = 'https://mathlogicgames.com/'
 OUT = DATA / 'bing'
+MAX_LINK_PAGES = 20
 
 # File -> (API method, [(API field, CSV column)], key columns besides date).
 TABLES = {
@@ -54,8 +58,8 @@ class BingError(Exception):
     pass
 
 
-def call(method: str, key: str, site: str) -> list[dict]:
-    url = f'{API}/{method}?' + urllib.parse.urlencode({'siteUrl': site, 'apikey': key})
+def call(method: str, key: str, site: str, **params) -> list[dict] | dict:
+    url = f'{API}/{method}?' + urllib.parse.urlencode({'siteUrl': site, 'apikey': key, **params})
     req = urllib.request.Request(url, headers={'Accept': 'application/json'})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -110,6 +114,38 @@ def merge(path, columns: list[str], keys: list[str], new: list[dict]) -> None:
         writer.writerows(rows)
 
 
+def paged(method: str, field: str, key: str, site: str, **params) -> list[dict]:
+    items, page = [], 0
+    while True:
+        d = call(method, key, site, page=page, **params) or {}
+        items += d.get(field) or []
+        page += 1
+        if page >= min(d.get('TotalPages') or 0, MAX_LINK_PAGES):
+            return items
+
+
+def save_backlinks(key: str, site: str) -> None:
+    today = dt.date.today().isoformat()
+    path = OUT / 'backlinks.csv'
+    links = {}
+    if path.exists():
+        with path.open(newline='', encoding='utf-8') as f:
+            links = {(r['target'], r['source'], r['anchor']): r for r in csv.DictReader(f)}
+    seen = 0
+    for target in paged('GetLinkCounts', 'Links', key, site):
+        for d in paged('GetUrlLinks', 'Details', key, site, link=target['Url']):
+            k = (target['Url'], d.get('Url') or '', d.get('AnchorText') or '')
+            first = links.get(k, {}).get('firstSeen', today)
+            links[k] = dict(zip(('target', 'source', 'anchor'), k), firstSeen=first, lastSeen=today)
+            seen += 1
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open('w', newline='', encoding='utf-8') as f:
+        writer = csv.DictWriter(f, fieldnames=['target', 'source', 'anchor', 'firstSeen', 'lastSeen'], lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(links[k] for k in sorted(links))
+    print(f'  backlinks: {seen} links')
+
+
 def main() -> None:
     key = os.environ.get('BING_API_KEY', '').strip()
     if not key:
@@ -122,6 +158,7 @@ def main() -> None:
         merge(OUT / f'{table}.csv', ['date', *(col for _, col in fields)], keys, rows)
         span = f'{min(r["date"] for r in rows)} .. {max(r["date"] for r in rows)}' if rows else 'no data yet'
         print(f'  {table}: {len(rows)} rows ({span})')
+    save_backlinks(key, site)
     print('Done.')
 
 
