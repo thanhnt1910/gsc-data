@@ -1,7 +1,7 @@
 url,type,verdict,coverageState,indexingState,pageFetchState,robotsTxtState,lastCrawlTime,crawledAs,googleCanonical,userCanonical,referringUrls,error
 https://idlecookie.com/,home,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-21T14:58:52Z,MOBILE,https://idlecookie.com/,https://idlecookie.com/,0,
 https://idlecookie.com/about,other,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-16T13:04:58Z,MOBILE,https://idlecookie.com/about,https://idlecookie.com/about,1,
-https://idlecookie.com/contact,other,NEUTRAL,Discovered - currently not indexed,INDEXING_STATE_UNSPECIFIED,PAGE_FETCH_STATE_UNSPECIFIED,ROBOTS_TXT_STATE_UNSPECIFIED,,CRAWLING_USER_AGENT_UNSPECIFIED,,,0,
+https://idlecookie.com/contact,other,NEUTRAL,URL is unknown to Google,INDEXING_STATE_UNSPECIFIED,PAGE_FETCH_STATE_UNSPECIFIED,ROBOTS_TXT_STATE_UNSPECIFIED,,,,,0,
 https://idlecookie.com/cookie-clicker-ascension,guide,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-13T14:50:32Z,MOBILE,https://idlecookie.com/cookie-clicker-ascension,https://idlecookie.com/cookie-clicker-ascension,0,
 https://idlecookie.com/cookie-clicker-beginner-guide,guide,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-09T10:03:49Z,MOBILE,https://idlecookie.com/cookie-clicker-beginner-guide,https://idlecookie.com/cookie-clicker-beginner-guide,0,
 https://idlecookie.com/cookie-clicker-cheats,guide,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-10T09:23:38Z,MOBILE,https://idlecookie.com/cookie-clicker-cheats,https://idlecookie.com/cookie-clicker-cheats,0,
