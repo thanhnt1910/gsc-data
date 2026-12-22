@@ -131,6 +131,14 @@ def save_backlinks(key: str, site: str) -> None:
     if path.exists():
         with path.open(newline='', encoding='utf-8') as f:
             links = {(r['target'], r['source'], r['anchor']): r for r in csv.DictReader(f)}
+    for page in (0, 1):  # DEBUG
+        print('  raw', page, json.dumps(call('GetLinkCounts', key, site, page=page))[:600])
+    for u in (site, site + 'cookie-clicker-christmas'):  # DEBUG
+        for page in (0, 1):
+            try:
+                print('  raw links', u, page, json.dumps(call('GetUrlLinks', key, site, link=u, page=page))[:900])
+            except BingError as e:
+                print('  ', e)
     seen = 0
     for target in paged('GetLinkCounts', 'Links', key, site):
         for d in paged('GetUrlLinks', 'Details', key, site, link=target['Url']):
