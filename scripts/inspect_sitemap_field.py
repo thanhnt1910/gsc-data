@@ -57,8 +57,8 @@ def main():
         for k, v in sorted(by.items()):
             print(f'  {k[0]:45} {k[1]:15} {v}')
         print('  sitemaps named:', dict(names))
-        for u, s in res[:5]:
-            print('  ', u, '|', s.get('coverageState'), '| sitemap=', s.get('sitemap'), '| referring=', len(s.get('referringUrls', [])), '| lastCrawl=', s.get('lastCrawlTime'))
+        for u, s in res:
+            print('ROW', u, '|', s.get('verdict'), '|', s.get('coverageState'), '| lastCrawl=', (s.get('lastCrawlTime') or '')[:10], '| fetch=', s.get('pageFetchState'), '| robots=', s.get('indexingState'))
 
 
 if __name__ == '__main__':
