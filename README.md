@@ -80,6 +80,12 @@ add the service account's `client_email` as a user (Restricted) on the
 idlecookie.com Search Console property. The repository variable
 `IDLECOOKIE_GSC_SITE` can name the exact property.
 
+`scripts/fetch_gsc_ai.py` adds `data-idlecookie/ai/`: clicks and impressions
+from Google's generative AI features (already included in the overall
+figures) per day, page and device, plus `ai/fresh.csv`, the last 10 days
+overall vs AI including unfinished days. The API gives no queries or
+position for this scope.
+
 `fetch-idlecookie.yml` also downloads the idlecookie.com GA4 property
 (`properties/568849589`, service account needs Viewer access) into
 `data-idlecookie/ga4/`, same layout as `data/ga4/` (daily totals with

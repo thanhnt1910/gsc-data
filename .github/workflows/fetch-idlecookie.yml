@@ -58,6 +58,16 @@ jobs:
           DAYS: ${{ inputs.days }}
         run: python scripts/fetch_gsc.py
 
+      - name: Fetch generative AI features data
+        # Recent API addition; a problem here must not block the main data.
+        continue-on-error: true
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ vars.IDLECOOKIE_GSC_SITE }}
+          GSC_SITE_HINT: idlecookie.com
+          GSC_DATA_DIR: data-idlecookie
+        run: python scripts/fetch_gsc_ai.py
+
       - name: Fetch GA4 data
         # A GA4 problem (API not enabled, access removed) must not block the
         # Search Console data from being committed. Property 568849589 is
