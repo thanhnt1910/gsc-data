@@ -1,5 +1,5 @@
 url,type,verdict,coverageState,indexingState,pageFetchState,robotsTxtState,lastCrawlTime,crawledAs,googleCanonical,userCanonical,referringUrls,error
-https://idlecookie.com/,home,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-16T23:04:59Z,MOBILE,https://idlecookie.com/,https://idlecookie.com/,0,
+https://idlecookie.com/,home,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-21T14:58:52Z,MOBILE,https://idlecookie.com/,https://idlecookie.com/,0,
 https://idlecookie.com/about,other,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-16T13:04:58Z,MOBILE,https://idlecookie.com/about,https://idlecookie.com/about,1,
 https://idlecookie.com/contact,other,NEUTRAL,Discovered - currently not indexed,INDEXING_STATE_UNSPECIFIED,PAGE_FETCH_STATE_UNSPECIFIED,ROBOTS_TXT_STATE_UNSPECIFIED,,CRAWLING_USER_AGENT_UNSPECIFIED,,,0,
 https://idlecookie.com/cookie-clicker-ascension,guide,PASS,Submitted and indexed,INDEXING_ALLOWED,SUCCESSFUL,ALLOWED,2026-12-13T14:50:32Z,MOBILE,https://idlecookie.com/cookie-clicker-ascension,https://idlecookie.com/cookie-clicker-ascension,0,
