@@ -8,6 +8,8 @@ property) and writes:
                            (git history keeps earlier snapshots)
   data/index/summary.csv   date, page type, coverage state, count;
                            one block of rows appended per run
+  data/index/changes.csv   one row whenever a URL's coverage state differs
+                           from the previous run (e.g. dropped from the index)
 
 Shares authentication and property selection with fetch_gsc.py.
 """
@@ -97,12 +99,32 @@ def main() -> None:
 
     out = DATA / 'index'
     out.mkdir(parents=True, exist_ok=True)
+    previous = {}
+    if (out / 'status.csv').exists():
+        with (out / 'status.csv').open(newline='', encoding='utf-8') as f:
+            previous = {r['url']: r['coverageState'] for r in csv.DictReader(f)}
     with (out / 'status.csv').open('w', newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS, lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
 
     today = dt.date.today().isoformat()
+    # A failed inspection or a URL seen for the first time is not a change.
+    changes = [
+        {'date': today, 'url': r['url'], 'from': previous[r['url']], 'to': r['coverageState']}
+        for r in rows
+        if previous.get(r['url']) and r.get('coverageState') and previous[r['url']] != r['coverageState']
+    ]
+    log = out / 'changes.csv'
+    is_new = not log.exists()
+    with log.open('a', newline='', encoding='utf-8') as f:
+        writer = csv.DictWriter(f, fieldnames=['date', 'url', 'from', 'to'], lineterminator='\n')
+        if is_new:
+            writer.writeheader()
+        writer.writerows(changes)
+    for c in changes:
+        print(f"  CHANGED {c['url']}: {c['from']} -> {c['to']}")
+
     counts = {}
     for row in rows:
         key = (row['type'], row.get('coverageState') or ('error' if row.get('error') else 'unknown'))

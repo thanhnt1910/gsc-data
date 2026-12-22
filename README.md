@@ -73,9 +73,9 @@ to re-download the full history.
 daily at 03:37 UTC with `GSC_SITE_HINT=idlecookie.com` and
 `GSC_DATA_DIR=data-idlecookie`, so idlecookie.com files live in
 `data-idlecookie/` (same layout as `data/`: `totals.csv`, `pages/`,
-`queries/`, `countries/`, `devices/`, `sitemaps.json`, and on Mondays or
-manual runs with **inspect** ticked, `index/status.csv` and
-`index/summary.csv` from the URL Inspection API). Before the first run,
+`queries/`, `countries/`, `devices/`, `sitemaps.json`, and on every
+run, `index/status.csv`, `index/summary.csv` and `index/changes.csv` (pages
+whose index state changed) from the URL Inspection API). Before the first run,
 add the service account's `client_email` as a user (Restricted) on the
 idlecookie.com Search Console property. The repository variable
 `IDLECOOKIE_GSC_SITE` can name the exact property.
@@ -83,7 +83,8 @@ idlecookie.com Search Console property. The repository variable
 `scripts/fetch_gsc_ai.py` adds `data-idlecookie/ai/`: clicks and impressions
 from Google's generative AI features (already included in the overall
 figures) per day, page and device, plus `ai/fresh.csv`, the last 10 days
-overall vs AI including unfinished days. The API gives no queries or
+overall vs AI including unfinished days. `ai/hourly.csv` (per hour and
+page) and `ai/fresh_queries.csv` cover the same 10 days. The API gives no queries or
 position for this scope.
 
 `fetch-idlecookie.yml` also downloads the idlecookie.com GA4 property
