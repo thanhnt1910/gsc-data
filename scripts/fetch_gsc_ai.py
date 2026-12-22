@@ -13,6 +13,10 @@ Writes, next to the files of fetch_gsc.py (same GSC_* variables):
   ai/devices.csv    per device per day, finalized days only
   ai/fresh.csv      last 10 days, overall vs AI, including unfinished days;
                     rewritten on every run
+  ai/hourly.csv     last 10 days per hour and page, overall vs AI, with the
+                    overall position; rewritten on every run
+  ai/fresh_queries.csv  last 10 days per day, query and page (overall),
+                    including unfinished days; rewritten on every run
 
 Each run re-downloads the last AI_DAYS days (default 35).
 """
@@ -28,11 +32,11 @@ from fetch_gsc import API, DATA, ROW_LIMIT, ApiError, call, make_session, merge,
 TABLES = {'totals': [], 'pages': ['page'], 'devices': ['device']}
 
 
-def fetch(session, site, start, end, dims, scope='GENERATIVE_AI', state='final'):
+def fetch(session, site, start, end, dims, scope='GENERATIVE_AI', state='final', by='date'):
     url = f'{API}/sites/{quote(site, safe="")}/searchAnalytics/query'
     rows, start_row = [], 0
     while True:
-        body = {'startDate': start.isoformat(), 'endDate': end.isoformat(), 'dimensions': ['date', *dims],
+        body = {'startDate': start.isoformat(), 'endDate': end.isoformat(), 'dimensions': [by, *dims],
                 'type': 'web', 'scope': scope, 'dataState': state, 'rowLimit': ROW_LIMIT, 'startRow': start_row}
         batch = call(session, 'POST', url, body).get('rows', [])
         rows.extend(batch)
@@ -44,6 +48,14 @@ def fetch(session, site, start, end, dims, scope='GENERATIVE_AI', state='final')
 def record(row, dims):
     return {'date': row['keys'][0], **dict(zip(dims, row['keys'][1:])),
             'clicks': int(row['clicks']), 'impressions': int(row['impressions'])}
+
+
+def write(path, header, rows):
+    with path.open('w', newline='', encoding='utf-8') as f:
+        w = csv.writer(f, lineterminator='\n')
+        w.writerow(header)
+        w.writerows(rows)
+    print(f'  ai/{path.stem}: {len(rows)} rows')
 
 
 def main():
@@ -72,6 +84,15 @@ def main():
             o, a = overall[d], ai.get(d, zero)
             w.writerow([d, int(o['clicks']), int(o['impressions']), int(a['clicks']), int(a['impressions'])])
     print(f'  ai/fresh: {len(overall)} rows')
+
+    o, a = ({tuple(r['keys']): r for r in fetch(session, site, first, today, ['page'], scope, 'hourly_all', 'hour')}
+            for scope in ('OVERALL', 'GENERATIVE_AI'))
+    write(DATA / 'ai' / 'hourly.csv', ['hour', 'page', 'clicks', 'impressions', 'position', 'aiClicks', 'aiImpressions'],
+          [[*k, int(o[k]['clicks']), int(o[k]['impressions']), f"{o[k]['position']:.1f}",
+            int(a.get(k, zero)['clicks']), int(a.get(k, zero)['impressions'])] for k in sorted(o)])
+    write(DATA / 'ai' / 'fresh_queries.csv', ['date', 'query', 'page', 'clicks', 'impressions', 'position'],
+          [[*r['keys'], int(r['clicks']), int(r['impressions']), f"{r['position']:.1f}"]
+           for r in sorted(fetch(session, site, first, today, ['query', 'page'], 'OVERALL', 'all'), key=lambda r: r['keys'])])
 
 
 if __name__ == '__main__':
