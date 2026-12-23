@@ -16,11 +16,12 @@ def main():
     session = make_session()
     entries = call(session, 'GET', f'{API}/sites').get('siteEntry', [])
     site = sorted((e['siteUrl'] for e in entries if hint in e['siteUrl']), key=lambda u: not u.startswith('sc-domain:'))[0]
-    end = dt.date.today() - dt.timedelta(days=3)
+    fresh = os.environ.get('PHRASE', '') == 'fresh'
+    end = dt.date.today() - dt.timedelta(days=0 if fresh else 3)
     start = end - dt.timedelta(days=days - 1)
     rows, start_row = [], 0
     while True:
-        body = {'startDate': start.isoformat(), 'endDate': end.isoformat(), 'dimensions': ['query', 'page'],
+        body = {'startDate': start.isoformat(), 'endDate': end.isoformat(), 'dimensions': ['date', 'query', 'page'] if fresh else ['query', 'page'], 'dataState': 'all' if fresh else 'final',
                 'rowLimit': 25000, 'startRow': start_row}
         page = call(session, 'POST', f'{API}/sites/{quote(site, safe="")}/searchAnalytics/query', body).get('rows', [])
         rows += page
@@ -29,8 +30,8 @@ def main():
         start_row += 25000
     print(f'## {site} {start}..{end} rows={len(rows)}')
     for r in rows:
-        q, p = r['keys']
-        print(f'CSV|{start}|{end}|{q}|{p}|{int(r["clicks"])}|{int(r["impressions"])}|{r["position"]:.1f}')
+        *day, q, p = r['keys']
+        print(f'CSV|{day[0] if day else start}|{end}|{q}|{p}|{int(r["clicks"])}|{int(r["impressions"])}|{r["position"]:.1f}')
 
 
 if __name__ == '__main__':
