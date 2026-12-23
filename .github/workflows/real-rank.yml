@@ -1,0 +1,45 @@
+name: Real Google positions (idlecookie.com)
+
+on:
+  schedule:
+    - cron: '41 1 * * 4' # Thursdays, 01:41 UTC (08:41 Vietnam time)
+  workflow_dispatch:
+    inputs:
+      keywords:
+        description: 'Comma-separated keywords (blank = default list)'
+        default: ''
+      pages:
+        description: 'Result pages per keyword, 1 to 3'
+        default: '3'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: real-rank
+  cancel-in-progress: false
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check positions
+        shell: bash
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          KEYWORDS: ${{ inputs.keywords }}
+          PAGES: ${{ inputs.pages }}
+        run: python3 scripts/real_rank.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit changes
+        run: |
+          git add data-idlecookie/rank
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Real Google positions (idlecookie.com), run $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
