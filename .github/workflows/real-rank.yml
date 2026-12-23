@@ -2,7 +2,7 @@ name: Real Google positions (idlecookie.com)
 
 on:
   schedule:
-    - cron: '41 1 * * 4' # Thursdays, 01:41 UTC (08:41 Vietnam time)
+    - cron: '41 1 8,22 * *' # 8th and 22nd of each month, 01:41 UTC (08:41 Vietnam time)
   workflow_dispatch:
     inputs:
       keywords:
