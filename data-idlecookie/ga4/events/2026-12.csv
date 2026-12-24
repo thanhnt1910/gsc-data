@@ -105,3 +105,10 @@ date,eventName,eventCount
 2026-12-22,scroll,3
 2026-12-22,game_play_300s,1
 2026-12-22,play_now_click,1
+2026-12-23,session_start,13
+2026-12-23,page_view,12
+2026-12-23,first_visit,8
+2026-12-23,user_engagement,6
+2026-12-23,game_start,3
+2026-12-23,game_play_60s,1
+2026-12-23,scroll,1

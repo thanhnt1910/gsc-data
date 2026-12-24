@@ -51,4 +51,8 @@ date,sessionDefaultChannelGroup,sessionSource,sessions,engagedSessions,activeUse
 2026-12-22,Direct,(direct),6,2,5
 2026-12-22,Organic Search,duckduckgo,1,1,1
 2026-12-22,Organic Search,google,1,0,0
-2026-12-22,Referral,cookie-clicker.one,1,1,1
+2026-12-22,Referral,cookie-clicker.one,1,1,0
+2026-12-23,Organic Search,bing,7,3,4
+2026-12-23,Direct,(direct),5,1,4
+2026-12-23,Unassigned,(not set),2,0,2
+2026-12-23,Organic Search,duckduckgo,1,0,1
