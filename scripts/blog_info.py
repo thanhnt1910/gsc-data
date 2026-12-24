@@ -30,6 +30,5 @@ if os.environ.get('LIST_POSTS', '').lower() in ('1', 'true', 'yes'):
 
 # Which of these blogs the signed-in account can write to (read-only call).
 print('\nBlogs of the signed-in account:')
-for i in bp.api(s, 'GET', f'{bp.API}/users/self/blogs?fetchUserInfo=true&view=ADMIN').get('items', []):
-    x = i.get('blog', i)
-    print(f'- {x.get("url")} | role {i.get("blog_user_info", {}).get("role") or i.get("blogUserInfo", {}).get("role") or x.get("status", "?")}')
+for i in bp.api(s, 'GET', f'{bp.API}/users/self/blogs').get('items', []):
+    print(f'- {i.get("url")} ({i.get("name")})')
