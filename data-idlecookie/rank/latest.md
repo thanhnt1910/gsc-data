@@ -4,5 +4,6 @@ US, desktop, ordinary results only.
 
 | Keyword | Position | Previous | Page | Top 3 |
 |---|---|---|---|---|
-| site:medium.com/@idlecookie/the-first-seven-weeks-of-cookie-clicker-read-from-its-own-update-log-3822222136d2 | not in the first 1 | – | – | medium.com |
-| the first seven weeks of cookie clicker read from its own update log | not in the first 9 | – | – | reddit.com cookieclicker.fandom.com steamcommunity.com |
+| "cookie-clicker.one" -site:cookie-clicker.one | not in the first 8 | – | – | reddit.com news.ycombinator.com instagram.com |
+| site:blogspot.com "cookie-clicker.one" | not in the first 2 | – | – | collaborativepiano.blogspot.com collaborativepiano.blogspot.com |
+| site:cookie-clicker.one | not in the first 7 | – | – | cookie-clicker.one cookie-clicker.one cookie-clicker.one |
