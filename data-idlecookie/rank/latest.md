@@ -4,6 +4,7 @@ US, desktop, ordinary results only.
 
 | Keyword | Position | Previous | Page | Top 3 |
 |---|---|---|---|---|
-| "cookie-clicker.one" -site:cookie-clicker.one | not in the first 8 | – | – | reddit.com news.ycombinator.com instagram.com |
-| site:blogspot.com "cookie-clicker.one" | not in the first 2 | – | – | collaborativepiano.blogspot.com collaborativepiano.blogspot.com |
-| site:cookie-clicker.one | not in the first 7 | – | – | cookie-clicker.one cookie-clicker.one cookie-clicker.one |
+| "monkeymart.one" -site:monkeymart.one | not in the first 8 | – | – | hypestat.com facebook.com github.com |
+| site:blogspot.com "monkey mart" | not in the first 10 | – | – | rebekahrose.blogspot.com rebekahrose.blogspot.com watsonbrunei.blogspot.com |
+| site:medium.com "monkeymart.one" | not in the first 4 | – | – | medium.com medium.com medium.com |
+| site:sites.google.com "monkey mart" | not in the first 10 | – | – | sites.google.com sites.google.com sites.google.com |
