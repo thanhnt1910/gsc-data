@@ -27,3 +27,9 @@ if os.environ.get('LIST_POSTS', '').lower() in ('1', 'true', 'yes'):
         print(f'\nLive posts of {i.get("url")}:')
         for x in bp.live_posts(s, i['id']):
             print(f'- {x["published"][:10]} | {x["title"]} | {x["url"]}')
+
+# Which of these blogs the signed-in account can write to (read-only call).
+print('\nBlogs of the signed-in account:')
+for i in bp.api(s, 'GET', f'{bp.API}/users/self/blogs?fetchUserInfo=true&view=ADMIN').get('items', []):
+    x = i.get('blog', i)
+    print(f'- {x.get("url")} | role {i.get("blog_user_info", {}).get("role") or i.get("blogUserInfo", {}).get("role") or x.get("status", "?")}')
