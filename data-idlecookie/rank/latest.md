@@ -4,5 +4,5 @@ US, desktop, ordinary results only.
 
 | Keyword | Position | Previous | Page | Top 3 |
 |---|---|---|---|---|
-| site:idlegamesnotebook.blogspot.com | not in the first 1 | – | – | idlegamesnotebook.blogspot.com |
-| site:medium.com/@idlecookie | not in the first 1 | – | – | medium.com |
+| site:medium.com/@idlecookie/the-first-seven-weeks-of-cookie-clicker-read-from-its-own-update-log-3822222136d2 | not in the first 1 | – | – | medium.com |
+| the first seven weeks of cookie clicker read from its own update log | not in the first 9 | – | – | reddit.com cookieclicker.fandom.com steamcommunity.com |
