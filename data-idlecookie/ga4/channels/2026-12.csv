@@ -52,7 +52,12 @@ date,sessionDefaultChannelGroup,sessionSource,sessions,engagedSessions,activeUse
 2026-12-22,Organic Search,duckduckgo,1,1,1
 2026-12-22,Organic Search,google,1,0,0
 2026-12-22,Referral,cookie-clicker.one,1,1,0
-2026-12-23,Organic Search,bing,7,3,4
+2026-12-23,Organic Search,bing,7,4,4
 2026-12-23,Direct,(direct),5,1,4
-2026-12-23,Unassigned,(not set),2,0,2
 2026-12-23,Organic Search,duckduckgo,1,0,1
+2026-12-24,Direct,(direct),7,1,5
+2026-12-24,Organic Search,bing,2,2,2
+2026-12-24,Organic Social,facebook,2,0,2
+2026-12-24,Organic Search,cn.bing.com,1,1,1
+2026-12-24,Organic Search,yahoo,1,0,1
+2026-12-24,Organic Social,wakelet,1,0,1
