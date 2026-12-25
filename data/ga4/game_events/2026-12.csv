@@ -69,3 +69,16 @@ date,eventName,pagePath,eventCount
 2026-12-23,game_play_60s,/games/minesweeper-infinite/,1
 2026-12-23,game_start,/games/math-is-easy/,1
 2026-12-23,game_start,/games/minesweeper-infinite/,1
+2026-12-24,game_start,/games/math-crossword-puzzle/,6
+2026-12-24,game_play_300s,/games/math-crossword-puzzle/,5
+2026-12-24,game_play_60s,/games/math-crossword-puzzle/,5
+2026-12-24,game_start,/games/math-racing-2-multiplication/,5
+2026-12-24,game_play_60s,/games/math-racing-2-multiplication/,4
+2026-12-24,game_play_300s,/games/math-racing-2-multiplication/,3
+2026-12-24,game_play_300s,/games/2048-number-merge/,1
+2026-12-24,game_play_60s,/games/2048-number-merge/,1
+2026-12-24,game_play_60s,/games/luminara-multiplication/,1
+2026-12-24,game_play_60s,/games/planet-explorer-multiplication/,1
+2026-12-24,game_start,/games/2048-number-merge/,1
+2026-12-24,game_start,/games/luminara-multiplication/,1
+2026-12-24,game_start,/games/planet-explorer-multiplication/,1
