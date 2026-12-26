@@ -82,3 +82,10 @@ date,eventName,pagePath,eventCount
 2026-12-24,game_start,/games/2048-number-merge/,1
 2026-12-24,game_start,/games/luminara-multiplication/,1
 2026-12-24,game_start,/games/planet-explorer-multiplication/,1
+2026-12-25,game_play_60s,/games/2048-number-merge/,2
+2026-12-25,game_start,/games/2048-number-merge/,2
+2026-12-25,game_play_300s,/games/2048-number-merge/,1
+2026-12-25,game_play_60s,/games/luminara-multiplication/,1
+2026-12-25,game_play_60s,/games/nonogram/,1
+2026-12-25,game_start,/games/luminara-multiplication/,1
+2026-12-25,game_start,/games/nonogram/,1
