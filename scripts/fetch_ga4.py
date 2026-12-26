@@ -10,6 +10,7 @@ project). Writes:
   data/ga4/landing/YYYY-MM.csv      sessions per landing page per day
   data/ga4/channels/YYYY-MM.csv     sessions per channel and source per day
   data/ga4/events/YYYY-MM.csv       event counts per event name per day
+  data/ga4/play_clicks/YYYY-MM.csv  "Play now" clicks per page per day
 
 The property is GA4_PROPERTY (e.g. "properties/123456789") if set,
 otherwise DEFAULT_PROPERTY; with neither, it falls back to the one the
@@ -44,9 +45,12 @@ TABLES = {
     'events': (['eventName'], ['eventCount']),
     # Play tracking events sent by the game pages (game_start, game_play_60s, game_play_300s).
     'game_events': (['eventName', 'pagePath'], ['eventCount']),
+    # Clicks on the "Play now" buttons, per page the button is on.
+    'play_clicks': (['pagePath'], ['eventCount']),
 }
 FILTERS = {
     'game_events': {'filter': {'fieldName': 'eventName', 'stringFilter': {'matchType': 'BEGINS_WITH', 'value': 'game_'}}},
+    'play_clicks': {'filter': {'fieldName': 'eventName', 'stringFilter': {'matchType': 'EXACT', 'value': 'play_now_click'}}},
 }
 
 
