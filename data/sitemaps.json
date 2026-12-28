@@ -3,14 +3,14 @@
     "contents": [
       {
         "indexed": "0",
-        "submitted": "35",
+        "submitted": "37",
         "type": "web"
       }
     ],
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": true,
-    "lastDownloaded": "2026-12-24T16:12:12.539Z",
+    "lastDownloaded": "2026-12-27T23:15:46.685Z",
     "lastSubmitted": "2026-12-07T07:22:55.151Z",
     "path": "https://mathlogicgames.com/sitemap-index.xml",
     "warnings": "0"
@@ -87,6 +87,23 @@
     "contents": [
       {
         "indexed": "0",
+        "submitted": "2",
+        "type": "web"
+      }
+    ],
+    "errors": "0",
+    "isPending": false,
+    "isSitemapsIndex": false,
+    "lastDownloaded": "2026-12-27T23:18:53.253Z",
+    "parent": "https://mathlogicgames.com/sitemap-index.xml",
+    "path": "https://mathlogicgames.com/sitemaps/blog.xml",
+    "type": "sitemap",
+    "warnings": "0"
+  },
+  {
+    "contents": [
+      {
+        "indexed": "0",
         "submitted": "3",
         "type": "web"
       }
@@ -94,7 +111,7 @@
     "errors": "0",
     "isPending": false,
     "isSitemapsIndex": false,
-    "lastDownloaded": "2026-12-26T18:38:44.528Z",
+    "lastDownloaded": "2026-12-28T08:33:35.756Z",
     "parent": "https://mathlogicgames.com/sitemap-index.xml",
     "path": "https://mathlogicgames.com/sitemaps/categories.xml",
     "type": "sitemap",
