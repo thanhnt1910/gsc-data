@@ -1,0 +1,19 @@
+url,status,title,indexable,page_nofollow,external_links,external_dofollow,dofollow_share,game_sites_linked,links_to_us,nofollow_to,spam_signals,verdict,reason
+https://galaxy.click/forum,200,galaxy forums - galaxy forums,yes,no,9,9,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://galaxy.click/forum/thread/214,200,Constructive Criticism - galaxy forums,yes,no,9,9,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://itch.io/board/13293/recommend-a-game,200,Recommend a Game - itch.io,yes,no,2,2,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://steamcommunity.com/app/1454400/discussions/,200,Cookie Clicker General Discussions :: Steam Community,yes,no,33,33,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://tildes.net/~games,200,Topics in ~games - Tildes,yes,no,87,87,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://www.truetrophies.com/game/Cookie-Clicker/forum,200,Cookie Clicker Forum,yes,no,3,3,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://cookieclicker.fandom.com/f,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://gamefaqs.gamespot.com/boards/727605-cookie-clicker,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://lemmy.zip/c/webgames,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.giantbomb.com/forums/,403 via https://giantbomb.com/forums/,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.neogaf.com/forums/gaming-discussion.2/,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.newgrounds.com/bbs/forum/8,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.resetera.com/forums/gaming-forum.3/,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.speedrun.com/cclicker/forums,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+http://forum.dashnet.org/discussions,error: TooManyRedirects,,,,,,,,,,,skip,page did not load
+https://forum.dashnet.org/categories/cookie-clicker,error: TooManyRedirects,,,,,,,,,,,skip,page did not load
+https://forums.pcgamer.com/threads/how-can-one-post-links-to-video-games.64786/,200 via https://forums.pcgamer.com/.stile/challenge?rung=nojs&band=watch&return=%2Fthrea,Checking your browser,no (noindex),yes,0,0,,,no,,,skip,not indexable: no (noindex)
+https://incremental.social/c/incremental_games,404,,,,,,,,,,,skip,HTTP 404
