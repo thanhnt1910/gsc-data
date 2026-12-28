@@ -1,4 +1,4 @@
-# Blog posts, checked 2026-12-21
+# Blog posts, checked 2026-12-28
 
 | Blog | Title | Published | Links to us | Left to fix | URL |
 |---|---|---|---|---|---|
