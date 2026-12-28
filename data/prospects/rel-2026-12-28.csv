@@ -1,4 +1,7 @@
 url,status,title,indexable,page_nofollow,external_links,external_dofollow,dofollow_share,game_sites_linked,links_to_us,nofollow_to,spam_signals,verdict,reason
+https://armorgames.com/community,200,Armor Games Community,yes,no,7,7,100%,,no,,,good,"indexable, mostly dofollow outbound links"
+https://arstechnica.com/civis/forums/the-gaming-forum.22/,200 via https://arstechnica.com/civis/forums/gaming-extra-strength-caplets.22/,"Gaming, Extra Strength Caplets | Ars OpenForum",yes,no,7,6,86%,,no,xenforo.com(sponsored),,good,"indexable, mostly dofollow outbound links"
+https://boards.straightdope.com/c/the-game-room/,200 via https://boards.straightdope.com/c/the-game-room/17,The Game Room - Straight Dope Message Board,yes,no,1,1,100%,,no,,,good,"indexable, mostly dofollow outbound links"
 https://galaxy.click/forum,200,galaxy forums - galaxy forums,yes,no,9,9,100%,,no,,,good,"indexable, mostly dofollow outbound links"
 https://galaxy.click/forum/thread/214,200,Constructive Criticism - galaxy forums,yes,no,9,9,100%,,no,,,good,"indexable, mostly dofollow outbound links"
 https://itch.io/board/13293/recommend-a-game,200,Recommend a Game - itch.io,yes,no,2,2,100%,,no,,,good,"indexable, mostly dofollow outbound links"
@@ -6,14 +9,25 @@ https://steamcommunity.com/app/1454400/discussions/,200,Cookie Clicker General D
 https://tildes.net/~games,200,Topics in ~games - Tildes,yes,no,87,87,100%,,no,,,good,"indexable, mostly dofollow outbound links"
 https://www.truetrophies.com/game/Cookie-Clicker/forum,200,Cookie Clicker Forum,yes,no,3,3,100%,,no,,,good,"indexable, mostly dofollow outbound links"
 https://cookieclicker.fandom.com/f,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://forum.rpg.net/,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://forums.giantitp.com/forumdisplay.php?11-Gaming-(Other),403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://forums.spacebattles.com/threads/cookie-clicker.270173/,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 https://gamefaqs.gamespot.com/boards/727605-cookie-clicker,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://itch.io/t/64914/any-idle-or-incremental-game-suggestions,200,Any Idle or Incremental Game Suggestions? - General Discussion - itch.io,yes,no,12,2,17%,kongregate.com,no,bloodrizer.ru(nofollow) cirri.al(nofollow) geministation.com(nofollow) jhollands.co.uk(nofollow) kongregate.com(nofollow) minmaxia.com(nofollow) orteil.dashnet.org(nofollow) paperclips.games(nofollow) swarmsim.github.io(nofollow) trimps.github.io(nofollow),,check,only 17% of outbound links are dofollow
 https://lemmy.zip/c/webgames,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 https://www.giantbomb.com/forums/,403 via https://giantbomb.com/forums/,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.minecraftforum.net/forums/off-topic/general-gaming,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://www.mmo-champion.com/threads/1336738-The-Mighty-Cookie-Game/page54,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 https://www.neogaf.com/forums/gaming-discussion.2/,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 https://www.newgrounds.com/bbs/forum/8,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 https://www.resetera.com/forums/gaming-forum.3/,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 https://www.speedrun.com/cclicker/forums,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
 http://forum.dashnet.org/discussions,error: TooManyRedirects,,,,,,,,,,,skip,page did not load
 https://forum.dashnet.org/categories/cookie-clicker,error: TooManyRedirects,,,,,,,,,,,skip,page did not load
+https://forums.escapistmagazine.com/,200,The Escapist Forums,no (noindex),no,13,13,100%,,no,,,skip,not indexable: no (noindex)
 https://forums.pcgamer.com/threads/how-can-one-post-links-to-video-games.64786/,200 via https://forums.pcgamer.com/.stile/challenge?rung=nojs&band=watch&return=%2Fthrea,Checking your browser,no (noindex),yes,0,0,,,no,,,skip,not indexable: no (noindex)
+https://forums.penny-arcade.com/categories/games-and-technology,error: ConnectionError,,,,,,,,,,,skip,page did not load
 https://incremental.social/c/incremental_games,404,,,,,,,,,,,skip,HTTP 404
+https://www.bay12forums.com/smf/index.php?board=10.0,200,Making sure you're not a bot!,no (noindex),yes,4,0,0%,,no,bsky.app(page) en.wikipedia.org(page) github.com(page) techaro.lol(page),,skip,not indexable: no (noindex)
+https://www.bay12forums.com/smf/index.php?topic=130646.600,200,Making sure you're not a bot!,no (noindex),yes,4,0,0%,,no,bsky.app(page) en.wikipedia.org(page) github.com(page) techaro.lol(page),,skip,not indexable: no (noindex)
+https://www.kongregate.com/forums,404,,,,,,,,,,,skip,HTTP 404
