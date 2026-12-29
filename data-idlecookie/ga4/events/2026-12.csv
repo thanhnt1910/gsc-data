@@ -137,3 +137,11 @@ date,eventName,eventCount
 2026-12-27,page_view,7
 2026-12-27,user_engagement,2
 2026-12-27,game_fullscreen,1
+2026-12-28,page_view,29
+2026-12-28,session_start,26
+2026-12-28,first_visit,25
+2026-12-28,user_engagement,11
+2026-12-28,game_start,7
+2026-12-28,scroll,2
+2026-12-28,game_play_300s,1
+2026-12-28,game_play_60s,1
