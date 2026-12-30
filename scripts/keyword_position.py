@@ -18,6 +18,14 @@ def main():
     site = sorted((e['siteUrl'] for e in entries if hint in e['siteUrl']), key=lambda u: not u.startswith('sc-domain:'))[0]
     mode = os.environ.get('PHRASE', '')
     fresh = mode in ('fresh', 'detail')
+    if mode == 'total':  # totals without the query dimension, so anonymized queries are counted
+        end = dt.date.today()
+        start = end - dt.timedelta(days=days - 1)
+        for dims in (['date'], ['date', 'page'], ['date', 'country', 'device']):
+            body = {'startDate': start.isoformat(), 'endDate': end.isoformat(), 'dimensions': dims, 'dataState': 'all', 'rowLimit': 25000}
+            for r in call(session, 'POST', f'{API}/sites/{quote(site, safe="")}/searchAnalytics/query', body).get('rows', []):
+                print(f"TOT|{len(dims)}|{'|'.join(r['keys'])}|{int(r['clicks'])}|{int(r['impressions'])}|{r['position']:.1f}")
+        return
     end = dt.date.today() - dt.timedelta(days=0 if fresh else 3)
     start = end - dt.timedelta(days=days - 1)
     rows, start_row = [], 0
