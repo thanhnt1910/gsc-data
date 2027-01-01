@@ -1,5 +1,8 @@
 url,status,title,indexable,page_nofollow,external_links,external_dofollow,dofollow_share,game_sites_linked,links_to_us,nofollow_to,spam_signals,verdict,reason
 https://github.com/idlecookie-notes/idlecookie-notes.github.io,200,GitHub - idlecookie-notes/idlecookie-notes.github.io · GitHub,yes,no,8,7,88%,,no,idlecookie-notes.github.io(nofollow),,good,"indexable, mostly dofollow outbound links"
 https://github.com/idlecookie-notes/idlecookie-notes.github.io/tree/main/cookie-clicker-calculator,200,idlecookie-notes.github.io/cookie-clicker-calculator at main · idlecookie-notes/idlecookie-notes.github.io · GitHub,yes,no,8,7,88%,,no,idlecookie.com(nofollow),,good,"indexable, mostly dofollow outbound links"
+https://idlecookie-notes.github.io/what-a-cut-cookie-clicker-save-code-does/,200,What a cut Cookie Clicker save code does to your game | Idle Cookie Notes,yes,no,2,2,100%,,no,,,good,"indexable, mostly dofollow outbound links"
 https://idlecookie-notes.github.io/,200,"Idle Cookie Notes | Short technical notes on how Cookie Clicker works under the hood, with code you can run.",yes,no,0,0,,,no,,,check,no outbound links on this page; look for a resources/links page
+https://idlecookie-notes.github.io/sitemap.xml,200,,yes,no,0,0,,,no,,,check,no outbound links on this page; look for a resources/links page
 https://idlecookie.medium.com/how-cookie-clicker-got-its-seasons-from-its-own-update-log-b86b3a0f8be4,403,,,,,,,,,,,check,"HTTP 403: the site blocks automated checks, look by hand"
+https://idlecookie-notes.github.io/cookie-clicker-calculator/,404,,,,,,,,,,,skip,HTTP 404
