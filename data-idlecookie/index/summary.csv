@@ -54,8 +54,9 @@ date,type,coverageState,count
 2026-12-31,home,Submitted and indexed,1
 2026-12-31,other,Submitted and indexed,3
 2026-12-31,other,URL is unknown to Google,1
+2027-01-01,guide,Discovered - currently not indexed,1
 2027-01-01,guide,Submitted and indexed,9
-2027-01-01,guide,URL is unknown to Google,2
+2027-01-01,guide,URL is unknown to Google,1
 2027-01-01,home,Submitted and indexed,1
 2027-01-01,other,Discovered - currently not indexed,1
 2027-01-01,other,Submitted and indexed,3
