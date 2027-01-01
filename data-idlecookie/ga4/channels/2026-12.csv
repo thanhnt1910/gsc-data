@@ -86,4 +86,8 @@ date,sessionDefaultChannelGroup,sessionSource,sessions,engagedSessions,activeUse
 2026-12-30,Direct,(direct),2,1,2
 2026-12-30,Organic Search,bing,2,1,1
 2026-12-30,Organic Search,yahoo,1,0,1
-2026-12-30,Unassigned,(not set),1,0,1
+2026-12-31,Organic Search,bing,3,1,1
+2026-12-31,Direct,(direct),2,1,2
+2026-12-31,Organic Search,ca.search.yahoo.com,1,1,1
+2026-12-31,Organic Search,cn.bing.com,1,0,1
+2026-12-31,Organic Search,google,1,1,1
