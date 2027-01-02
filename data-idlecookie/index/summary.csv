@@ -60,3 +60,8 @@ date,type,coverageState,count
 2027-01-01,home,Submitted and indexed,1
 2027-01-01,other,Discovered - currently not indexed,1
 2027-01-01,other,Submitted and indexed,3
+2027-01-02,guide,Submitted and indexed,9
+2027-01-02,guide,URL is unknown to Google,3
+2027-01-02,home,Submitted and indexed,1
+2027-01-02,other,Discovered - currently not indexed,1
+2027-01-02,other,Submitted and indexed,3

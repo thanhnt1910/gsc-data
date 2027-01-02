@@ -1,0 +1,6 @@
+date,eventName,eventCount
+2027-01-01,first_visit,5
+2027-01-01,page_view,5
+2027-01-01,session_start,5
+2027-01-01,user_engagement,3
+2027-01-01,game_start,1
