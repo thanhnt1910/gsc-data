@@ -721,10 +721,13 @@ hour,page,clicks,impressions,position,aiClicks,aiImpressions
 2027-01-01T19:00:00-08:00,https://idlecookie.com/cookie-clicker-save,0,1,1.0,0,1
 2027-01-01T20:00:00-08:00,https://idlecookie.com/,0,1,70.0,0,0
 2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-achievements,0,1,1.0,0,1
-2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-ascension,0,1,2.0,0,1
+2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-ascension,0,2,1.5,0,2
 2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-beginner-guide,0,1,2.0,0,1
 2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-golden-cookies,0,1,7.0,0,1
 2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-heavenly-upgrades,0,1,1.0,0,1
 2027-01-01T20:00:00-08:00,https://idlecookie.com/cookie-clicker-save,0,1,2.0,0,1
 2027-01-01T21:00:00-08:00,https://idlecookie.com/,0,1,71.0,0,0
-2027-01-01T21:00:00-08:00,https://idlecookie.com/cookie-clicker-ascension,0,1,1.0,0,1
+2027-01-01T21:00:00-08:00,https://idlecookie.com/cookie-clicker-achievements,0,1,1.0,0,1
+2027-01-01T21:00:00-08:00,https://idlecookie.com/cookie-clicker-ascension,0,3,2.0,0,3
+2027-01-01T21:00:00-08:00,https://idlecookie.com/cookie-clicker-golden-cookies,0,1,2.0,0,1
+2027-01-01T22:00:00-08:00,https://idlecookie.com/cookie-clicker-ascension,0,1,2.0,0,1
